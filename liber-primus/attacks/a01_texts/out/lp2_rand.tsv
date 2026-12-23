@@ -1,0 +1,2012 @@
+# kscreen screen family=file:/home/user/tapewiree/liber-primus/attacks/a01_texts/out/texts.ksb windows=data/segments.txt n=300 beam=16 mults=1,28 models=0,1 abort=150:1.2 runs=115044992 aborted=112625245 secs=239 dir=fwd
+# best 1.3074
+# window seg0.7 best 1.2887 item=RAND digit prefix sum offset=65186 mult=28 model=0
+# window seg0.8 best 1.2945 item=RAND pairs mod 29 offset=66339 mult=28 model=0
+# window seg0.9 best 1.2777 item=RAND triples reject 986 offset=267809 mult=28 model=1
+# window seg0.11 best 1.3074 item=RAND digit prefix sum offset=295072 mult=28 model=1
+# window seg0.12 best 1.2893 item=RAND triples mod 29 offset=84429 mult=28 model=0
+# window seg0.13 best 1.2913 item=RAND pairs mod 29 offset=455422 mult=1 model=0
+# window seg0.14 best 1.2926 item=RAND pairs mod 29 offset=65855 mult=28 model=1
+# window seg0.15 best 1.2932 item=RAND digit prefix sum offset=20299 mult=1 model=1
+# hist 0.84:1 0.85:17 0.86:153 0.87:623 0.88:1336 0.89:5035 0.90:12931 0.91:29637 0.92:61809 0.93:121369 0.94:226052 0.95:280041 0.96:599874 0.97:987713 0.98:1549349 0.99:2324367 1.00:3313366 1.01:4488238 1.02:4207337 1.03:6714724 1.04:7864602 1.05:8765132 1.06:9313010 1.07:9482392 1.08:9249323 1.09:6692867 1.10:8065844 1.11:7068517 1.12:5941832 1.13:4860552 1.14:3852709 1.15:2335335 1.16:2437522 1.17:1831257 1.18:1359537 1.19:992261 1.20:4470 1.21:1910 1.22:1061 1.23:440 1.24:245 1.25:97 1.26:57 1.27:28 1.28:14 1.29:5 1.30:1
+ioc	item	offset	mult	model	window	n
+1.3074	RAND digit prefix sum	295072	28	1	seg0.11	300
+1.2945	RAND pairs mod 29	66339	28	0	seg0.8	300
+1.2932	RAND digit prefix sum	20299	1	1	seg0.15	300
+1.2926	RAND pairs mod 29	65855	28	1	seg0.14	300
+1.2913	RAND pairs mod 29	455422	1	0	seg0.13	300
+1.2906	RAND pairs reject 87	112776	28	1	seg0.13	300
+1.2900	RAND digit prefix sum	963895	28	1	seg0.11	300
+1.2893	RAND triples mod 29	84429	28	0	seg0.12	300
+1.2887	RAND pairs reject 87	51166	28	0	seg0.15	300
+1.2887	RAND digit prefix sum	65186	28	0	seg0.7	300
+1.2861	RAND digit prefix sum	534219	28	1	seg0.14	300
+1.2854	RAND pairs mod 29	148139	1	1	seg0.14	300
+1.2854	RAND digit prefix sum	228950	28	1	seg0.14	300
+1.2854	RAND digit prefix sum	701882	28	0	seg0.14	300
+1.2854	RAND digit prefix sum	65187	28	0	seg0.7	300
+1.2841	RAND pairs reject 87	51165	28	0	seg0.15	300
+1.2822	RAND digit prefix sum	911111	28	1	seg0.14	300
+1.2816	RAND triples reject 986	97505	1	1	seg0.7	300
+1.2816	RAND digit prefix sum	868681	28	0	seg0.14	300
+1.2803	RAND triples reject 986	145748	28	0	seg0.7	300
+1.2790	RAND pairs mod 29	337581	28	0	seg0.13	300
+1.2783	RAND triples mod 29	304441	1	0	seg0.14	300
+1.2783	RAND pairs reject 87	144019	1	0	seg0.13	300
+1.2777	RAND pairs reject 87	337248	28	1	seg0.11	300
+1.2777	RAND triples reject 986	267809	28	1	seg0.9	300
+1.2770	RAND triples mod 29	304439	1	0	seg0.14	300
+1.2770	RAND digits	355747	1	0	seg0.14	300
+1.2770	RAND digit prefix sum	641814	28	0	seg0.12	300
+1.2764	RAND triples mod 29	304440	1	0	seg0.14	300
+1.2764	RAND pairs mod 29	247334	28	1	seg0.8	300
+1.2757	RAND triples reject 986	133808	1	1	seg0.14	300
+1.2751	RAND triples mod 29	176072	1	1	seg0.14	300
+1.2738	RAND digits	240721	28	0	seg0.12	300
+1.2738	RAND pairs reject 87	144018	1	0	seg0.13	300
+1.2738	RAND digit prefix sum	838778	28	0	seg0.13	300
+1.2732	RAND pairs mod 29	148141	1	1	seg0.14	300
+1.2732	RAND pairs reject 87	29993	28	1	seg0.14	300
+1.2732	RAND pairs reject 87	211697	28	0	seg0.8	300
+1.2732	RAND pairs reject 87	211698	28	0	seg0.8	300
+1.2725	RAND digits	267702	28	1	seg0.9	300
+1.2725	RAND digit prefix sum	149801	28	1	seg0.15	300
+1.2719	RAND digit prefix sum	338834	1	1	seg0.11	300
+1.2719	RAND pairs reject 87	400535	28	0	seg0.15	300
+1.2719	RAND digit prefix sum	608177	28	1	seg0.14	300
+1.2712	RAND triples reject 986	4134	1	0	seg0.15	300
+1.2712	RAND pairs reject 87	178956	1	0	seg0.12	300
+1.2712	RAND digits	126052	1	0	seg0.12	300
+1.2712	RAND digit prefix sum	838779	28	0	seg0.13	300
+1.2699	RAND digits	641919	28	0	seg0.11	300
+1.2699	RAND digit prefix sum	358083	28	0	seg0.14	300
+1.2699	RAND digit prefix sum	534217	28	1	seg0.14	300
+1.2693	RAND pairs mod 29	71715	28	1	seg0.7	300
+1.2693	RAND digit prefix sum	28049	1	1	seg0.8	300
+1.2686	RAND pairs mod 29	451047	1	1	seg0.8	300
+1.2686	RAND digits	138376	28	1	seg0.12	300
+1.2686	RAND digits	884039	1	0	seg0.12	300
+1.2686	RAND digit prefix sum	277665	28	1	seg0.13	300
+1.2680	RAND triples reject 986	133810	1	1	seg0.14	300
+1.2680	RAND pairs reject 87	46100	1	0	seg0.14	300
+1.2673	RAND triples mod 29	11930	1	1	seg0.7	300
+1.2673	RAND triples reject 986	267811	28	1	seg0.9	300
+1.2667	RAND triples mod 29	257864	28	1	seg0.14	300
+1.2667	RAND pairs mod 29	435271	28	1	seg0.11	300
+1.2667	RAND triples reject 986	133806	1	1	seg0.14	300
+1.2667	RAND digits	126053	1	0	seg0.12	300
+1.2667	RAND digits	791259	28	0	seg0.12	300
+1.2667	RAND digit prefix sum	597068	1	1	seg0.11	300
+1.2660	RAND pairs reject 87	273326	1	0	seg0.12	300
+1.2654	RAND digits	932411	1	0	seg0.8	300
+1.2654	RAND digit prefix sum	295070	28	1	seg0.11	300
+1.2647	RAND pairs reject 87	50539	1	0	seg0.11	300
+1.2647	RAND pairs mod 29	223926	28	1	seg0.8	300
+1.2647	RAND digit prefix sum	838777	28	0	seg0.13	300
+1.2641	RAND triples reject 986	32370	1	0	seg0.15	300
+1.2641	RAND digits	126054	1	0	seg0.12	300
+1.2641	RAND pairs reject 87	1240	28	0	seg0.13	300
+1.2641	RAND pairs mod 29	451049	1	1	seg0.8	300
+1.2635	RAND pairs mod 29	455423	1	0	seg0.13	300
+1.2635	RAND pairs reject 87	428298	1	0	seg0.7	300
+1.2628	RAND pairs mod 29	1760	1	0	seg0.15	300
+1.2628	RAND pairs mod 29	1761	1	0	seg0.15	300
+1.2628	RAND pairs reject 87	361482	1	0	seg0.9	300
+1.2628	RAND pairs reject 87	203665	28	0	seg0.15	300
+1.2628	RAND pairs reject 87	46099	1	0	seg0.14	300
+1.2622	RAND pairs mod 29	13065	28	0	seg0.7	300
+1.2622	RAND digits	465666	1	1	seg0.14	300
+1.2622	RAND triples mod 29	2786	28	1	seg0.12	300
+1.2622	RAND triples mod 29	23857	28	0	seg0.9	300
+1.2615	RAND pairs mod 29	283879	1	1	seg0.14	300
+1.2615	RAND digit prefix sum	782163	28	1	seg0.11	300
+1.2615	RAND digit prefix sum	782165	28	1	seg0.11	300
+1.2609	RAND pairs reject 87	273325	1	0	seg0.12	300
+1.2609	RAND digits	665301	1	0	seg0.12	300
+1.2609	RAND pairs reject 87	108428	28	0	seg0.14	300
+1.2609	RAND digit prefix sum	180967	28	0	seg0.13	300
+1.2609	RAND digit prefix sum	253163	28	1	seg0.13	300
+1.2609	RAND digit prefix sum	284068	28	1	seg0.13	300
+1.2602	RAND triples reject 986	285238	28	1	seg0.9	300
+1.2602	RAND pairs mod 29	298850	1	0	seg0.15	300
+1.2602	RAND triples reject 986	285240	28	1	seg0.9	300
+1.2602	RAND digits	34250	28	1	seg0.14	300
+1.2602	RAND pairs reject 87	319770	28	1	seg0.8	300
+1.2602	RAND digit prefix sum	96339	1	1	seg0.11	300
+1.2602	RAND digit prefix sum	256088	1	1	seg0.9	300
+1.2602	RAND digit prefix sum	641948	28	1	seg0.13	300
+1.2596	RAND pairs mod 29	47473	1	0	seg0.11	300
+1.2596	RAND pairs reject 87	121996	1	1	seg0.8	300
+1.2596	RAND pairs reject 87	383545	1	0	seg0.14	300
+1.2596	RAND digit prefix sum	841575	28	0	seg0.11	300
+1.2589	RAND pairs mod 29	152469	1	0	seg0.14	300
+1.2589	RAND digit prefix sum	149803	28	1	seg0.15	300
+1.2589	RAND digit prefix sum	401493	28	0	seg0.14	300
+1.2583	RAND triples reject 986	305433	1	0	seg0.13	300
+1.2583	RAND pairs reject 87	361481	1	0	seg0.9	300
+1.2583	RAND pairs reject 87	175595	1	0	seg0.11	300
+1.2583	RAND triples reject 986	152600	1	1	seg0.14	300
+1.2583	RAND digits	24737	1	0	seg0.11	300
+1.2583	RAND digit prefix sum	197235	28	1	seg0.14	300
+1.2583	RAND digit prefix sum	473020	28	1	seg0.8	300
+1.2576	RAND digit prefix sum	142479	1	0	seg0.12	300
+1.2576	RAND pairs reject 87	277132	28	0	seg0.12	300
+1.2576	RAND digits	24738	1	0	seg0.11	300
+1.2576	RAND digit prefix sum	573664	28	1	seg0.13	300
+1.2570	RAND digit prefix sum	451725	28	1	seg0.13	300
+1.2570	RAND pairs mod 29	136	28	1	seg0.8	300
+1.2570	RAND pairs reject 87	319768	28	1	seg0.8	300
+1.2570	RAND pairs reject 87	159258	28	0	seg0.9	300
+1.2570	RAND digit prefix sum	459611	1	0	seg0.15	300
+1.2570	RAND digit prefix sum	417378	1	0	seg0.15	300
+1.2563	RAND triples reject 986	110557	28	0	seg0.12	300
+1.2563	RAND pairs reject 87	199815	28	1	seg0.15	300
+1.2563	RAND triples mod 29	169203	28	0	seg0.11	300
+1.2563	RAND digit prefix sum	641813	28	0	seg0.12	300
+1.2557	RAND triples reject 986	286116	28	0	seg0.11	300
+1.2557	RAND pairs reject 87	112390	28	0	seg0.8	300
+1.2557	RAND pairs reject 87	165538	1	0	seg0.14	300
+1.2557	RAND digits	81637	28	0	seg0.8	300
+1.2557	RAND digits	416484	28	0	seg0.8	300
+1.2557	RAND digit prefix sum	65185	28	0	seg0.7	300
+1.2557	RAND digit prefix sum	424309	28	1	seg0.12	300
+1.2551	RAND triples mod 29	182342	1	0	seg0.13	300
+1.2551	RAND digits	79053	28	1	seg0.8	300
+1.2551	RAND pairs reject 87	109540	1	1	seg0.9	300
+1.2551	RAND triples mod 29	257693	1	1	seg0.15	300
+1.2551	RAND triples mod 29	301086	28	1	seg0.12	300
+1.2551	RAND digit prefix sum	40560	1	1	seg0.8	300
+1.2551	RAND digit prefix sum	180966	28	0	seg0.13	300
+1.2551	RAND digit prefix sum	40562	1	1	seg0.8	300
+1.2551	RAND digit prefix sum	424311	28	1	seg0.12	300
+1.2551	RAND digit prefix sum	583057	28	1	seg0.11	300
+1.2544	RAND triples reject 986	197907	1	1	seg0.14	300
+1.2544	RAND digits	454104	1	1	seg0.14	300
+1.2544	RAND pairs mod 29	1762	1	0	seg0.15	300
+1.2544	RAND pairs mod 29	259916	28	1	seg0.11	300
+1.2544	RAND digit prefix sum	731153	28	1	seg0.13	300
+1.2544	RAND digit prefix sum	841574	28	0	seg0.11	300
+1.2538	RAND triples reject 986	100871	28	0	seg0.11	300
+1.2538	RAND digit prefix sum	602958	28	0	seg0.14	300
+1.2538	RAND triples reject 986	100870	28	0	seg0.11	300
+1.2538	RAND pairs mod 29	338400	28	0	seg0.15	300
+1.2538	RAND pairs reject 87	211700	28	0	seg0.8	300
+1.2538	RAND pairs reject 87	46098	1	0	seg0.14	300
+1.2538	RAND digits	114001	28	1	seg0.11	300
+1.2538	RAND digits	114003	28	1	seg0.11	300
+1.2531	RAND digits	104959	1	0	seg0.15	300
+1.2531	RAND pairs reject 87	316807	1	0	seg0.7	300
+1.2531	RAND triples reject 986	71044	28	1	seg0.15	300
+1.2531	RAND triples mod 29	145380	28	0	seg0.12	300
+1.2531	RAND pairs reject 87	322388	1	1	seg0.14	300
+1.2531	RAND pairs reject 87	330007	28	1	seg0.9	300
+1.2531	RAND digit prefix sum	65184	28	0	seg0.7	300
+1.2525	RAND triples reject 986	4133	1	0	seg0.15	300
+1.2525	RAND pairs mod 29	15230	28	0	seg0.9	300
+1.2525	RAND triples reject 986	100872	28	0	seg0.11	300
+1.2525	RAND triples mod 29	206544	28	0	seg0.15	300
+1.2525	RAND digit prefix sum	604633	1	1	seg0.8	300
+1.2525	RAND digit prefix sum	387783	28	0	seg0.11	300
+1.2525	RAND digit prefix sum	496654	28	0	seg0.9	300
+1.2525	RAND digit prefix sum	534221	28	1	seg0.14	300
+1.2518	RAND digit prefix sum	19929	1	1	seg0.12	300
+1.2518	RAND digit prefix sum	789508	28	1	seg0.13	300
+1.2518	RAND digit prefix sum	789510	28	1	seg0.13	300
+1.2518	RAND digit prefix sum	295074	28	1	seg0.11	300
+1.2518	RAND digit prefix sum	675059	28	0	seg0.14	300
+1.2518	RAND digit prefix sum	216880	1	0	seg0.9	300
+1.2512	RAND pairs mod 29	203888	28	0	seg0.11	300
+1.2512	RAND triples reject 986	31832	28	1	seg0.9	300
+1.2512	RAND pairs reject 87	361483	1	0	seg0.9	300
+1.2512	RAND digit prefix sum	534223	28	1	seg0.14	300
+1.2512	RAND digit prefix sum	209738	1	1	seg0.9	300
+1.2512	RAND digit prefix sum	731155	28	1	seg0.13	300
+1.2505	RAND digits	481797	1	1	seg0.7	300
+1.2505	RAND digits	295878	1	1	seg0.8	300
+1.2505	RAND pairs reject 87	403376	28	1	seg0.13	300
+1.2505	RAND pairs reject 87	1239	28	0	seg0.13	300
+1.2505	RAND pairs mod 29	248441	1	1	seg0.14	300
+1.2505	RAND pairs mod 29	332577	1	1	seg0.15	300
+1.2505	RAND triples reject 986	217679	1	0	seg0.11	300
+1.2505	RAND digit prefix sum	277669	28	1	seg0.13	300
+1.2505	RAND digit prefix sum	485359	28	1	seg0.14	300
+1.2505	RAND digit prefix sum	664586	1	0	seg0.14	300
+1.2505	RAND digit prefix sum	59680	1	0	seg0.11	300
+1.2499	RAND digits	594099	28	1	seg0.12	300
+1.2499	RAND digits	112639	1	0	seg0.12	300
+1.2499	RAND digits	313947	28	0	seg0.8	300
+1.2499	RAND triples mod 29	276460	1	0	seg0.7	300
+1.2499	RAND pairs mod 29	474870	1	1	seg0.11	300
+1.2499	RAND triples reject 986	11874	1	1	seg0.12	300
+1.2499	RAND pairs mod 29	134	28	1	seg0.8	300
+1.2499	RAND digit prefix sum	534406	1	1	seg0.9	300
+1.2499	RAND digit prefix sum	836234	28	1	seg0.12	300
+1.2499	RAND digit prefix sum	203516	28	0	seg0.11	300
+1.2499	RAND digit prefix sum	297998	28	1	seg0.9	300
+1.2499	RAND digit prefix sum	863753	1	1	seg0.11	300
+1.2499	RAND digit prefix sum	756731	1	0	seg0.9	300
+1.2499	RAND digit prefix sum	967140	28	0	seg0.9	300
+1.2492	RAND digits	143367	1	0	seg0.14	300
+1.2492	RAND digits	973001	1	1	seg0.7	300
+1.2492	RAND digits	973003	1	1	seg0.7	300
+1.2492	RAND pairs mod 29	106212	28	1	seg0.14	300
+1.2492	RAND digit prefix sum	40564	1	1	seg0.8	300
+1.2492	RAND digit prefix sum	178671	1	0	seg0.8	300
+1.2492	RAND digit prefix sum	859133	1	0	seg0.14	300
+1.2492	RAND digit prefix sum	713569	28	1	seg0.13	300
+1.2486	RAND pairs mod 29	298851	1	0	seg0.15	300
+1.2486	RAND pairs reject 87	322386	1	1	seg0.14	300
+1.2486	RAND pairs reject 87	233556	28	0	seg0.7	300
+1.2486	RAND digits	240719	28	0	seg0.12	300
+1.2486	RAND digit prefix sum	926240	1	1	seg0.11	300
+1.2486	RAND pairs mod 29	209731	28	1	seg0.11	300
+1.2486	RAND triples mod 29	153433	28	1	seg0.12	300
+1.2486	RAND pairs reject 87	100354	1	0	seg0.11	300
+1.2486	RAND triples mod 29	104281	28	1	seg0.15	300
+1.2486	RAND digit prefix sum	902230	28	0	seg0.14	300
+1.2486	RAND digit prefix sum	516133	1	0	seg0.8	300
+1.2486	RAND digit prefix sum	228214	28	0	seg0.14	300
+1.2486	RAND digit prefix sum	197239	28	1	seg0.14	300
+1.2486	RAND digit prefix sum	11007	28	1	seg0.11	300
+1.2486	RAND digit prefix sum	420665	28	1	seg0.9	300
+1.2479	RAND triples mod 29	11932	1	1	seg0.7	300
+1.2479	RAND digits	24735	1	0	seg0.11	300
+1.2479	RAND digits	666879	28	1	seg0.11	300
+1.2479	RAND triples reject 986	200669	1	1	seg0.8	300
+1.2479	RAND pairs mod 29	435269	28	1	seg0.11	300
+1.2479	RAND pairs mod 29	4270	28	0	seg0.9	300
+1.2479	RAND pairs mod 29	338401	28	0	seg0.15	300
+1.2479	RAND digits	875637	1	1	seg0.12	300
+1.2479	RAND triples mod 29	300516	28	0	seg0.8	300
+1.2479	RAND digit prefix sum	71153	28	0	seg0.14	300
+1.2479	RAND digit prefix sum	294339	28	1	seg0.14	300
+1.2473	RAND pairs reject 87	428300	1	0	seg0.7	300
+1.2473	RAND pairs mod 29	5427	1	1	seg0.12	300
+1.2473	RAND pairs mod 29	330098	1	1	seg0.12	300
+1.2473	RAND triples reject 986	88798	28	1	seg0.9	300
+1.2473	RAND triples reject 986	311542	28	1	seg0.15	300
+1.2473	RAND triples mod 29	307569	1	0	seg0.14	300
+1.2473	RAND digit prefix sum	539483	28	0	seg0.11	300
+1.2473	RAND triples mod 29	301088	28	1	seg0.12	300
+1.2466	RAND pairs mod 29	571	28	1	seg0.9	300
+1.2466	RAND digits	788924	28	1	seg0.14	300
+1.2466	RAND digits	584397	28	0	seg0.14	300
+1.2466	RAND triples mod 29	321720	1	0	seg0.14	300
+1.2466	RAND pairs reject 87	428299	1	0	seg0.7	300
+1.2466	RAND digits	24736	1	0	seg0.11	300
+1.2466	RAND digits	215983	1	0	seg0.14	300
+1.2466	RAND pairs reject 87	127363	1	0	seg0.9	300
+1.2466	RAND digits	271596	1	0	seg0.12	300
+1.2466	RAND digit prefix sum	782318	28	0	seg0.11	300
+1.2466	RAND digit prefix sum	574158	1	1	seg0.9	300
+1.2466	RAND digit prefix sum	424313	28	1	seg0.12	300
+1.2466	RAND digit prefix sum	567867	1	0	seg0.9	300
+1.2466	RAND digit prefix sum	422139	28	1	seg0.12	300
+1.2466	RAND digit prefix sum	424307	28	1	seg0.12	300
+1.2466	RAND digit prefix sum	968558	28	1	seg0.8	300
+1.2466	RAND pairs reject 87	419290	1	0	seg0.12	300
+1.2466	RAND digits	876777	1	1	seg0.14	300
+1.2460	RAND digit prefix sum	67663	1	0	seg0.15	300
+1.2460	RAND triples mod 29	6296	1	0	seg0.8	300
+1.2460	RAND digits	708265	1	1	seg0.9	300
+1.2460	RAND pairs reject 87	206635	1	0	seg0.15	300
+1.2460	RAND pairs mod 29	247338	28	1	seg0.8	300
+1.2460	RAND digit prefix sum	975110	28	0	seg0.11	300
+1.2460	RAND digit prefix sum	721865	1	1	seg0.8	300
+1.2460	RAND digit prefix sum	829351	28	1	seg0.14	300
+1.2460	RAND digit prefix sum	431557	1	1	seg0.12	300
+1.2460	RAND digit prefix sum	491468	28	1	seg0.11	300
+1.2460	RAND digit prefix sum	363620	1	0	seg0.15	300
+1.2460	RAND digit prefix sum	76445	28	1	seg0.12	300
+1.2460	RAND digit prefix sum	311281	1	0	seg0.8	300
+1.2460	RAND digit prefix sum	329340	28	1	seg0.14	300
+1.2454	RAND pairs reject 87	121994	1	1	seg0.8	300
+1.2454	RAND pairs reject 87	169010	28	1	seg0.11	300
+1.2454	RAND triples mod 29	308966	28	1	seg0.14	300
+1.2454	RAND triples mod 29	23855	28	0	seg0.9	300
+1.2454	RAND pairs reject 87	400717	28	0	seg0.14	300
+1.2454	RAND pairs reject 87	108427	28	0	seg0.14	300
+1.2454	RAND pairs mod 29	32717	1	0	seg0.9	300
+1.2454	RAND pairs mod 29	116154	28	0	seg0.13	300
+1.2454	RAND pairs mod 29	260739	28	0	seg0.13	300
+1.2454	RAND digit prefix sum	253165	28	1	seg0.13	300
+1.2454	RAND digit prefix sum	707050	1	0	seg0.12	300
+1.2454	RAND digit prefix sum	583059	28	1	seg0.11	300
+1.2454	RAND digit prefix sum	19927	1	1	seg0.12	300
+1.2454	RAND digit prefix sum	991794	1	0	seg0.15	300
+1.2454	RAND triples reject 986	238421	1	1	seg0.12	300
+1.2447	RAND digit prefix sum	209032	1	0	seg0.12	300
+1.2447	RAND pairs reject 87	29991	28	1	seg0.14	300
+1.2447	RAND triples mod 29	187581	28	1	seg0.9	300
+1.2447	RAND triples mod 29	176068	1	1	seg0.14	300
+1.2447	RAND digits	741165	1	1	seg0.14	300
+1.2447	RAND digits	143366	1	0	seg0.14	300
+1.2447	RAND digits	616509	1	0	seg0.12	300
+1.2447	RAND digits	644519	1	0	seg0.8	300
+1.2447	RAND triples reject 986	267817	28	1	seg0.9	300
+1.2447	RAND triples reject 986	180275	28	0	seg0.13	300
+1.2447	RAND digit prefix sum	744138	28	1	seg0.14	300
+1.2447	RAND digit prefix sum	37795	1	0	seg0.8	300
+1.2447	RAND digit prefix sum	72401	1	0	seg0.11	300
+1.2447	RAND digit prefix sum	294230	1	1	seg0.12	300
+1.2447	RAND digit prefix sum	983217	28	1	seg0.14	300
+1.2447	RAND digit prefix sum	90384	28	1	seg0.7	300
+1.2447	RAND digit prefix sum	387784	28	0	seg0.11	300
+1.2441	RAND digit prefix sum	363619	1	0	seg0.15	300
+1.2441	RAND digits	528635	28	0	seg0.8	300
+1.2441	RAND digits	902180	28	1	seg0.12	300
+1.2441	RAND triples mod 29	161245	28	0	seg0.14	300
+1.2441	RAND pairs reject 87	317184	28	0	seg0.15	300
+1.2441	RAND pairs reject 87	327899	28	1	seg0.7	300
+1.2441	RAND pairs reject 87	178958	1	0	seg0.12	300
+1.2441	RAND pairs mod 29	343947	28	0	seg0.14	300
+1.2441	RAND pairs mod 29	93232	28	1	seg0.13	300
+1.2441	RAND triples reject 986	311540	28	1	seg0.15	300
+1.2441	RAND digit prefix sum	567866	1	0	seg0.9	300
+1.2441	RAND digit prefix sum	583055	28	1	seg0.11	300
+1.2441	RAND digit prefix sum	5029	28	1	seg0.8	300
+1.2441	RAND digit prefix sum	499154	28	1	seg0.13	300
+1.2441	RAND digit prefix sum	515410	1	0	seg0.15	300
+1.2434	RAND digit prefix sum	782385	1	0	seg0.8	300
+1.2434	RAND digit prefix sum	534408	1	1	seg0.9	300
+1.2434	RAND pairs mod 29	150775	28	0	seg0.8	300
+1.2434	RAND pairs mod 29	136107	1	0	seg0.7	300
+1.2434	RAND pairs mod 29	150774	28	0	seg0.8	300
+1.2434	RAND pairs mod 29	480709	28	1	seg0.7	300
+1.2434	RAND triples reject 986	217678	1	0	seg0.11	300
+1.2434	RAND pairs mod 29	352479	1	0	seg0.13	300
+1.2434	RAND digits	714922	1	1	seg0.12	300
+1.2434	RAND digits	772510	28	0	seg0.9	300
+1.2434	RAND pairs reject 87	187991	1	0	seg0.15	300
+1.2434	RAND pairs reject 87	410349	28	1	seg0.8	300
+1.2434	RAND pairs reject 87	138207	28	0	seg0.7	300
+1.2434	RAND digits	215368	1	1	seg0.14	300
+1.2434	RAND digits	303531	28	1	seg0.11	300
+1.2434	RAND digit prefix sum	675058	28	0	seg0.14	300
+1.2434	RAND digit prefix sum	383003	28	0	seg0.14	300
+1.2434	RAND digits	337780	28	1	seg0.8	300
+1.2428	RAND digits	874016	28	0	seg0.12	300
+1.2428	RAND triples reject 986	97507	1	1	seg0.7	300
+1.2428	RAND pairs mod 29	182366	28	0	seg0.15	300
+1.2428	RAND pairs mod 29	30595	1	0	seg0.15	300
+1.2428	RAND pairs mod 29	301443	28	1	seg0.8	300
+1.2428	RAND triples mod 29	103291	28	0	seg0.14	300
+1.2428	RAND triples mod 29	23610	1	0	seg0.8	300
+1.2428	RAND triples reject 986	110558	28	0	seg0.12	300
+1.2428	RAND triples reject 986	145679	1	1	seg0.8	300
+1.2428	RAND triples mod 29	129333	1	0	seg0.7	300
+1.2428	RAND digits	114005	28	1	seg0.11	300
+1.2428	RAND digits	34252	28	1	seg0.14	300
+1.2428	RAND digit prefix sum	675923	28	1	seg0.7	300
+1.2428	RAND digit prefix sum	353501	1	0	seg0.13	300
+1.2428	RAND digit prefix sum	67664	1	0	seg0.15	300
+1.2428	RAND digit prefix sum	602960	28	0	seg0.14	300
+1.2428	RAND digit prefix sum	72402	1	0	seg0.11	300
+1.2421	RAND pairs reject 87	51167	28	0	seg0.15	300
+1.2421	RAND pairs reject 87	233555	28	0	seg0.7	300
+1.2421	RAND digits	913238	1	1	seg0.13	300
+1.2421	RAND pairs reject 87	400536	28	0	seg0.15	300
+1.2421	RAND triples mod 29	52501	28	1	seg0.15	300
+1.2421	RAND pairs reject 87	318184	28	0	seg0.7	300
+1.2421	RAND pairs mod 29	163936	28	0	seg0.11	300
+1.2421	RAND pairs reject 87	403378	28	1	seg0.13	300
+1.2421	RAND pairs mod 29	275777	28	0	seg0.15	300
+1.2415	RAND digits	44969	28	0	seg0.12	300
+1.2415	RAND triples mod 29	89704	1	1	seg0.13	300
+1.2415	RAND triples mod 29	225717	28	1	seg0.12	300
+1.2415	RAND pairs reject 87	193940	28	1	seg0.14	300
+1.2415	RAND triples mod 29	1687	28	1	seg0.11	300
+1.2415	RAND digits	34254	28	1	seg0.14	300
+1.2415	RAND digits	114007	28	1	seg0.11	300
+1.2415	RAND digits	667061	28	0	seg0.14	300
+1.2415	RAND digits	215982	1	0	seg0.14	300
+1.2415	RAND digits	227677	28	0	seg0.8	300
+1.2415	RAND pairs mod 29	468003	1	1	seg0.9	300
+1.2415	RAND triples reject 986	7409	1	1	seg0.12	300
+1.2415	RAND digit prefix sum	44715	28	1	seg0.9	300
+1.2415	RAND digit prefix sum	776216	1	0	seg0.15	300
+1.2415	RAND digit prefix sum	964846	1	1	seg0.8	300
+1.2415	RAND digit prefix sum	197237	28	1	seg0.14	300
+1.2415	RAND digit prefix sum	222924	28	0	seg0.13	300
+1.2415	RAND digit prefix sum	782360	28	1	seg0.11	300
+1.2415	RAND digit prefix sum	719523	1	0	seg0.9	300
+1.2415	RAND digit prefix sum	303218	28	0	seg0.8	300
+1.2415	RAND digit prefix sum	18381	1	1	seg0.7	300
+1.2415	RAND triples mod 29	70022	1	0	seg0.7	300
+1.2408	RAND digit prefix sum	126257	28	1	seg0.15	300
+1.2408	RAND digit prefix sum	802652	28	1	seg0.12	300
+1.2408	RAND pairs reject 87	110634	1	0	seg0.14	300
+1.2408	RAND pairs reject 87	419376	1	1	seg0.12	300
+1.2408	RAND triples mod 29	81125	1	1	seg0.9	300
+1.2408	RAND triples mod 29	49154	1	0	seg0.9	300
+1.2408	RAND pairs reject 87	168058	1	0	seg0.13	300
+1.2408	RAND pairs mod 29	109874	28	1	seg0.8	300
+1.2408	RAND triples reject 986	291198	1	0	seg0.12	300
+1.2408	RAND triples mod 29	81123	1	1	seg0.9	300
+1.2408	RAND triples mod 29	307570	1	0	seg0.14	300
+1.2408	RAND pairs reject 87	419374	1	1	seg0.12	300
+1.2408	RAND pairs reject 87	254017	28	1	seg0.12	300
+1.2408	RAND pairs reject 87	41711	1	1	seg0.14	300
+1.2408	RAND triples mod 29	176066	1	1	seg0.14	300
+1.2408	RAND pairs reject 87	194942	1	0	seg0.7	300
+1.2408	RAND digits	27714	1	1	seg0.12	300
+1.2408	RAND digits	911447	1	0	seg0.14	300
+1.2408	RAND digit prefix sum	499156	28	1	seg0.13	300
+1.2408	RAND digit prefix sum	516132	1	0	seg0.8	300
+1.2408	RAND digits	911448	1	0	seg0.14	300
+1.2408	RAND digit prefix sum	617202	28	1	seg0.14	300
+1.2408	RAND digit prefix sum	895215	28	1	seg0.15	300
+1.2408	RAND digit prefix sum	947448	28	0	seg0.14	300
+1.2408	RAND digit prefix sum	583063	28	1	seg0.11	300
+1.2402	RAND digits	622664	28	0	seg0.12	300
+1.2402	RAND digits	641918	28	0	seg0.11	300
+1.2402	RAND triples mod 29	121928	1	0	seg0.8	300
+1.2402	RAND pairs reject 87	941	28	0	seg0.12	300
+1.2402	RAND digits	432895	28	1	seg0.9	300
+1.2402	RAND digits	454106	1	1	seg0.14	300
+1.2402	RAND triples reject 986	31425	1	0	seg0.11	300
+1.2402	RAND triples reject 986	231567	1	1	seg0.8	300
+1.2402	RAND triples reject 986	110560	28	0	seg0.12	300
+1.2402	RAND pairs mod 29	45595	1	0	seg0.8	300
+1.2402	RAND pairs mod 29	276565	1	0	seg0.7	300
+1.2402	RAND pairs mod 29	328627	28	1	seg0.13	300
+1.2402	RAND pairs mod 29	330100	1	1	seg0.12	300
+1.2402	RAND digit prefix sum	338836	1	1	seg0.11	300
+1.2402	RAND digit prefix sum	51420	1	1	seg0.9	300
+1.2402	RAND digit prefix sum	248384	28	1	seg0.14	300
+1.2402	RAND digit prefix sum	532638	28	1	seg0.9	300
+1.2402	RAND digit prefix sum	590219	28	1	seg0.15	300
+1.2402	RAND digit prefix sum	631756	1	1	seg0.7	300
+1.2395	RAND triples reject 986	207361	1	0	seg0.15	300
+1.2395	RAND triples reject 986	136284	1	0	seg0.8	300
+1.2395	RAND pairs mod 29	319895	1	0	seg0.13	300
+1.2395	RAND pairs mod 29	259914	28	1	seg0.11	300
+1.2395	RAND triples mod 29	213168	1	1	seg0.9	300
+1.2395	RAND pairs reject 87	151573	1	0	seg0.15	300
+1.2395	RAND triples mod 29	277760	1	0	seg0.7	300
+1.2395	RAND triples mod 29	292293	28	0	seg0.11	300
+1.2395	RAND digits	299190	1	0	seg0.11	300
+1.2395	RAND digits	448482	1	1	seg0.13	300
+1.2395	RAND digit prefix sum	803388	28	0	seg0.7	300
+1.2395	RAND digit prefix sum	420663	28	1	seg0.9	300
+1.2395	RAND digit prefix sum	646819	28	1	seg0.14	300
+1.2395	RAND digit prefix sum	975109	28	0	seg0.11	300
+1.2389	RAND pairs mod 29	2379	1	1	seg0.7	300
+1.2389	RAND digit prefix sum	5005	28	1	seg0.14	300
+1.2389	RAND pairs mod 29	143993	28	0	seg0.8	300
+1.2389	RAND pairs mod 29	143994	28	0	seg0.8	300
+1.2389	RAND pairs mod 29	408165	28	1	seg0.7	300
+1.2389	RAND triples reject 986	198566	28	1	seg0.12	300
+1.2389	RAND pairs mod 29	83552	28	0	seg0.7	300
+1.2389	RAND pairs mod 29	461545	28	1	seg0.14	300
+1.2389	RAND pairs mod 29	184476	1	0	seg0.12	300
+1.2389	RAND digits	964806	28	1	seg0.14	300
+1.2389	RAND pairs reject 87	84851	28	1	seg0.11	300
+1.2389	RAND pairs reject 87	127364	1	0	seg0.9	300
+1.2389	RAND pairs reject 87	329339	28	1	seg0.8	300
+1.2389	RAND pairs reject 87	151572	1	0	seg0.15	300
+1.2389	RAND pairs reject 87	211699	28	0	seg0.8	300
+1.2389	RAND digit prefix sum	529509	28	0	seg0.13	300
+1.2389	RAND digit prefix sum	190955	28	1	seg0.14	300
+1.2389	RAND digit prefix sum	395202	1	1	seg0.13	300
+1.2389	RAND digit prefix sum	936030	28	1	seg0.9	300
+1.2382	RAND digits	348429	1	1	seg0.11	300
+1.2382	RAND pairs reject 87	54889	28	0	seg0.8	300
+1.2382	RAND digits	783092	1	1	seg0.8	300
+1.2382	RAND digits	806682	1	0	seg0.12	300
+1.2382	RAND digits	15854	1	1	seg0.12	300
+1.2382	RAND digits	332982	28	0	seg0.14	300
+1.2382	RAND triples mod 29	320008	1	0	seg0.9	300
+1.2382	RAND pairs reject 87	233827	28	0	seg0.12	300
+1.2382	RAND pairs reject 87	330952	1	1	seg0.13	300
+1.2382	RAND pairs reject 87	194943	1	0	seg0.7	300
+1.2382	RAND triples mod 29	101358	28	0	seg0.7	300
+1.2382	RAND pairs reject 87	70544	28	1	seg0.11	300
+1.2382	RAND triples reject 986	4132	1	0	seg0.15	300
+1.2382	RAND triples reject 986	141846	28	1	seg0.9	300
+1.2382	RAND triples reject 986	185009	28	0	seg0.14	300
+1.2382	RAND pairs mod 29	182365	28	0	seg0.15	300
+1.2382	RAND pairs reject 87	70546	28	1	seg0.11	300
+1.2382	RAND digit prefix sum	871707	28	1	seg0.14	300
+1.2382	RAND digit prefix sum	458844	28	1	seg0.15	300
+1.2382	RAND digit prefix sum	479839	28	1	seg0.14	300
+1.2382	RAND digit prefix sum	258142	1	1	seg0.7	300
+1.2382	RAND digit prefix sum	519952	28	0	seg0.12	300
+1.2382	RAND digit prefix sum	229760	28	1	seg0.12	300
+1.2382	RAND digit prefix sum	578979	1	1	seg0.11	300
+1.2382	RAND digit prefix sum	11005	28	1	seg0.11	300
+1.2382	RAND digit prefix sum	142480	1	0	seg0.12	300
+1.2382	RAND digit prefix sum	295095	28	0	seg0.13	300
+1.2382	RAND digit prefix sum	782384	1	0	seg0.8	300
+1.2382	RAND digit prefix sum	202392	1	1	seg0.14	300
+1.2382	RAND digit prefix sum	894454	28	1	seg0.14	300
+1.2382	RAND pairs reject 87	326255	28	1	seg0.7	300
+1.2376	RAND triples mod 29	302176	1	1	seg0.7	300
+1.2376	RAND triples mod 29	103294	28	0	seg0.14	300
+1.2376	RAND pairs reject 87	418726	1	0	seg0.13	300
+1.2376	RAND pairs mod 29	166878	1	0	seg0.13	300
+1.2376	RAND triples reject 986	47164	1	0	seg0.11	300
+1.2376	RAND pairs mod 29	332573	1	1	seg0.15	300
+1.2376	RAND triples reject 986	197210	1	0	seg0.11	300
+1.2376	RAND pairs mod 29	65851	28	1	seg0.14	300
+1.2376	RAND pairs mod 29	34582	1	0	seg0.7	300
+1.2376	RAND digits	21640	1	1	seg0.8	300
+1.2376	RAND digits	622661	28	0	seg0.12	300
+1.2376	RAND digits	291000	28	1	seg0.14	300
+1.2376	RAND digits	481799	1	1	seg0.7	300
+1.2376	RAND digits	50708	28	0	seg0.12	300
+1.2376	RAND digits	320436	1	0	seg0.14	300
+1.2376	RAND triples mod 29	62729	1	1	seg0.8	300
+1.2376	RAND digit prefix sum	248631	1	1	seg0.7	300
+1.2376	RAND digit prefix sum	209742	1	1	seg0.9	300
+1.2376	RAND digit prefix sum	429561	28	0	seg0.12	300
+1.2376	RAND digit prefix sum	520415	28	0	seg0.13	300
+1.2376	RAND digit prefix sum	656235	28	0	seg0.14	300
+1.2376	RAND digit prefix sum	874281	28	0	seg0.14	300
+1.2376	RAND digit prefix sum	937632	28	0	seg0.14	300
+1.2369	RAND triples mod 29	251336	28	1	seg0.13	300
+1.2369	RAND triples mod 29	20249	1	1	seg0.9	300
+1.2369	RAND triples mod 29	91301	28	0	seg0.9	300
+1.2369	RAND triples mod 29	129334	1	0	seg0.7	300
+1.2369	RAND pairs reject 87	163684	28	1	seg0.15	300
+1.2369	RAND pairs reject 87	398703	28	1	seg0.13	300
+1.2369	RAND triples mod 29	47925	28	1	seg0.15	300
+1.2369	RAND triples mod 29	268287	28	0	seg0.14	300
+1.2369	RAND digits	988399	1	0	seg0.14	300
+1.2369	RAND digits	160719	28	0	seg0.15	300
+1.2369	RAND digits	683544	28	0	seg0.7	300
+1.2369	RAND digits	794301	28	0	seg0.14	300
+1.2369	RAND digits	818306	28	1	seg0.12	300
+1.2369	RAND digits	439155	1	1	seg0.12	300
+1.2369	RAND digits	491779	1	1	seg0.9	300
+1.2369	RAND digits	296606	1	1	seg0.14	300
+1.2369	RAND digits	382039	28	1	seg0.8	300
+1.2369	RAND pairs mod 29	32718	1	0	seg0.9	300
+1.2369	RAND triples reject 986	250412	1	0	seg0.8	300
+1.2369	RAND digit prefix sum	274291	1	1	seg0.9	300
+1.2369	RAND digit prefix sum	25297	28	0	seg0.12	300
+1.2369	RAND digit prefix sum	124167	28	0	seg0.12	300
+1.2369	RAND digit prefix sum	189168	28	0	seg0.7	300
+1.2369	RAND digit prefix sum	569736	1	1	seg0.14	300
+1.2369	RAND digit prefix sum	317489	1	1	seg0.7	300
+1.2369	RAND digit prefix sum	248386	28	1	seg0.14	300
+1.2369	RAND digit prefix sum	902932	1	0	seg0.7	300
+1.2369	RAND digit prefix sum	797128	1	1	seg0.9	300
+1.2363	RAND digit prefix sum	149799	28	1	seg0.15	300
+1.2363	RAND triples mod 29	230067	28	0	seg0.14	300
+1.2363	RAND triples mod 29	103661	28	0	seg0.9	300
+1.2363	RAND triples mod 29	130362	28	0	seg0.14	300
+1.2363	RAND pairs mod 29	467445	1	1	seg0.9	300
+1.2363	RAND triples reject 986	185012	28	0	seg0.14	300
+1.2363	RAND triples reject 986	188513	28	1	seg0.11	300
+1.2363	RAND triples reject 986	241135	28	1	seg0.11	300
+1.2363	RAND pairs reject 87	132673	28	1	seg0.15	300
+1.2363	RAND pairs reject 87	161342	1	1	seg0.12	300
+1.2363	RAND pairs reject 87	379093	1	0	seg0.7	300
+1.2363	RAND pairs reject 87	240613	1	1	seg0.8	300
+1.2363	RAND pairs reject 87	112770	28	1	seg0.13	300
+1.2363	RAND triples mod 29	103292	28	0	seg0.14	300
+1.2363	RAND pairs reject 87	407651	1	1	seg0.13	300
+1.2363	RAND triples mod 29	246378	1	0	seg0.11	300
+1.2363	RAND pairs reject 87	349395	28	0	seg0.11	300
+1.2363	RAND digits	285148	28	1	seg0.12	300
+1.2363	RAND digits	448484	1	1	seg0.13	300
+1.2363	RAND digit prefix sum	789448	28	1	seg0.13	300
+1.2363	RAND digit prefix sum	209357	28	1	seg0.11	300
+1.2363	RAND digit prefix sum	273773	28	1	seg0.14	300
+1.2363	RAND digits	510293	1	0	seg0.12	300
+1.2363	RAND digit prefix sum	149797	28	1	seg0.15	300
+1.2363	RAND digit prefix sum	667722	28	1	seg0.9	300
+1.2363	RAND digit prefix sum	524534	28	1	seg0.13	300
+1.2363	RAND digit prefix sum	926242	1	1	seg0.11	300
+1.2363	RAND digit prefix sum	937613	28	0	seg0.11	300
+1.2363	RAND digit prefix sum	937614	28	0	seg0.11	300
+1.2363	RAND digit prefix sum	957838	28	1	seg0.12	300
+1.2363	RAND digit prefix sum	957842	28	1	seg0.12	300
+1.2363	RAND pairs reject 87	191496	28	0	seg0.15	300
+1.2357	RAND digit prefix sum	620408	28	1	seg0.14	300
+1.2357	RAND pairs reject 87	106181	1	1	seg0.11	300
+1.2357	RAND pairs reject 87	110613	1	0	seg0.12	300
+1.2357	RAND pairs reject 87	317183	28	0	seg0.15	300
+1.2357	RAND pairs reject 87	327897	28	1	seg0.7	300
+1.2357	RAND pairs reject 87	343502	28	0	seg0.11	300
+1.2357	RAND pairs reject 87	419228	1	1	seg0.8	300
+1.2357	RAND triples mod 29	162200	28	0	seg0.7	300
+1.2357	RAND triples mod 29	201451	1	0	seg0.13	300
+1.2357	RAND triples mod 29	115179	1	0	seg0.8	300
+1.2357	RAND pairs reject 87	105322	28	1	seg0.11	300
+1.2357	RAND pairs mod 29	398416	28	0	seg0.15	300
+1.2357	RAND pairs mod 29	67355	1	0	seg0.9	300
+1.2357	RAND pairs mod 29	259293	28	1	seg0.14	300
+1.2357	RAND pairs mod 29	262071	1	0	seg0.13	300
+1.2357	RAND pairs mod 29	50672	1	1	seg0.15	300
+1.2357	RAND digit prefix sum	279397	28	1	seg0.13	300
+1.2357	RAND pairs mod 29	469953	28	0	seg0.9	300
+1.2357	RAND triples reject 986	114017	1	0	seg0.11	300
+1.2357	RAND triples reject 986	302456	1	1	seg0.11	300
+1.2357	RAND digits	337784	28	1	seg0.8	300
+1.2357	RAND digits	79051	28	1	seg0.8	300
+1.2357	RAND digits	216344	28	0	seg0.12	300
+1.2357	RAND digit prefix sum	604703	28	1	seg0.9	300
+1.2357	RAND digit prefix sum	778699	28	1	seg0.14	300
+1.2357	RAND digit prefix sum	991793	1	0	seg0.15	300
+1.2357	RAND digit prefix sum	202388	1	1	seg0.14	300
+1.2357	RAND digit prefix sum	408248	1	1	seg0.12	300
+1.2357	RAND digit prefix sum	353823	28	1	seg0.11	300
+1.2357	RAND digit prefix sum	18383	1	1	seg0.7	300
+1.2357	RAND digit prefix sum	730720	28	1	seg0.13	300
+1.2357	RAND digit prefix sum	747030	1	0	seg0.12	300
+1.2357	RAND digit prefix sum	89831	28	1	seg0.9	300
+1.2357	RAND pairs mod 29	52916	28	1	seg0.15	300
+1.2350	RAND triples reject 986	264265	28	1	seg0.9	300
+1.2350	RAND digit prefix sum	337752	1	1	seg0.15	300
+1.2350	RAND pairs mod 29	171944	1	1	seg0.14	300
+1.2350	RAND triples reject 986	110559	28	0	seg0.12	300
+1.2350	RAND triples reject 986	121278	1	1	seg0.13	300
+1.2350	RAND triples reject 986	303294	1	1	seg0.9	300
+1.2350	RAND triples reject 986	326871	1	0	seg0.8	300
+1.2350	RAND digits	386219	28	0	seg0.12	300
+1.2350	RAND digits	5234	1	1	seg0.11	300
+1.2350	RAND digits	454108	1	1	seg0.14	300
+1.2350	RAND triples mod 29	23856	28	0	seg0.9	300
+1.2350	RAND triples mod 29	2788	28	1	seg0.12	300
+1.2350	RAND pairs reject 87	398705	28	1	seg0.13	300
+1.2350	RAND triples mod 29	101938	28	1	seg0.7	300
+1.2350	RAND triples mod 29	116353	1	1	seg0.11	300
+1.2350	RAND pairs reject 87	70571	28	0	seg0.11	300
+1.2350	RAND pairs reject 87	217475	28	0	seg0.11	300
+1.2350	RAND pairs reject 87	292979	28	0	seg0.12	300
+1.2350	RAND digit prefix sum	602480	28	1	seg0.15	300
+1.2350	RAND digit prefix sum	777410	28	1	seg0.7	300
+1.2350	RAND digit prefix sum	178669	1	0	seg0.8	300
+1.2350	RAND digit prefix sum	957106	28	1	seg0.14	300
+1.2350	RAND digit prefix sum	326785	1	1	seg0.9	300
+1.2344	RAND digit prefix sum	646310	1	1	seg0.11	300
+1.2344	RAND triples mod 29	101605	1	1	seg0.7	300
+1.2344	RAND triples mod 29	8570	28	1	seg0.9	300
+1.2344	RAND triples mod 29	104026	1	0	seg0.8	300
+1.2344	RAND triples mod 29	52505	28	1	seg0.15	300
+1.2344	RAND pairs reject 87	357562	28	0	seg0.14	300
+1.2344	RAND triples mod 29	292754	1	1	seg0.8	300
+1.2344	RAND digits	321937	28	1	seg0.12	300
+1.2344	RAND digits	491781	1	1	seg0.9	300
+1.2344	RAND digits	885310	28	0	seg0.8	300
+1.2344	RAND digits	912639	1	1	seg0.14	300
+1.2344	RAND digits	7908	28	0	seg0.8	300
+1.2344	RAND digits	221552	1	1	seg0.14	300
+1.2344	RAND triples mod 29	122030	1	0	seg0.9	300
+1.2344	RAND triples mod 29	145379	28	0	seg0.12	300
+1.2344	RAND triples reject 986	298432	1	1	seg0.13	300
+1.2344	RAND pairs reject 87	397561	1	0	seg0.14	300
+1.2344	RAND triples reject 986	292677	28	1	seg0.9	300
+1.2344	RAND pairs mod 29	444476	1	1	seg0.8	300
+1.2344	RAND pairs mod 29	135911	1	0	seg0.12	300
+1.2344	RAND pairs mod 29	253770	1	0	seg0.13	300
+1.2344	RAND pairs mod 29	307515	28	0	seg0.14	300
+1.2344	RAND pairs mod 29	152639	28	1	seg0.15	300
+1.2344	RAND pairs mod 29	75478	1	0	seg0.7	300
+1.2344	RAND triples reject 986	60272	28	1	seg0.13	300
+1.2344	RAND triples reject 986	294737	28	1	seg0.7	300
+1.2344	RAND digits	291002	28	1	seg0.14	300
+1.2344	RAND digit prefix sum	711730	28	1	seg0.7	300
+1.2344	RAND digit prefix sum	902763	28	0	seg0.9	300
+1.2344	RAND digit prefix sum	72141	1	1	seg0.8	300
+1.2344	RAND digit prefix sum	77630	28	1	seg0.13	300
+1.2344	RAND digit prefix sum	31003	1	1	seg0.9	300
+1.2344	RAND digit prefix sum	429324	28	0	seg0.14	300
+1.2344	RAND pairs reject 87	70572	28	0	seg0.11	300
+1.2337	RAND digit prefix sum	526937	28	1	seg0.13	300
+1.2337	RAND pairs reject 87	186476	28	0	seg0.12	300
+1.2337	RAND pairs reject 87	29989	28	1	seg0.14	300
+1.2337	RAND pairs reject 87	205177	1	1	seg0.8	300
+1.2337	RAND pairs reject 87	12880	1	1	seg0.12	300
+1.2337	RAND digits	949875	1	1	seg0.13	300
+1.2337	RAND digits	949873	1	1	seg0.13	300
+1.2337	RAND digits	616508	1	0	seg0.12	300
+1.2337	RAND digits	794303	28	0	seg0.14	300
+1.2337	RAND digits	398522	28	1	seg0.12	300
+1.2337	RAND digits	180622	28	1	seg0.14	300
+1.2337	RAND pairs reject 87	204789	28	0	seg0.15	300
+1.2337	RAND pairs reject 87	31106	28	1	seg0.7	300
+1.2337	RAND pairs reject 87	215070	1	0	seg0.8	300
+1.2337	RAND triples mod 29	321722	1	0	seg0.14	300
+1.2337	RAND triples reject 986	250413	1	0	seg0.8	300
+1.2337	RAND triples reject 986	121628	28	0	seg0.9	300
+1.2337	RAND triples reject 986	298306	1	0	seg0.8	300
+1.2337	RAND pairs mod 29	139400	28	0	seg0.13	300
+1.2337	RAND pairs mod 29	367608	1	1	seg0.9	300
+1.2337	RAND triples reject 986	31834	28	1	seg0.9	300
+1.2337	RAND triples reject 986	68650	1	0	seg0.14	300
+1.2337	RAND digit prefix sum	518396	28	0	seg0.14	300
+1.2337	RAND digit prefix sum	996637	1	1	seg0.15	300
+1.2337	RAND digit prefix sum	620346	28	1	seg0.14	300
+1.2337	RAND triples reject 986	197592	1	0	seg0.14	300
+1.2337	RAND digit prefix sum	654778	28	1	seg0.8	300
+1.2337	RAND digit prefix sum	765081	28	0	seg0.7	300
+1.2337	RAND digit prefix sum	921996	1	0	seg0.9	300
+1.2337	RAND digit prefix sum	277528	28	0	seg0.12	300
+1.2337	RAND digit prefix sum	803389	28	0	seg0.7	300
+1.2337	RAND digit prefix sum	88050	28	1	seg0.9	300
+1.2337	RAND digit prefix sum	440092	1	0	seg0.15	300
+1.2337	RAND digit prefix sum	222719	1	1	seg0.9	300
+1.2337	RAND digit prefix sum	573662	28	1	seg0.13	300
+1.2337	RAND digit prefix sum	266127	28	0	seg0.13	300
+1.2337	RAND triples reject 986	71042	28	1	seg0.15	300
+1.2337	RAND pairs mod 29	465877	1	1	seg0.9	300
+1.2331	RAND pairs reject 87	213680	28	0	seg0.15	300
+1.2331	RAND pairs reject 87	332843	1	1	seg0.9	300
+1.2331	RAND triples mod 29	9038	1	0	seg0.13	300
+1.2331	RAND triples mod 29	228848	1	0	seg0.7	300
+1.2331	RAND triples mod 29	182341	1	0	seg0.13	300
+1.2331	RAND pairs reject 87	104132	1	1	seg0.13	300
+1.2331	RAND pairs mod 29	171942	1	1	seg0.14	300
+1.2331	RAND pairs reject 87	260872	1	0	seg0.8	300
+1.2331	RAND pairs reject 87	104129	1	1	seg0.13	300
+1.2331	RAND pairs mod 29	108069	28	1	seg0.14	300
+1.2331	RAND pairs mod 29	315877	1	1	seg0.9	300
+1.2331	RAND pairs mod 29	316509	1	1	seg0.14	300
+1.2331	RAND triples reject 986	22303	28	0	seg0.15	300
+1.2331	RAND triples reject 986	185008	28	0	seg0.14	300
+1.2331	RAND pairs mod 29	476441	28	0	seg0.13	300
+1.2331	RAND digits	227678	28	0	seg0.8	300
+1.2331	RAND digits	735919	1	1	seg0.15	300
+1.2331	RAND digits	794302	28	0	seg0.14	300
+1.2331	RAND digits	669041	1	0	seg0.12	300
+1.2331	RAND digits	932413	1	0	seg0.8	300
+1.2331	RAND triples mod 29	307568	1	0	seg0.14	300
+1.2331	RAND triples reject 986	154188	1	0	seg0.8	300
+1.2331	RAND pairs mod 29	432595	1	0	seg0.15	300
+1.2331	RAND pairs mod 29	433287	1	0	seg0.11	300
+1.2331	RAND pairs reject 87	291111	28	1	seg0.7	300
+1.2331	RAND triples mod 29	103293	28	0	seg0.14	300
+1.2331	RAND pairs reject 87	415699	1	1	seg0.12	300
+1.2331	RAND triples mod 29	110744	1	1	seg0.13	300
+1.2331	RAND triples mod 29	302178	1	1	seg0.7	300
+1.2331	RAND digit prefix sum	782834	28	0	seg0.14	300
+1.2331	RAND digit prefix sum	144224	28	1	seg0.13	300
+1.2331	RAND digit prefix sum	264097	28	0	seg0.13	300
+1.2331	RAND digit prefix sum	202386	1	1	seg0.14	300
+1.2331	RAND digit prefix sum	136015	28	0	seg0.15	300
+1.2331	RAND digit prefix sum	480586	28	0	seg0.11	300
+1.2331	RAND digit prefix sum	202394	1	1	seg0.14	300
+1.2331	RAND digit prefix sum	867875	28	0	seg0.7	300
+1.2331	RAND digit prefix sum	187350	28	0	seg0.8	300
+1.2331	RAND digit prefix sum	978324	28	1	seg0.14	300
+1.2331	RAND digit prefix sum	874280	28	0	seg0.14	300
+1.2331	RAND digit prefix sum	998681	28	0	seg0.7	300
+1.2331	RAND triples mod 29	1033	1	1	seg0.12	300
+1.2331	RAND triples reject 986	278245	1	1	seg0.9	300
+1.2324	RAND digit prefix sum	216385	28	1	seg0.9	300
+1.2324	RAND pairs mod 29	318989	1	1	seg0.15	300
+1.2324	RAND triples reject 986	52828	28	1	seg0.14	300
+1.2324	RAND triples reject 986	14321	28	1	seg0.9	300
+1.2324	RAND pairs mod 29	348	1	0	seg0.12	300
+1.2324	RAND triples reject 986	193095	28	1	seg0.13	300
+1.2324	RAND pairs mod 29	91027	1	0	seg0.13	300
+1.2324	RAND digits	750987	28	1	seg0.12	300
+1.2324	RAND digits	753343	1	0	seg0.11	300
+1.2324	RAND digits	179786	28	0	seg0.14	300
+1.2324	RAND digits	490028	1	1	seg0.12	300
+1.2324	RAND digits	221556	28	0	seg0.7	300
+1.2324	RAND digits	223370	1	1	seg0.14	300
+1.2324	RAND digits	780771	1	0	seg0.14	300
+1.2324	RAND digits	691336	28	1	seg0.14	300
+1.2324	RAND triples mod 29	135207	1	1	seg0.15	300
+1.2324	RAND pairs reject 87	294793	1	0	seg0.11	300
+1.2324	RAND pairs reject 87	366000	1	0	seg0.9	300
+1.2324	RAND pairs reject 87	103088	28	0	seg0.14	300
+1.2324	RAND triples mod 29	129332	1	0	seg0.7	300
+1.2324	RAND triples mod 29	244207	1	0	seg0.14	300
+1.2324	RAND digit prefix sum	844529	28	1	seg0.12	300
+1.2324	RAND digit prefix sum	617198	28	1	seg0.14	300
+1.2324	RAND digit prefix sum	781633	28	0	seg0.14	300
+1.2324	RAND digit prefix sum	781634	28	0	seg0.14	300
+1.2324	RAND digit prefix sum	169997	28	1	seg0.8	300
+1.2324	RAND digit prefix sum	216383	28	1	seg0.9	300
+1.2324	RAND digit prefix sum	814250	1	1	seg0.15	300
+1.2324	RAND digit prefix sum	785298	1	1	seg0.12	300
+1.2324	RAND digit prefix sum	741880	28	0	seg0.7	300
+1.2324	RAND pairs mod 29	162975	28	0	seg0.12	300
+1.2318	RAND triples mod 29	213166	1	1	seg0.9	300
+1.2318	RAND digits	149643	1	0	seg0.14	300
+1.2318	RAND digits	512556	28	1	seg0.14	300
+1.2318	RAND digits	927426	28	1	seg0.13	300
+1.2318	RAND digits	63601	1	0	seg0.12	300
+1.2318	RAND triples reject 986	213829	28	0	seg0.14	300
+1.2318	RAND pairs mod 29	42971	28	0	seg0.8	300
+1.2318	RAND pairs mod 29	241577	28	1	seg0.11	300
+1.2318	RAND triples reject 986	327281	28	1	seg0.7	300
+1.2318	RAND digit prefix sum	692680	28	0	seg0.14	300
+1.2318	RAND pairs mod 29	275776	28	0	seg0.15	300
+1.2318	RAND triples mod 29	244206	1	0	seg0.14	300
+1.2318	RAND triples mod 29	101359	28	0	seg0.7	300
+1.2318	RAND pairs reject 87	170825	28	0	seg0.11	300
+1.2318	RAND pairs reject 87	370752	1	0	seg0.12	300
+1.2318	RAND digits	602559	28	0	seg0.12	300
+1.2318	RAND digits	142433	28	0	seg0.12	300
+1.2318	RAND pairs mod 29	344741	1	1	seg0.7	300
+1.2318	RAND pairs mod 29	435158	28	1	seg0.12	300
+1.2318	RAND triples reject 986	159010	28	0	seg0.11	300
+1.2318	RAND pairs mod 29	488749	28	0	seg0.15	300
+1.2318	RAND pairs mod 29	257505	1	0	seg0.7	300
+1.2318	RAND digits	352165	1	0	seg0.7	300
+1.2318	RAND digits	582193	1	0	seg0.11	300
+1.2318	RAND digits	303533	28	1	seg0.11	300
+1.2318	RAND digit prefix sum	731157	28	1	seg0.13	300
+1.2318	RAND digit prefix sum	105495	28	1	seg0.13	300
+1.2318	RAND digit prefix sum	329677	28	0	seg0.8	300
+1.2318	RAND digit prefix sum	291184	28	0	seg0.15	300
+1.2318	RAND digit prefix sum	700071	28	0	seg0.14	300
+1.2318	RAND digit prefix sum	295314	1	1	seg0.13	300
+1.2318	RAND digit prefix sum	5085	1	0	seg0.9	300
+1.2318	RAND digit prefix sum	338281	28	1	seg0.14	300
+1.2318	RAND digit prefix sum	961825	1	1	seg0.9	300
+1.2318	RAND digit prefix sum	14240	1	1	seg0.8	300
+1.2318	RAND digit prefix sum	431616	28	0	seg0.14	300
+1.2318	RAND digit prefix sum	874282	28	0	seg0.14	300
+1.2318	RAND digit prefix sum	875481	28	1	seg0.9	300
+1.2318	RAND pairs mod 29	344737	1	1	seg0.7	300
+1.2311	RAND digit prefix sum	33980	1	0	seg0.15	300
+1.2311	RAND pairs reject 87	349531	1	0	seg0.15	300
+1.2311	RAND pairs reject 87	431833	28	0	seg0.9	300
+1.2311	RAND pairs reject 87	190045	28	1	seg0.12	300
+1.2311	RAND triples reject 986	199590	1	1	seg0.14	300
+1.2311	RAND triples reject 986	241818	28	0	seg0.15	300
+1.2311	RAND pairs mod 29	135909	1	0	seg0.12	300
+1.2311	RAND pairs mod 29	463757	1	1	seg0.13	300
+1.2311	RAND triples reject 986	281208	1	1	seg0.7	300
+1.2311	RAND triples reject 986	121280	1	1	seg0.13	300
+1.2311	RAND digits	136667	28	1	seg0.14	300
+1.2311	RAND digits	705559	1	0	seg0.11	300
+1.2311	RAND triples mod 29	282724	1	0	seg0.15	300
+1.2311	RAND pairs reject 87	170892	28	0	seg0.7	300
+1.2311	RAND pairs reject 87	250066	28	0	seg0.8	300
+1.2311	RAND digit prefix sum	976112	28	1	seg0.13	300
+1.2311	RAND digit prefix sum	985245	1	0	seg0.12	300
+1.2311	RAND digit prefix sum	217765	28	0	seg0.8	300
+1.2311	RAND digit prefix sum	299704	1	0	seg0.15	300
+1.2311	RAND digit prefix sum	326039	28	1	seg0.7	300
+1.2311	RAND digit prefix sum	279399	28	1	seg0.13	300
+1.2311	RAND digit prefix sum	617200	28	1	seg0.14	300
+1.2311	RAND pairs mod 29	30596	1	0	seg0.15	300
+1.2311	RAND digit prefix sum	420111	28	1	seg0.14	300
+1.2311	RAND digit prefix sum	14655	28	0	seg0.14	300
+1.2311	RAND digit prefix sum	963893	28	1	seg0.11	300
+1.2305	RAND digits	103989	28	0	seg0.14	300
+1.2305	RAND digits	432897	28	1	seg0.9	300
+1.2305	RAND digits	666881	28	1	seg0.11	300
+1.2305	RAND digits	310895	28	1	seg0.8	300
+1.2305	RAND pairs reject 87	278905	1	1	seg0.14	300
+1.2305	RAND triples mod 29	20251	1	1	seg0.9	300
+1.2305	RAND triples mod 29	51785	1	1	seg0.7	300
+1.2305	RAND triples mod 29	92318	28	0	seg0.7	300
+1.2305	RAND digits	540784	1	1	seg0.8	300
+1.2305	RAND digits	970649	28	0	seg0.12	300
+1.2305	RAND triples reject 986	321300	28	1	seg0.11	300
+1.2305	RAND triples reject 986	326861	1	0	seg0.7	300
+1.2305	RAND pairs mod 29	111689	28	0	seg0.8	300
+1.2305	RAND triples reject 986	250411	1	0	seg0.8	300
+1.2305	RAND digits	567432	28	1	seg0.12	300
+1.2305	RAND digits	157588	28	1	seg0.12	300
+1.2305	RAND pairs mod 29	148502	1	0	seg0.7	300
+1.2305	RAND digits	390408	1	1	seg0.8	300
+1.2305	RAND digit prefix sum	154743	28	1	seg0.7	300
+1.2305	RAND digit prefix sum	133719	28	1	seg0.12	300
+1.2305	RAND digit prefix sum	24945	1	1	seg0.8	300
+1.2305	RAND digit prefix sum	641950	28	1	seg0.13	300
+1.2305	RAND digit prefix sum	741855	28	1	seg0.7	300
+1.2305	RAND digit prefix sum	25682	28	1	seg0.8	300
+1.2305	RAND digit prefix sum	937265	28	1	seg0.14	300
+1.2298	RAND digits	313946	28	0	seg0.8	300
+1.2298	RAND pairs reject 87	348360	1	1	seg0.12	300
+1.2298	RAND pairs reject 87	28405	1	0	seg0.14	300
+1.2298	RAND pairs reject 87	106001	28	1	seg0.11	300
+1.2298	RAND pairs reject 87	422978	1	0	seg0.14	300
+1.2298	RAND triples mod 29	8566	28	1	seg0.9	300
+1.2298	RAND triples mod 29	8568	28	1	seg0.9	300
+1.2298	RAND triples mod 29	115649	28	0	seg0.13	300
+1.2298	RAND pairs reject 87	168057	1	0	seg0.13	300
+1.2298	RAND pairs reject 87	183109	1	1	seg0.9	300
+1.2298	RAND pairs reject 87	169012	28	1	seg0.11	300
+1.2298	RAND pairs reject 87	183111	1	1	seg0.9	300
+1.2298	RAND digits	936815	1	1	seg0.13	300
+1.2298	RAND digits	291004	28	1	seg0.14	300
+1.2298	RAND digits	440970	28	1	seg0.12	300
+1.2298	RAND digits	409768	28	0	seg0.7	300
+1.2298	RAND digits	649721	1	0	seg0.14	300
+1.2298	RAND digits	876779	1	1	seg0.14	300
+1.2298	RAND digits	933496	28	0	seg0.12	300
+1.2298	RAND digits	962037	1	0	seg0.9	300
+1.2298	RAND pairs reject 87	345666	1	0	seg0.12	300
+1.2298	RAND pairs mod 29	63375	1	0	seg0.14	300
+1.2298	RAND pairs mod 29	22266	28	0	seg0.7	300
+1.2298	RAND pairs mod 29	161629	28	1	seg0.12	300
+1.2298	RAND pairs mod 29	276359	28	1	seg0.7	300
+1.2298	RAND pairs mod 29	329315	1	1	seg0.14	300
+1.2298	RAND pairs mod 29	15234	28	0	seg0.7	300
+1.2298	RAND triples reject 986	154705	28	1	seg0.9	300
+1.2298	RAND pairs reject 87	70573	28	0	seg0.11	300
+1.2298	RAND digit prefix sum	456470	28	1	seg0.9	300
+1.2298	RAND digit prefix sum	278813	28	1	seg0.15	300
+1.2298	RAND digit prefix sum	462218	28	1	seg0.13	300
+1.2298	RAND digit prefix sum	462220	28	1	seg0.13	300
+1.2298	RAND digit prefix sum	338832	1	1	seg0.11	300
+1.2298	RAND digit prefix sum	568817	28	0	seg0.14	300
+1.2298	RAND digit prefix sum	294228	1	1	seg0.12	300
+1.2298	RAND digit prefix sum	28051	1	1	seg0.8	300
+1.2298	RAND digit prefix sum	170024	28	1	seg0.14	300
+1.2298	RAND digit prefix sum	187348	28	1	seg0.8	300
+1.2298	RAND digit prefix sum	187350	28	1	seg0.8	300
+1.2298	RAND digit prefix sum	819943	1	0	seg0.8	300
+1.2298	RAND digit prefix sum	963844	28	0	seg0.13	300
+1.2298	RAND digit prefix sum	974860	28	0	seg0.14	300
+1.2298	RAND pairs reject 87	320912	28	0	seg0.9	300
+1.2298	RAND pairs reject 87	320911	28	0	seg0.9	300
+1.2298	RAND triples reject 986	273641	28	1	seg0.8	300
+1.2292	RAND triples reject 986	222401	1	1	seg0.7	300
+1.2292	RAND digits	261444	28	0	seg0.12	300
+1.2292	RAND digits	598719	1	0	seg0.12	300
+1.2292	RAND digits	677557	1	0	seg0.8	300
+1.2292	RAND digits	972885	28	1	seg0.11	300
+1.2292	RAND triples mod 29	14891	1	0	seg0.13	300
+1.2292	RAND pairs reject 87	242277	1	0	seg0.12	300
+1.2292	RAND pairs reject 87	337250	28	1	seg0.11	300
+1.2292	RAND triples reject 986	125589	1	0	seg0.14	300
+1.2292	RAND pairs mod 29	4309	28	1	seg0.14	300
+1.2292	RAND pairs mod 29	77768	28	0	seg0.9	300
+1.2292	RAND pairs mod 29	163935	28	0	seg0.11	300
+1.2292	RAND pairs mod 29	431755	1	1	seg0.8	300
+1.2292	RAND pairs reject 87	72521	28	0	seg0.12	300
+1.2292	RAND pairs reject 87	116353	28	1	seg0.11	300
+1.2292	RAND triples mod 29	108191	28	0	seg0.9	300
+1.2292	RAND triples mod 29	205738	1	0	seg0.14	300
+1.2292	RAND triples mod 29	76951	28	0	seg0.7	300
+1.2292	RAND pairs reject 87	43589	28	0	seg0.9	300
+1.2292	RAND digit prefix sum	903368	28	0	seg0.12	300
+1.2292	RAND digit prefix sum	72400	1	0	seg0.11	300
+1.2292	RAND digit prefix sum	443014	28	0	seg0.14	300
+1.2292	RAND digit prefix sum	454591	28	0	seg0.7	300
+1.2292	RAND digit prefix sum	72143	1	1	seg0.8	300
+1.2292	RAND digit prefix sum	489908	28	0	seg0.9	300
+1.2292	RAND digit prefix sum	515303	1	1	seg0.15	300
+1.2292	RAND digit prefix sum	48598	1	0	seg0.15	300
+1.2292	RAND digit prefix sum	190072	28	1	seg0.11	300
+1.2292	RAND digit prefix sum	789610	28	1	seg0.13	300
+1.2292	RAND digit prefix sum	612385	28	0	seg0.8	300
+1.2292	RAND digit prefix sum	636662	28	1	seg0.12	300
+1.2292	RAND digit prefix sum	750389	28	1	seg0.12	300
+1.2292	RAND digit prefix sum	727914	1	1	seg0.11	300
+1.2292	RAND digit prefix sum	766848	1	1	seg0.7	300
+1.2292	RAND digit prefix sum	719222	28	1	seg0.14	300
+1.2292	RAND digit prefix sum	272684	28	1	seg0.14	300
+1.2292	RAND pairs reject 87	292980	28	0	seg0.12	300
+1.2292	RAND triples mod 29	302446	28	1	seg0.13	300
+1.2292	RAND digits	523978	1	0	seg0.12	300
+1.2285	RAND triples reject 986	149654	1	1	seg0.11	300
+1.2285	RAND pairs reject 87	112391	28	0	seg0.8	300
+1.2285	RAND pairs reject 87	330950	1	1	seg0.13	300
+1.2285	RAND pairs reject 87	253352	1	0	seg0.7	300
+1.2285	RAND pairs reject 87	314895	1	1	seg0.11	300
+1.2285	RAND pairs reject 87	182326	1	0	seg0.13	300
+1.2285	RAND digits	972441	28	1	seg0.12	300
+1.2285	RAND digits	431014	28	1	seg0.12	300
+1.2285	RAND digits	203784	28	0	seg0.14	300
+1.2285	RAND digits	454112	1	1	seg0.14	300
+1.2285	RAND triples mod 29	216927	28	1	seg0.13	300
+1.2285	RAND triples mod 29	14201	28	0	seg0.9	300
+1.2285	RAND pairs reject 87	385904	28	1	seg0.9	300
+1.2285	RAND triples mod 29	82500	1	0	seg0.12	300
+1.2285	RAND pairs reject 87	431831	28	0	seg0.9	300
+1.2285	RAND digits	472555	28	0	seg0.12	300
+1.2285	RAND digits	522060	1	0	seg0.11	300
+1.2285	RAND digits	564588	28	1	seg0.12	300
+1.2285	RAND digits	819833	28	1	seg0.7	300
+1.2285	RAND triples mod 29	215202	1	1	seg0.12	300
+1.2285	RAND digits	996851	1	0	seg0.12	300
+1.2285	RAND triples reject 986	17805	1	1	seg0.14	300
+1.2285	RAND triples reject 986	121626	28	0	seg0.9	300
+1.2285	RAND triples mod 29	261964	28	1	seg0.12	300
+1.2285	RAND pairs reject 87	300397	28	0	seg0.12	300
+1.2285	RAND pairs mod 29	364644	28	1	seg0.14	300
+1.2285	RAND triples reject 986	314857	28	0	seg0.14	300
+1.2285	RAND triples reject 986	319055	28	1	seg0.14	300
+1.2285	RAND pairs mod 29	38143	28	0	seg0.12	300
+1.2285	RAND digit prefix sum	507369	1	1	seg0.8	300
+1.2285	RAND digit prefix sum	549023	28	0	seg0.9	300
+1.2285	RAND digit prefix sum	611651	28	0	seg0.7	300
+1.2285	RAND digit prefix sum	203323	28	1	seg0.11	300
+1.2285	RAND digit prefix sum	294341	28	1	seg0.14	300
+1.2285	RAND digit prefix sum	239616	1	1	seg0.7	300
+1.2285	RAND digit prefix sum	77162	1	1	seg0.8	300
+1.2285	RAND digit prefix sum	667724	28	1	seg0.9	300
+1.2285	RAND digit prefix sum	371823	28	0	seg0.14	300
+1.2285	RAND digit prefix sum	66839	28	0	seg0.13	300
+1.2285	RAND digit prefix sum	893800	1	1	seg0.15	300
+1.2285	RAND digit prefix sum	929746	28	1	seg0.11	300
+1.2285	RAND digit prefix sum	146372	28	0	seg0.11	300
+1.2285	RAND digit prefix sum	687789	28	0	seg0.14	300
+1.2285	RAND digit prefix sum	948648	28	0	seg0.14	300
+1.2285	RAND digit prefix sum	90380	28	1	seg0.7	300
+1.2285	RAND digit prefix sum	448475	1	0	seg0.15	300
+1.2285	RAND digit prefix sum	822138	28	1	seg0.14	300
+1.2285	RAND pairs mod 29	569	28	1	seg0.9	300
+1.2285	RAND pairs reject 87	34768	28	1	seg0.13	300
+1.2285	RAND pairs mod 29	108067	28	1	seg0.14	300
+1.2279	RAND digit prefix sum	572010	28	0	seg0.7	300
+1.2279	RAND triples reject 986	317416	1	1	seg0.15	300
+1.2279	RAND digits	544288	28	1	seg0.8	300
+1.2279	RAND digits	571773	1	0	seg0.9	300
+1.2279	RAND digits	571774	1	0	seg0.9	300
+1.2279	RAND digits	404531	28	0	seg0.11	300
+1.2279	RAND digits	598391	1	1	seg0.12	300
+1.2279	RAND digits	798463	1	0	seg0.12	300
+1.2279	RAND digits	6130	28	0	seg0.14	300
+1.2279	RAND pairs reject 87	409330	28	0	seg0.7	300
+1.2279	RAND pairs reject 87	108666	1	1	seg0.15	300
+1.2279	RAND pairs reject 87	225222	1	1	seg0.9	300
+1.2279	RAND pairs reject 87	326257	28	1	seg0.7	300
+1.2279	RAND pairs reject 87	202074	1	1	seg0.12	300
+1.2279	RAND pairs reject 87	168056	1	0	seg0.13	300
+1.2279	RAND pairs reject 87	282060	28	0	seg0.9	300
+1.2279	RAND triples mod 29	224852	28	1	seg0.12	300
+1.2279	RAND triples mod 29	294450	28	1	seg0.8	300
+1.2279	RAND triples mod 29	331158	28	1	seg0.12	300
+1.2279	RAND pairs reject 87	337082	28	0	seg0.12	300
+1.2279	RAND pairs reject 87	110612	1	0	seg0.12	300
+1.2279	RAND digits	960760	28	0	seg0.7	300
+1.2279	RAND digits	989873	1	1	seg0.11	300
+1.2279	RAND digits	539697	1	1	seg0.12	300
+1.2279	RAND pairs mod 29	485512	28	0	seg0.14	300
+1.2279	RAND pairs mod 29	271316	1	1	seg0.11	300
+1.2279	RAND pairs mod 29	441	28	0	seg0.8	300
+1.2279	RAND pairs mod 29	485511	28	0	seg0.14	300
+1.2279	RAND pairs mod 29	42932	1	0	seg0.8	300
+1.2279	RAND digit prefix sum	943027	28	0	seg0.11	300
+1.2279	RAND digit prefix sum	494058	28	1	seg0.7	300
+1.2279	RAND digit prefix sum	515519	28	0	seg0.8	300
+1.2279	RAND digit prefix sum	520671	28	1	seg0.8	300
+1.2279	RAND digit prefix sum	879950	28	1	seg0.9	300
+1.2279	RAND digit prefix sum	880469	28	1	seg0.13	300
+1.2279	RAND digit prefix sum	892528	1	1	seg0.12	300
+1.2279	RAND digit prefix sum	747978	1	1	seg0.14	300
+1.2279	RAND digit prefix sum	314409	1	1	seg0.7	300
+1.2279	RAND digit prefix sum	20297	1	1	seg0.15	300
+1.2279	RAND pairs mod 29	394039	1	1	seg0.12	300
+1.2279	RAND digit prefix sum	996641	1	1	seg0.15	300
+1.2279	RAND digit prefix sum	914647	28	1	seg0.12	300
+1.2279	RAND digit prefix sum	857796	28	0	seg0.7	300
+1.2279	RAND digit prefix sum	797126	1	1	seg0.9	300
+1.2279	RAND digit prefix sum	802650	28	1	seg0.12	300
+1.2279	RAND digit prefix sum	146371	28	0	seg0.11	300
+1.2279	RAND digit prefix sum	460599	1	0	seg0.9	300
+1.2279	RAND digit prefix sum	692683	28	0	seg0.14	300
+1.2279	RAND digit prefix sum	965356	28	1	seg0.13	300
+1.2279	RAND digit prefix sum	965358	28	1	seg0.13	300
+1.2279	RAND digit prefix sum	973594	1	0	seg0.12	300
+1.2279	RAND digit prefix sum	482957	28	1	seg0.15	300
+1.2279	RAND digit prefix sum	483543	1	1	seg0.15	300
+1.2279	RAND pairs mod 29	409533	28	0	seg0.15	300
+1.2279	RAND triples reject 986	166331	28	0	seg0.9	300
+1.2279	RAND pairs mod 29	492707	1	0	seg0.13	300
+1.2272	RAND digit prefix sum	872617	28	1	seg0.11	300
+1.2272	RAND triples reject 986	60851	28	1	seg0.7	300
+1.2272	RAND digits	258322	1	0	seg0.11	300
+1.2272	RAND digits	771025	28	1	seg0.12	300
+1.2272	RAND digits	271902	28	1	seg0.11	300
+1.2272	RAND digits	778362	28	0	seg0.12	300
+1.2272	RAND digits	464781	1	1	seg0.14	300
+1.2272	RAND digits	154007	28	1	seg0.9	300
+1.2272	RAND digits	345886	1	1	seg0.14	300
+1.2272	RAND digits	640009	1	0	seg0.12	300
+1.2272	RAND digits	680336	1	0	seg0.12	300
+1.2272	RAND digits	696710	1	1	seg0.14	300
+1.2272	RAND digits	946969	28	0	seg0.12	300
+1.2272	RAND digits	669040	1	0	seg0.12	300
+1.2272	RAND digits	696693	1	0	seg0.11	300
+1.2272	RAND digits	696708	1	1	seg0.14	300
+1.2272	RAND pairs mod 29	309639	28	1	seg0.9	300
+1.2272	RAND pairs mod 29	257522	28	1	seg0.14	300
+1.2272	RAND pairs mod 29	135910	1	0	seg0.12	300
+1.2272	RAND pairs mod 29	136595	28	0	seg0.14	300
+1.2272	RAND triples reject 986	193093	28	1	seg0.13	300
+1.2272	RAND pairs mod 29	40736	1	0	seg0.15	300
+1.2272	RAND triples reject 986	197209	1	0	seg0.11	300
+1.2272	RAND pairs mod 29	40735	1	0	seg0.15	300
+1.2272	RAND pairs mod 29	395142	1	0	seg0.12	300
+1.2272	RAND pairs mod 29	136594	28	0	seg0.14	300
+1.2272	RAND pairs reject 87	365076	28	0	seg0.11	300
+1.2272	RAND triples mod 29	293513	1	0	seg0.7	300
+1.2272	RAND pairs reject 87	165539	1	0	seg0.14	300
+1.2272	RAND pairs reject 87	174904	1	1	seg0.11	300
+1.2272	RAND pairs reject 87	226735	28	1	seg0.8	300
+1.2272	RAND triples mod 29	93040	1	1	seg0.15	300
+1.2272	RAND triples mod 29	153992	1	1	seg0.7	300
+1.2272	RAND digit prefix sum	933205	28	0	seg0.11	300
+1.2272	RAND digit prefix sum	19931	1	1	seg0.12	300
+1.2272	RAND digit prefix sum	764066	1	1	seg0.15	300
+1.2272	RAND digit prefix sum	823778	28	0	seg0.13	300
+1.2272	RAND digit prefix sum	826390	28	1	seg0.15	300
+1.2272	RAND digit prefix sum	865097	1	1	seg0.7	300
+1.2272	RAND triples mod 29	244205	1	0	seg0.14	300
+1.2272	RAND digit prefix sum	517003	1	1	seg0.12	300
+1.2272	RAND digit prefix sum	501079	28	0	seg0.13	300
+1.2272	RAND digit prefix sum	906346	1	1	seg0.12	300
+1.2272	RAND digit prefix sum	279757	28	1	seg0.12	300
+1.2272	RAND digit prefix sum	515413	1	0	seg0.15	300
+1.2272	RAND digit prefix sum	250194	1	1	seg0.15	300
+1.2272	RAND digit prefix sum	96337	1	1	seg0.11	300
+1.2272	RAND digit prefix sum	125542	1	0	seg0.15	300
+1.2272	RAND digit prefix sum	312610	28	1	seg0.13	300
+1.2272	RAND digit prefix sum	326783	1	1	seg0.9	300
+1.2272	RAND digit prefix sum	408250	1	0	seg0.9	300
+1.2272	RAND digit prefix sum	146309	1	1	seg0.8	300
+1.2272	RAND digit prefix sum	461220	1	1	seg0.15	300
+1.2272	RAND triples reject 986	113976	28	0	seg0.8	300
+1.2272	RAND triples reject 986	125578	28	1	seg0.9	300
+1.2266	RAND digit prefix sum	191869	28	1	seg0.9	300
+1.2266	RAND digits	472556	28	0	seg0.12	300
+1.2266	RAND digits	586056	1	1	seg0.12	300
+1.2266	RAND digits	528634	28	0	seg0.8	300
+1.2266	RAND digits	598718	1	0	seg0.12	300
+1.2266	RAND digits	337782	28	1	seg0.8	300
+1.2266	RAND triples mod 29	269684	28	0	seg0.9	300
+1.2266	RAND triples mod 29	114097	1	1	seg0.8	300
+1.2266	RAND pairs reject 87	113871	28	1	seg0.7	300
+1.2266	RAND triples mod 29	145376	28	0	seg0.12	300
+1.2266	RAND triples reject 986	314635	1	0	seg0.14	300
+1.2266	RAND pairs mod 29	217861	28	1	seg0.7	300
+1.2266	RAND pairs mod 29	351025	1	1	seg0.14	300
+1.2266	RAND triples reject 986	89297	28	0	seg0.15	300
+1.2266	RAND triples reject 986	24119	1	1	seg0.9	300
+1.2266	RAND triples reject 986	283619	1	1	seg0.15	300
+1.2266	RAND triples reject 986	141848	28	1	seg0.9	300
+1.2266	RAND pairs mod 29	492924	28	1	seg0.13	300
+1.2266	RAND pairs mod 29	364551	28	0	seg0.15	300
+1.2266	RAND triples reject 986	227055	28	1	seg0.14	300
+1.2266	RAND triples reject 986	234019	28	1	seg0.9	300
+1.2266	RAND pairs mod 29	48303	28	0	seg0.8	300
+1.2266	RAND pairs mod 29	34581	1	0	seg0.7	300
+1.2266	RAND pairs mod 29	114844	1	0	seg0.8	300
+1.2266	RAND triples reject 986	297588	1	0	seg0.8	300
+1.2266	RAND pairs mod 29	148501	1	0	seg0.7	300
+1.2266	RAND pairs mod 29	3033	28	0	seg0.11	300
+1.2266	RAND triples reject 986	311406	28	1	seg0.8	300
+1.2266	RAND digits	483792	28	0	seg0.13	300
+1.2266	RAND triples mod 29	268976	28	0	seg0.9	300
+1.2266	RAND pairs reject 87	380137	1	0	seg0.9	300
+1.2266	RAND pairs reject 87	138208	28	0	seg0.7	300
+1.2266	RAND triples mod 29	1210	28	0	seg0.15	300
+1.2266	RAND triples mod 29	37917	28	1	seg0.9	300
+1.2266	RAND digits	946968	28	0	seg0.12	300
+1.2266	RAND digits	925543	28	1	seg0.11	300
+1.2266	RAND digit prefix sum	539426	1	0	seg0.15	300
+1.2266	RAND digit prefix sum	704347	28	1	seg0.14	300
+1.2266	RAND digit prefix sum	271418	28	0	seg0.9	300
+1.2266	RAND digit prefix sum	879677	28	1	seg0.14	300
+1.2266	RAND digit prefix sum	680200	28	1	seg0.7	300
+1.2266	RAND digit prefix sum	203321	28	1	seg0.11	300
+1.2266	RAND digit prefix sum	8067	1	1	seg0.15	300
+1.2266	RAND digit prefix sum	438527	28	1	seg0.11	300
+1.2266	RAND digit prefix sum	218505	1	0	seg0.11	300
+1.2266	RAND digit prefix sum	288222	28	0	seg0.14	300
+1.2266	RAND digit prefix sum	227904	28	1	seg0.11	300
+1.2266	RAND digits	34964	1	0	seg0.13	300
+1.2266	RAND digit prefix sum	477477	1	1	seg0.15	300
+1.2266	RAND digit prefix sum	52595	1	1	seg0.8	300
+1.2266	RAND digit prefix sum	976110	28	1	seg0.13	300
+1.2266	RAND digit prefix sum	520669	28	1	seg0.8	300
+1.2266	RAND digit prefix sum	395460	1	0	seg0.8	300
+1.2266	RAND digit prefix sum	75435	28	0	seg0.11	300
+1.2266	RAND digit prefix sum	144226	28	1	seg0.13	300
+1.2266	RAND digit prefix sum	216939	1	0	seg0.12	300
+1.2266	RAND digit prefix sum	101790	28	1	seg0.14	300
+1.2266	RAND digit prefix sum	305751	1	1	seg0.15	300
+1.2266	RAND digits	464783	1	1	seg0.14	300
+1.2266	RAND triples mod 29	161878	1	0	seg0.8	300
+1.2260	RAND digit prefix sum	863755	1	1	seg0.11	300
+1.2260	RAND pairs reject 87	339225	28	1	seg0.8	300
+1.2260	RAND pairs reject 87	318185	28	0	seg0.7	300
+1.2260	RAND triples mod 29	218023	28	0	seg0.12	300
+1.2260	RAND pairs reject 87	304684	1	1	seg0.8	300
+1.2260	RAND triples mod 29	52503	28	1	seg0.15	300
+1.2260	RAND triples mod 29	25012	1	0	seg0.14	300
+1.2260	RAND triples mod 29	318122	1	1	seg0.15	300
+1.2260	RAND triples mod 29	300517	28	0	seg0.8	300
+1.2260	RAND digits	227008	1	1	seg0.12	300
+1.2260	RAND digits	39027	28	0	seg0.12	300
+1.2260	RAND digits	100079	1	0	seg0.15	300
+1.2260	RAND pairs mod 29	276357	28	1	seg0.7	300
+1.2260	RAND triples reject 986	279830	1	1	seg0.8	300
+1.2260	RAND triples reject 986	298198	28	0	seg0.9	300
+1.2260	RAND pairs mod 29	112502	28	0	seg0.7	300
+1.2260	RAND pairs mod 29	57576	28	1	seg0.12	300
+1.2260	RAND triples reject 986	48214	28	1	seg0.15	300
+1.2260	RAND triples reject 986	55002	28	0	seg0.7	300
+1.2260	RAND triples reject 986	106256	1	1	seg0.11	300
+1.2260	RAND pairs mod 29	328416	28	0	seg0.14	300
+1.2260	RAND pairs mod 29	185665	28	0	seg0.13	300
+1.2260	RAND pairs mod 29	325390	1	0	seg0.15	300
+1.2260	RAND pairs mod 29	48302	28	0	seg0.8	300
+1.2260	RAND triples mod 29	206974	1	1	seg0.7	300
+1.2260	RAND digits	321939	28	1	seg0.12	300
+1.2260	RAND digits	439157	1	1	seg0.12	300
+1.2260	RAND digits	587798	1	0	seg0.13	300
+1.2260	RAND digits	312457	28	0	seg0.12	300
+1.2260	RAND digits	225306	28	1	seg0.13	300
+1.2260	RAND triples mod 29	153431	28	1	seg0.12	300
+1.2260	RAND pairs reject 87	156987	1	0	seg0.8	300
+1.2260	RAND triples mod 29	172309	28	1	seg0.9	300
+1.2260	RAND digit prefix sum	401800	28	0	seg0.14	300
+1.2260	RAND digit prefix sum	11009	28	1	seg0.11	300
+1.2260	RAND digit prefix sum	812543	28	0	seg0.14	300
+1.2260	RAND digit prefix sum	700785	1	1	seg0.9	300
+1.2260	RAND digit prefix sum	38914	1	1	seg0.8	300
+1.2260	RAND triples mod 29	18931	1	0	seg0.9	300
+1.2260	RAND digit prefix sum	391463	28	0	seg0.12	300
+1.2260	RAND digit prefix sum	870316	1	1	seg0.15	300
+1.2260	RAND digit prefix sum	628210	28	1	seg0.11	300
+1.2260	RAND digit prefix sum	147654	1	0	seg0.9	300
+1.2260	RAND digit prefix sum	208517	28	0	seg0.11	300
+1.2260	RAND digit prefix sum	63619	1	1	seg0.9	300
+1.2260	RAND digit prefix sum	745657	1	1	seg0.11	300
+1.2260	RAND digit prefix sum	960677	1	0	seg0.8	300
+1.2260	RAND digit prefix sum	5429	1	1	seg0.15	300
+1.2260	RAND digit prefix sum	983221	28	1	seg0.14	300
+1.2260	RAND digits	125567	1	1	seg0.14	300
+1.2253	RAND pairs mod 29	164530	28	1	seg0.14	300
+1.2253	RAND pairs mod 29	135912	1	0	seg0.12	300
+1.2253	RAND pairs mod 29	135908	1	0	seg0.12	300
+1.2253	RAND pairs mod 29	67071	28	0	seg0.11	300
+1.2253	RAND triples reject 986	318462	1	1	seg0.8	300
+1.2253	RAND triples reject 986	319053	28	1	seg0.14	300
+1.2253	RAND triples reject 986	73619	28	0	seg0.11	300
+1.2253	RAND pairs mod 29	180641	1	1	seg0.15	300
+1.2253	RAND pairs mod 29	288484	1	1	seg0.7	300
+1.2253	RAND pairs mod 29	369455	1	0	seg0.15	300
+1.2253	RAND pairs reject 87	20809	1	0	seg0.9	300
+1.2253	RAND triples mod 29	213170	1	1	seg0.9	300
+1.2253	RAND triples mod 29	213213	1	0	seg0.11	300
+1.2253	RAND pairs reject 87	176767	28	0	seg0.9	300
+1.2253	RAND pairs reject 87	163682	28	1	seg0.15	300
+1.2253	RAND pairs reject 87	41569	28	1	seg0.7	300
+1.2253	RAND pairs reject 87	329945	28	1	seg0.9	300
+1.2253	RAND pairs reject 87	138513	1	1	seg0.9	300
+1.2253	RAND pairs reject 87	146528	1	0	seg0.14	300
+1.2253	RAND pairs reject 87	146529	1	0	seg0.14	300
+1.2253	RAND triples mod 29	271087	28	0	seg0.13	300
+1.2253	RAND pairs reject 87	205175	1	1	seg0.8	300
+1.2253	RAND pairs reject 87	369759	28	1	seg0.12	300
+1.2253	RAND triples mod 29	297444	1	1	seg0.7	300
+1.2253	RAND triples mod 29	302180	1	1	seg0.7	300
+1.2253	RAND triples mod 29	96744	1	1	seg0.12	300
+1.2253	RAND triples mod 29	9037	1	0	seg0.13	300
+1.2253	RAND triples mod 29	19508	1	1	seg0.11	300
+1.2253	RAND pairs reject 87	418581	28	1	seg0.12	300
+1.2253	RAND triples mod 29	169574	1	0	seg0.11	300
+1.2253	RAND triples mod 29	172606	1	0	seg0.15	300
+1.2253	RAND triples mod 29	186421	28	1	seg0.11	300
+1.2253	RAND digits	705558	1	0	seg0.11	300
+1.2253	RAND digits	656607	1	1	seg0.12	300
+1.2253	RAND digits	240500	1	0	seg0.14	300
+1.2253	RAND digits	917113	1	0	seg0.8	300
+1.2253	RAND pairs mod 29	419144	1	0	seg0.8	300
+1.2253	RAND digits	587797	1	0	seg0.13	300
+1.2253	RAND digits	105381	28	0	seg0.11	300
+1.2253	RAND digits	989440	1	0	seg0.7	300
+1.2253	RAND pairs mod 29	489575	1	1	seg0.12	300
+1.2253	RAND triples reject 986	62342	1	1	seg0.9	300
+1.2253	RAND pairs mod 29	117357	28	1	seg0.14	300
+1.2253	RAND triples reject 986	145296	28	0	seg0.8	300
+1.2253	RAND triples reject 986	62344	1	1	seg0.9	300
+1.2253	RAND digit prefix sum	803040	1	0	seg0.14	300
+1.2253	RAND digit prefix sum	429479	28	1	seg0.13	300
+1.2253	RAND digit prefix sum	920326	28	1	seg0.13	300
+1.2253	RAND digit prefix sum	551183	1	0	seg0.9	300
+1.2253	RAND digit prefix sum	563472	1	1	seg0.7	300
+1.2253	RAND digit prefix sum	5003	28	1	seg0.14	300
+1.2253	RAND digit prefix sum	431559	1	1	seg0.12	300
+1.2253	RAND digit prefix sum	220067	1	1	seg0.11	300
+1.2253	RAND digit prefix sum	412382	28	0	seg0.15	300
+1.2253	RAND digit prefix sum	353062	28	1	seg0.9	300
+1.2253	RAND digit prefix sum	353064	28	1	seg0.9	300
+1.2253	RAND digit prefix sum	803041	1	0	seg0.14	300
+1.2253	RAND digit prefix sum	1093	28	0	seg0.14	300
+1.2253	RAND digit prefix sum	815463	28	1	seg0.13	300
+1.2253	RAND digit prefix sum	888001	28	0	seg0.11	300
+1.2253	RAND digit prefix sum	242219	1	1	seg0.14	300
+1.2253	RAND digit prefix sum	344332	28	0	seg0.8	300
+1.2253	RAND digit prefix sum	536517	28	0	seg0.12	300
+1.2253	RAND digit prefix sum	971392	1	1	seg0.15	300
+1.2253	RAND digit prefix sum	829684	28	0	seg0.12	300
+1.2253	RAND digit prefix sum	262871	1	0	seg0.8	300
+1.2253	RAND digit prefix sum	765083	28	0	seg0.7	300
+1.2253	RAND digits	285927	1	1	seg0.11	300
+1.2247	RAND triples reject 986	96463	1	1	seg0.11	300
+1.2247	RAND triples mod 29	270839	1	0	seg0.9	300
+1.2247	RAND pairs reject 87	274539	28	0	seg0.12	300
+1.2247	RAND triples mod 29	23611	1	0	seg0.8	300
+1.2247	RAND pairs reject 87	211791	1	0	seg0.12	300
+1.2247	RAND pairs mod 29	140667	1	1	seg0.9	300
+1.2247	RAND pairs mod 29	79382	1	1	seg0.7	300
+1.2247	RAND pairs mod 29	4968	28	1	seg0.13	300
+1.2247	RAND triples mod 29	69796	1	0	seg0.15	300
+1.2247	RAND triples reject 986	71140	28	0	seg0.14	300
+1.2247	RAND pairs mod 29	253777	1	0	seg0.8	300
+1.2247	RAND triples reject 986	44377	28	1	seg0.8	300
+1.2247	RAND triples reject 986	229251	28	0	seg0.13	300
+1.2247	RAND pairs mod 29	344739	1	1	seg0.7	300
+1.2247	RAND pairs mod 29	407088	28	0	seg0.7	300
+1.2247	RAND pairs mod 29	354579	1	0	seg0.15	300
+1.2247	RAND triples reject 986	250673	28	0	seg0.15	300
+1.2247	RAND triples reject 986	251022	28	0	seg0.13	300
+1.2247	RAND pairs mod 29	137321	1	0	seg0.9	300
+1.2247	RAND triples reject 986	12712	28	1	seg0.12	300
+1.2247	RAND triples reject 986	267864	1	1	seg0.7	300
+1.2247	RAND triples reject 986	320174	28	1	seg0.8	300
+1.2247	RAND pairs reject 87	278116	1	1	seg0.9	300
+1.2247	RAND pairs reject 87	20812	1	0	seg0.9	300
+1.2247	RAND pairs reject 87	84855	28	1	seg0.11	300
+1.2247	RAND pairs reject 87	278114	1	1	seg0.9	300
+1.2247	RAND pairs reject 87	373576	28	1	seg0.14	300
+1.2247	RAND pairs reject 87	211790	1	0	seg0.12	300
+1.2247	RAND triples mod 29	256796	1	1	seg0.15	300
+1.2247	RAND pairs reject 87	376834	28	1	seg0.8	300
+1.2247	RAND digits	233738	28	1	seg0.14	300
+1.2247	RAND digits	190676	1	0	seg0.14	300
+1.2247	RAND digits	195781	28	1	seg0.12	300
+1.2247	RAND digits	817931	1	1	seg0.8	300
+1.2247	RAND digits	309907	1	1	seg0.14	300
+1.2247	RAND digits	182957	1	0	seg0.13	300
+1.2247	RAND digit prefix sum	125548	1	0	seg0.15	300
+1.2247	RAND digits	187501	28	0	seg0.15	300
+1.2247	RAND digits	943678	28	0	seg0.12	300
+1.2247	RAND pairs reject 87	212913	1	1	seg0.7	300
+1.2247	RAND triples mod 29	185884	1	0	seg0.11	300
+1.2247	RAND pairs reject 87	341668	1	1	seg0.13	300
+1.2247	RAND triples mod 29	207643	1	0	seg0.13	300
+1.2247	RAND triples mod 29	331661	1	0	seg0.15	300
+1.2247	RAND digit prefix sum	84398	1	0	seg0.12	300
+1.2247	RAND digit prefix sum	58087	28	1	seg0.13	300
+1.2247	RAND digit prefix sum	445038	28	1	seg0.12	300
+1.2247	RAND digit prefix sum	209033	1	0	seg0.12	300
+1.2247	RAND digit prefix sum	807315	28	1	seg0.15	300
+1.2247	RAND digit prefix sum	742642	28	1	seg0.11	300
+1.2247	RAND digit prefix sum	957840	28	1	seg0.12	300
+1.2247	RAND digit prefix sum	846531	28	1	seg0.11	300
+1.2247	RAND digit prefix sum	965029	1	1	seg0.13	300
+1.2247	RAND digit prefix sum	645445	28	1	seg0.8	300
+1.2247	RAND digit prefix sum	762541	1	0	seg0.11	300
+1.2247	RAND digit prefix sum	971635	1	1	seg0.8	300
+1.2247	RAND digit prefix sum	973006	1	1	seg0.8	300
+1.2247	RAND digit prefix sum	973008	1	1	seg0.8	300
+1.2247	RAND digit prefix sum	110858	1	1	seg0.7	300
+1.2247	RAND digit prefix sum	515301	1	1	seg0.15	300
+1.2247	RAND digit prefix sum	203319	28	1	seg0.11	300
+1.2247	RAND digit prefix sum	766854	1	1	seg0.7	300
+1.2247	RAND digit prefix sum	154980	1	0	seg0.14	300
+1.2247	RAND digit prefix sum	776917	28	1	seg0.11	300
+1.2247	RAND digit prefix sum	329342	28	1	seg0.14	300
+1.2247	RAND digits	890396	28	1	seg0.15	300
+1.2240	RAND digits	978340	28	1	seg0.11	300
+1.2240	RAND digits	373812	1	1	seg0.14	300
+1.2240	RAND digits	136665	28	1	seg0.14	300
+1.2240	RAND digits	308583	28	0	seg0.14	300
+1.2240	RAND digits	187915	1	0	seg0.12	300
+1.2240	RAND digits	311066	28	1	seg0.12	300
+1.2240	RAND triples mod 29	105045	28	1	seg0.15	300
+1.2240	RAND digits	23982	1	0	seg0.14	300
+1.2240	RAND pairs mod 29	424898	1	1	seg0.15	300
+1.2240	RAND triples reject 986	68208	28	1	seg0.9	300
+1.2240	RAND triples mod 29	317853	1	1	seg0.13	300
+1.2240	RAND pairs reject 87	255732	28	0	seg0.11	300
+1.2240	RAND triples mod 29	270933	1	1	seg0.15	300
+1.2240	RAND pairs reject 87	42728	1	1	seg0.9	300
+1.2240	RAND pairs reject 87	371627	1	1	seg0.8	300
+1.2240	RAND pairs reject 87	382688	28	1	seg0.12	300
+1.2240	RAND triples mod 29	158934	28	0	seg0.12	300
+1.2240	RAND pairs reject 87	407347	1	1	seg0.15	300
+1.2240	RAND triples mod 29	122433	28	0	seg0.11	300
+1.2240	RAND pairs mod 29	475080	1	0	seg0.8	300
+1.2240	RAND pairs mod 29	191945	28	0	seg0.8	300
+1.2240	RAND pairs mod 29	42931	1	0	seg0.8	300
+1.2240	RAND triples reject 986	285236	28	1	seg0.9	300
+1.2240	RAND triples reject 986	242150	1	1	seg0.8	300
+1.2240	RAND pairs mod 29	443738	28	0	seg0.11	300
+1.2240	RAND triples reject 986	300936	28	1	seg0.9	300
+1.2240	RAND triples reject 986	303292	1	1	seg0.9	300
+1.2240	RAND pairs reject 87	294794	1	0	seg0.11	300
+1.2240	RAND pairs reject 87	230832	1	1	seg0.15	300
+1.2240	RAND pairs reject 87	240370	1	1	seg0.9	300
+1.2240	RAND pairs mod 29	156530	1	0	seg0.9	300
+1.2240	RAND pairs mod 29	182722	1	1	seg0.15	300
+1.2240	RAND pairs mod 29	188824	28	0	seg0.8	300
+1.2240	RAND pairs mod 29	318437	28	0	seg0.15	300
+1.2240	RAND triples reject 986	112523	1	0	seg0.8	300
+1.2240	RAND pairs reject 87	407349	1	1	seg0.15	300
+1.2240	RAND triples mod 29	64322	1	0	seg0.9	300
+1.2240	RAND digits	916318	28	1	seg0.15	300
+1.2240	RAND digits	899550	28	1	seg0.12	300
+1.2240	RAND digit prefix sum	793092	1	1	seg0.7	300
+1.2240	RAND digit prefix sum	412979	1	1	seg0.8	300
+1.2240	RAND digit prefix sum	239614	1	1	seg0.7	300
+1.2240	RAND digit prefix sum	931910	1	0	seg0.8	300
+1.2240	RAND digit prefix sum	373194	28	1	seg0.8	300
+1.2240	RAND digit prefix sum	291580	28	0	seg0.9	300
+1.2240	RAND digit prefix sum	968560	28	1	seg0.8	300
+1.2240	RAND digit prefix sum	605378	1	0	seg0.14	300
+1.2240	RAND digit prefix sum	314475	1	1	seg0.8	300
+1.2240	RAND digit prefix sum	255356	1	1	seg0.15	300
+1.2240	RAND digit prefix sum	115067	1	1	seg0.8	300
+1.2240	RAND digit prefix sum	608699	28	1	seg0.11	300
+1.2240	RAND digit prefix sum	350622	1	1	seg0.9	300
+1.2240	RAND digit prefix sum	938371	1	1	seg0.9	300
+1.2240	RAND digit prefix sum	295091	28	0	seg0.13	300
+1.2240	RAND digit prefix sum	923433	1	0	seg0.9	300
+1.2240	RAND digit prefix sum	228950	28	0	seg0.14	300
+1.2240	RAND digit prefix sum	430858	28	1	seg0.9	300
+1.2240	RAND digit prefix sum	801354	28	1	seg0.14	300
+1.2240	RAND digit prefix sum	337889	28	0	seg0.14	300
+1.2240	RAND digit prefix sum	990806	28	1	seg0.13	300
+1.2240	RAND digit prefix sum	990808	28	1	seg0.13	300
+1.2240	RAND digit prefix sum	843669	28	1	seg0.7	300
+1.2240	RAND digit prefix sum	534455	1	0	seg0.14	300
+1.2240	RAND digit prefix sum	786550	28	0	seg0.14	300
+1.2240	RAND pairs reject 87	88809	1	0	seg0.9	300
+1.2240	RAND digits	373810	1	1	seg0.14	300
+1.2234	RAND digit prefix sum	87451	28	0	seg0.7	300
+1.2234	RAND pairs mod 29	116156	28	0	seg0.13	300
+1.2234	RAND pairs mod 29	168017	1	1	seg0.7	300
+1.2234	RAND pairs mod 29	50117	1	1	seg0.8	300
+1.2234	RAND triples reject 986	275587	1	0	seg0.14	300
+1.2234	RAND digits	395444	1	0	seg0.14	300
+1.2234	RAND pairs reject 87	94328	28	1	seg0.14	300
+1.2234	RAND pairs reject 87	288072	1	0	seg0.9	300
+1.2234	RAND pairs reject 87	215071	1	0	seg0.8	300
+1.2234	RAND pairs reject 87	41974	28	0	seg0.13	300
+1.2234	RAND digit prefix sum	917902	28	1	seg0.11	300
+1.2234	RAND triples mod 29	284062	1	0	seg0.13	300
+1.2234	RAND pairs reject 87	74295	1	0	seg0.12	300
+1.2234	RAND triples mod 29	149465	1	0	seg0.9	300
+1.2234	RAND pairs reject 87	111741	28	1	seg0.12	300
+1.2234	RAND triples mod 29	301084	28	1	seg0.12	300
+1.2234	RAND triples mod 29	187585	28	1	seg0.9	300
+1.2234	RAND triples mod 29	188133	1	1	seg0.15	300
+1.2234	RAND triples mod 29	306561	28	0	seg0.8	300
+1.2234	RAND triples mod 29	313687	28	0	seg0.8	300
+1.2234	RAND triples mod 29	276475	28	0	seg0.14	300
+1.2234	RAND pairs reject 87	253351	1	0	seg0.7	300
+1.2234	RAND pairs reject 87	269081	1	1	seg0.12	300
+1.2234	RAND triples mod 29	70021	1	0	seg0.7	300
+1.2234	RAND triples mod 29	157694	1	1	seg0.9	300
+1.2234	RAND pairs reject 87	121635	1	0	seg0.14	300
+1.2234	RAND pairs reject 87	165970	1	0	seg0.13	300
+1.2234	RAND triples mod 29	157696	1	1	seg0.9	300
+1.2234	RAND pairs reject 87	384071	1	0	seg0.12	300
+1.2234	RAND triples mod 29	160989	28	0	seg0.8	300
+1.2234	RAND triples mod 29	5148	28	0	seg0.13	300
+1.2234	RAND triples mod 29	135436	1	0	seg0.12	300
+1.2234	RAND triples mod 29	139462	1	1	seg0.8	300
+1.2234	RAND digits	403348	1	1	seg0.15	300
+1.2234	RAND digits	432899	28	1	seg0.9	300
+1.2234	RAND digits	632885	1	1	seg0.14	300
+1.2234	RAND digits	439828	1	1	seg0.12	300
+1.2234	RAND digits	544286	28	1	seg0.8	300
+1.2234	RAND digits	582043	28	1	seg0.8	300
+1.2234	RAND digits	824482	28	0	seg0.12	300
+1.2234	RAND digits	594874	1	0	seg0.12	300
+1.2234	RAND digits	665665	28	0	seg0.11	300
+1.2234	RAND digits	666068	1	1	seg0.11	300
+1.2234	RAND digits	177699	28	1	seg0.8	300
+1.2234	RAND pairs mod 29	189509	28	1	seg0.12	300
+1.2234	RAND digits	959439	1	0	seg0.11	300
+1.2234	RAND digits	342229	28	0	seg0.14	300
+1.2234	RAND triples mod 29	104802	28	1	seg0.12	300
+1.2234	RAND triples mod 29	65982	1	1	seg0.15	300
+1.2234	RAND pairs mod 29	57959	1	1	seg0.12	300
+1.2234	RAND triples reject 986	257987	28	1	seg0.9	300
+1.2234	RAND pairs mod 29	332571	1	1	seg0.15	300
+1.2234	RAND pairs mod 29	241193	1	1	seg0.11	300
+1.2234	RAND pairs mod 29	246612	28	0	seg0.12	300
+1.2234	RAND pairs mod 29	93855	28	0	seg0.14	300
+1.2234	RAND triples reject 986	197946	28	1	seg0.7	300
+1.2234	RAND triples reject 986	213663	1	0	seg0.15	300
+1.2234	RAND triples reject 986	120538	1	1	seg0.9	300
+1.2234	RAND triples reject 986	50438	28	0	seg0.7	300
+1.2234	RAND triples reject 986	51144	1	1	seg0.12	300
+1.2234	RAND digit prefix sum	973593	1	0	seg0.12	300
+1.2234	RAND digit prefix sum	918984	28	1	seg0.11	300
+1.2234	RAND digit prefix sum	169331	28	0	seg0.8	300
+1.2234	RAND digit prefix sum	363539	28	1	seg0.13	300
+1.2234	RAND digit prefix sum	132633	1	1	seg0.8	300
+1.2234	RAND digit prefix sum	397903	1	1	seg0.12	300
+1.2234	RAND digit prefix sum	791842	28	0	seg0.9	300
+1.2234	RAND digit prefix sum	515414	1	0	seg0.15	300
+1.2234	RAND digit prefix sum	845326	28	1	seg0.8	300
+1.2234	RAND digit prefix sum	936434	28	1	seg0.15	300
+1.2234	RAND digit prefix sum	849956	28	1	seg0.14	300
+1.2234	RAND digit prefix sum	182480	1	0	seg0.12	300
+1.2234	RAND digit prefix sum	63764	28	1	seg0.14	300
+1.2234	RAND digit prefix sum	265647	1	1	seg0.11	300
+1.2234	RAND digit prefix sum	220973	28	0	seg0.14	300
+1.2234	RAND digit prefix sum	612384	28	0	seg0.8	300
+1.2234	RAND digit prefix sum	311282	1	0	seg0.8	300
+1.2234	RAND digit prefix sum	791843	28	0	seg0.9	300
+1.2234	RAND triples reject 986	260223	28	1	seg0.8	300
+1.2234	RAND digit prefix sum	134182	28	1	seg0.13	300
+1.2234	RAND digit prefix sum	894587	28	1	seg0.9	300
+1.2234	RAND digit prefix sum	213532	1	0	seg0.14	300
+1.2234	RAND digit prefix sum	80950	1	1	seg0.11	300
+1.2234	RAND digit prefix sum	721511	1	1	seg0.15	300
+1.2234	RAND digits	702677	1	0	seg0.9	300
+1.2227	RAND triples reject 986	24727	1	1	seg0.9	300
+1.2227	RAND digits	377204	28	0	seg0.8	300
+1.2227	RAND digits	104636	1	0	seg0.14	300
+1.2227	RAND digits	295475	28	0	seg0.14	300
+1.2227	RAND digits	34470	28	1	seg0.13	300
+1.2227	RAND digits	388837	28	1	seg0.13	300
+1.2227	RAND digits	564129	1	1	seg0.13	300
+1.2227	RAND digits	911444	1	0	seg0.14	300
+1.2227	RAND digits	704545	1	0	seg0.12	300
+1.2227	RAND digits	721244	1	0	seg0.15	300
+1.2227	RAND digits	746524	1	0	seg0.14	300
+1.2227	RAND pairs reject 87	75260	1	0	seg0.7	300
+1.2227	RAND pairs reject 87	272039	28	1	seg0.9	300
+1.2227	RAND triples mod 29	158426	1	0	seg0.11	300
+1.2227	RAND pairs reject 87	307239	28	0	seg0.15	300
+1.2227	RAND pairs reject 87	362560	28	0	seg0.14	300
+1.2227	RAND triples mod 29	121116	28	1	seg0.11	300
+1.2227	RAND pairs reject 87	315747	28	0	seg0.15	300
+1.2227	RAND triples mod 29	206399	1	0	seg0.7	300
+1.2227	RAND triples mod 29	39121	1	1	seg0.7	300
+1.2227	RAND pairs reject 87	316140	28	1	seg0.12	300
+1.2227	RAND pairs reject 87	291109	28	1	seg0.7	300
+1.2227	RAND pairs reject 87	88810	1	0	seg0.9	300
+1.2227	RAND triples mod 29	96746	1	1	seg0.12	300
+1.2227	RAND pairs reject 87	132129	28	0	seg0.14	300
+1.2227	RAND triples mod 29	292547	28	0	seg0.11	300
+1.2227	RAND pairs reject 87	114435	1	0	seg0.11	300
+1.2227	RAND triples mod 29	250098	1	0	seg0.9	300
+1.2227	RAND digits	792007	28	0	seg0.12	300
+1.2227	RAND triples reject 986	241340	1	0	seg0.9	300
+1.2227	RAND triples reject 986	286569	28	1	seg0.14	300
+1.2227	RAND pairs mod 29	286419	28	0	seg0.12	300
+1.2227	RAND pairs mod 29	288486	1	1	seg0.7	300
+1.2227	RAND pairs mod 29	190056	28	1	seg0.9	300
+1.2227	RAND pairs mod 29	319098	28	0	seg0.7	300
+1.2227	RAND pairs mod 29	197910	1	1	seg0.15	300
+1.2227	RAND digits	806426	1	0	seg0.7	300
+1.2227	RAND pairs mod 29	52918	28	1	seg0.15	300
+1.2227	RAND triples reject 986	204331	28	1	seg0.13	300
+1.2227	RAND pairs mod 29	171854	28	1	seg0.13	300
+1.2227	RAND pairs mod 29	463759	1	1	seg0.13	300
+1.2227	RAND triples reject 986	180644	1	1	seg0.13	300
+1.2227	RAND pairs mod 29	180535	28	1	seg0.13	300
+1.2227	RAND pairs mod 29	180537	28	1	seg0.13	300
+1.2227	RAND digit prefix sum	983223	28	1	seg0.14	300
+1.2227	RAND digit prefix sum	920419	28	0	seg0.11	300
+1.2227	RAND digit prefix sum	852631	1	1	seg0.8	300
+1.2227	RAND digit prefix sum	212350	1	1	seg0.9	300
+1.2227	RAND digit prefix sum	181154	28	1	seg0.8	300
+1.2227	RAND digit prefix sum	248731	1	1	seg0.8	300
+1.2227	RAND digit prefix sum	414767	28	0	seg0.13	300
+1.2227	RAND digit prefix sum	733717	28	0	seg0.12	300
+1.2227	RAND digit prefix sum	430856	28	1	seg0.9	300
+1.2227	RAND digit prefix sum	462855	1	1	seg0.9	300
+1.2227	RAND digit prefix sum	742350	1	1	seg0.15	300
+1.2227	RAND digit prefix sum	482365	28	0	seg0.14	300
+1.2227	RAND digit prefix sum	555507	28	0	seg0.7	300
+1.2227	RAND digit prefix sum	594955	1	1	seg0.11	300
+1.2227	RAND digit prefix sum	816200	28	1	seg0.14	300
+1.2227	RAND digit prefix sum	613358	1	1	seg0.11	300
+1.2227	RAND digit prefix sum	771957	28	0	seg0.12	300
+1.2227	RAND digit prefix sum	618098	1	1	seg0.9	300
+1.2227	RAND digit prefix sum	959382	1	1	seg0.15	300
+1.2227	RAND digit prefix sum	833600	28	0	seg0.14	300
+1.2227	RAND digit prefix sum	986995	28	1	seg0.11	300
+1.2227	RAND digit prefix sum	836137	1	1	seg0.8	300
+1.2227	RAND digit prefix sum	246882	28	0	seg0.14	300
+1.2227	RAND digit prefix sum	421782	1	1	seg0.8	300
+1.2227	RAND digit prefix sum	812426	1	0	seg0.7	300
+1.2227	RAND digit prefix sum	871316	1	0	seg0.9	300
+1.2227	RAND digit prefix sum	622517	28	1	seg0.7	300
+1.2227	RAND triples reject 986	194983	28	0	seg0.11	300
+1.2221	RAND digit prefix sum	259707	28	1	seg0.12	300
+1.2221	RAND pairs mod 29	189511	28	1	seg0.12	300
+1.2221	RAND triples reject 986	185228	1	0	seg0.13	300
+1.2221	RAND triples reject 986	89296	28	0	seg0.15	300
+1.2221	RAND triples reject 986	29357	28	0	seg0.8	300
+1.2221	RAND pairs mod 29	498592	1	0	seg0.9	300
+1.2221	RAND pairs mod 29	138548	1	0	seg0.13	300
+1.2221	RAND pairs mod 29	371299	28	1	seg0.7	300
+1.2221	RAND pairs mod 29	325391	1	0	seg0.15	300
+1.2221	RAND pairs mod 29	364550	28	0	seg0.15	300
+1.2221	RAND pairs mod 29	42972	28	0	seg0.8	300
+1.2221	RAND pairs mod 29	88302	28	0	seg0.15	300
+1.2221	RAND pairs mod 29	148500	1	0	seg0.7	300
+1.2221	RAND triples reject 986	258801	28	1	seg0.12	300
+1.2221	RAND pairs mod 29	275466	28	0	seg0.11	300
+1.2221	RAND triples reject 986	150261	28	0	seg0.14	300
+1.2221	RAND pairs mod 29	63374	1	0	seg0.14	300
+1.2221	RAND pairs mod 29	290019	28	1	seg0.15	300
+1.2221	RAND pairs mod 29	433288	1	0	seg0.11	300
+1.2221	RAND pairs mod 29	207496	28	1	seg0.13	300
+1.2221	RAND pairs reject 87	225228	1	1	seg0.9	300
+1.2221	RAND pairs reject 87	362561	28	0	seg0.14	300
+1.2221	RAND digits	215984	1	0	seg0.14	300
+1.2221	RAND digits	595732	28	1	seg0.12	300
+1.2221	RAND digits	245143	1	1	seg0.14	300
+1.2221	RAND digits	328746	28	1	seg0.14	300
+1.2221	RAND digits	245145	1	1	seg0.14	300
+1.2221	RAND digits	331852	28	0	seg0.14	300
+1.2221	RAND digits	221560	1	0	seg0.8	300
+1.2221	RAND digits	297822	28	1	seg0.13	300
+1.2221	RAND digits	191062	1	1	seg0.12	300
+1.2221	RAND digits	445511	28	1	seg0.7	300
+1.2221	RAND triples mod 29	292292	28	0	seg0.11	300
+1.2221	RAND pairs reject 87	25784	28	1	seg0.7	300
+1.2221	RAND pairs reject 87	38685	1	0	seg0.15	300
+1.2221	RAND pairs reject 87	176297	28	0	seg0.8	300
+1.2221	RAND pairs reject 87	315731	1	1	seg0.15	300
+1.2221	RAND triples mod 29	214817	28	0	seg0.11	300
+1.2221	RAND pairs reject 87	1474	28	1	seg0.11	300
+1.2221	RAND pairs reject 87	1472	28	1	seg0.11	300
+1.2221	RAND triples reject 986	296812	1	0	seg0.13	300
+1.2221	RAND pairs reject 87	421475	1	1	seg0.13	300
+1.2221	RAND pairs reject 87	208634	1	0	seg0.12	300
+1.2221	RAND pairs reject 87	170328	1	0	seg0.9	300
+1.2221	RAND triples mod 29	251539	28	0	seg0.8	300
+1.2221	RAND pairs reject 87	196881	28	0	seg0.8	300
+1.2221	RAND pairs reject 87	169288	1	1	seg0.11	300
+1.2221	RAND digit prefix sum	448474	1	0	seg0.15	300
+1.2221	RAND digit prefix sum	592888	1	1	seg0.15	300
+1.2221	RAND digit prefix sum	883795	1	0	seg0.8	300
+1.2221	RAND digit prefix sum	646823	28	1	seg0.14	300
+1.2221	RAND digit prefix sum	914742	28	0	seg0.12	300
+1.2221	RAND digit prefix sum	916919	28	1	seg0.14	300
+1.2221	RAND digit prefix sum	293003	1	1	seg0.7	300
+1.2221	RAND digit prefix sum	598390	1	0	seg0.8	300
+1.2221	RAND digit prefix sum	920324	28	1	seg0.13	300
+1.2221	RAND digit prefix sum	695408	1	1	seg0.13	300
+1.2221	RAND digit prefix sum	927732	28	1	seg0.11	300
+1.2221	RAND digit prefix sum	414766	28	0	seg0.13	300
+1.2221	RAND digit prefix sum	710995	28	0	seg0.9	300
+1.2221	RAND digit prefix sum	283632	28	0	seg0.14	300
+1.2221	RAND digit prefix sum	939173	1	0	seg0.9	300
+1.2221	RAND digit prefix sum	771617	28	0	seg0.13	300
+1.2221	RAND digit prefix sum	722638	1	0	seg0.14	300
+1.2221	RAND digit prefix sum	583794	28	0	seg0.14	300
+1.2221	RAND digit prefix sum	451031	28	0	seg0.12	300
+1.2221	RAND digit prefix sum	351530	1	1	seg0.14	300
+1.2221	RAND digit prefix sum	458842	28	1	seg0.15	300
+1.2221	RAND digit prefix sum	211059	1	0	seg0.15	300
+1.2221	RAND digit prefix sum	742638	28	1	seg0.11	300
+1.2221	RAND digit prefix sum	328654	28	1	seg0.14	300
+1.2221	RAND digit prefix sum	493371	28	1	seg0.13	300
+1.2221	RAND digit prefix sum	250638	28	0	seg0.14	300
+1.2221	RAND digit prefix sum	764068	1	1	seg0.15	300
+1.2221	RAND pairs reject 87	177756	28	0	seg0.15	300
+1.2214	RAND pairs reject 87	232959	1	1	seg0.9	300
+1.2214	RAND pairs reject 87	191710	1	1	seg0.14	300
+1.2214	RAND pairs reject 87	340924	28	0	seg0.12	300
+1.2214	RAND pairs reject 87	91177	1	0	seg0.12	300
+1.2214	RAND pairs reject 87	28404	1	0	seg0.14	300
+1.2214	RAND triples mod 29	240945	1	0	seg0.13	300
+1.2214	RAND triples mod 29	158427	1	0	seg0.11	300
+1.2214	RAND pairs reject 87	86668	1	0	seg0.13	300
+1.2214	RAND pairs reject 87	265205	1	1	seg0.13	300
+1.2214	RAND pairs reject 87	396885	28	0	seg0.8	300
+1.2214	RAND pairs reject 87	348348	28	0	seg0.7	300
+1.2214	RAND pairs reject 87	46360	1	1	seg0.14	300
+1.2214	RAND triples mod 29	279289	28	0	seg0.12	300
+1.2214	RAND pairs reject 87	119786	28	1	seg0.8	300
+1.2214	RAND triples mod 29	331660	1	0	seg0.15	300
+1.2214	RAND triples mod 29	203946	1	1	seg0.13	300
+1.2214	RAND pairs reject 87	26619	28	0	seg0.7	300
+1.2214	RAND pairs reject 87	15993	1	0	seg0.12	300
+1.2214	RAND triples mod 29	302444	28	1	seg0.13	300
+1.2214	RAND pairs reject 87	176298	28	0	seg0.8	300
+1.2214	RAND digits	664603	28	1	seg0.12	300
+1.2214	RAND digits	177994	1	1	seg0.13	300
+1.2214	RAND digits	134477	28	1	seg0.12	300
+1.2214	RAND digits	320435	1	0	seg0.14	300
+1.2214	RAND digits	320454	28	0	seg0.11	300
+1.2214	RAND digits	323820	1	0	seg0.8	300
+1.2214	RAND digits	454110	1	1	seg0.14	300
+1.2214	RAND digits	522970	1	0	seg0.12	300
+1.2214	RAND digits	323821	1	0	seg0.8	300
+1.2214	RAND digits	594097	28	1	seg0.12	300
+1.2214	RAND digits	636272	1	0	seg0.12	300
+1.2214	RAND triples mod 29	155164	1	0	seg0.15	300
+1.2214	RAND pairs mod 29	146331	1	0	seg0.15	300
+1.2214	RAND triples reject 986	295670	1	1	seg0.14	300
+1.2214	RAND triples reject 986	292916	28	1	seg0.14	300
+1.2214	RAND triples reject 986	215201	1	1	seg0.7	300
+1.2214	RAND pairs mod 29	192929	28	1	seg0.8	300
+1.2214	RAND pairs mod 29	13679	28	1	seg0.9	300
+1.2214	RAND pairs mod 29	146332	1	0	seg0.15	300
+1.2214	RAND pairs mod 29	328415	28	0	seg0.14	300
+1.2214	RAND pairs mod 29	258206	1	1	seg0.12	300
+1.2214	RAND pairs mod 29	336597	1	1	seg0.13	300
+1.2214	RAND triples reject 986	310398	1	0	seg0.8	300
+1.2214	RAND pairs mod 29	42529	28	0	seg0.9	300
+1.2214	RAND pairs mod 29	186644	28	1	seg0.9	300
+1.2214	RAND pairs mod 29	425677	28	0	seg0.12	300
+1.2214	RAND pairs mod 29	87808	28	1	seg0.9	300
+1.2214	RAND pairs mod 29	263817	28	0	seg0.7	300
+1.2214	RAND digit prefix sum	425792	28	0	seg0.12	300
+1.2214	RAND pairs mod 29	107549	28	1	seg0.11	300
+1.2214	RAND pairs mod 29	280954	28	1	seg0.14	300
+1.2214	RAND triples reject 986	260227	28	1	seg0.8	300
+1.2214	RAND pairs mod 29	489461	1	0	seg0.7	300
+1.2214	RAND triples reject 986	6882	1	1	seg0.7	300
+1.2214	RAND triples reject 986	35121	1	0	seg0.8	300
+1.2214	RAND triples reject 986	71141	28	0	seg0.14	300
+1.2214	RAND digit prefix sum	730718	28	1	seg0.13	300
+1.2214	RAND digit prefix sum	205072	28	0	seg0.14	300
+1.2214	RAND digit prefix sum	469909	1	1	seg0.15	300
+1.2214	RAND digit prefix sum	938369	1	1	seg0.9	300
+1.2214	RAND digit prefix sum	473922	1	0	seg0.8	300
+1.2214	RAND digit prefix sum	451071	1	1	seg0.9	300
+1.2214	RAND digit prefix sum	842605	28	1	seg0.8	300
+1.2214	RAND digit prefix sum	251641	1	1	seg0.7	300
+1.2214	RAND digit prefix sum	129806	1	1	seg0.9	300
+1.2214	RAND digit prefix sum	483942	28	1	seg0.7	300
+1.2214	RAND digit prefix sum	728253	28	1	seg0.11	300
+1.2214	RAND digit prefix sum	925498	1	1	seg0.11	300
+1.2214	RAND digit prefix sum	483944	28	1	seg0.7	300
+1.2214	RAND digit prefix sum	311280	1	0	seg0.8	300
+1.2214	RAND digit prefix sum	502810	1	1	seg0.15	300
+1.2214	RAND digit prefix sum	556876	28	0	seg0.14	300
+1.2214	RAND digit prefix sum	193577	1	0	seg0.9	300
+1.2214	RAND digit prefix sum	700787	1	1	seg0.9	300
+1.2214	RAND digit prefix sum	26075	28	1	seg0.14	300
+1.2214	RAND digit prefix sum	871209	28	1	seg0.14	300
+1.2214	RAND digit prefix sum	806107	28	1	seg0.7	300
+1.2214	RAND digit prefix sum	412975	1	1	seg0.8	300
+1.2214	RAND digit prefix sum	412977	1	1	seg0.8	300
+1.2214	RAND digit prefix sum	337748	1	1	seg0.15	300
+1.2214	RAND digit prefix sum	395179	28	1	seg0.14	300
+1.2214	RAND digit prefix sum	742640	28	1	seg0.11	300
+1.2214	RAND digit prefix sum	113313	28	0	seg0.12	300
+1.2214	RAND digit prefix sum	51418	1	1	seg0.9	300
+1.2214	RAND digit prefix sum	628033	28	0	seg0.14	300
+1.2214	RAND digit prefix sum	83349	28	1	seg0.11	300
+1.2214	RAND digit prefix sum	140600	1	0	seg0.12	300
+1.2214	RAND digit prefix sum	52231	28	1	seg0.12	300
+1.2214	RAND digit prefix sum	672155	1	1	seg0.12	300
+1.2214	RAND digit prefix sum	976108	28	1	seg0.13	300
+1.2214	RAND digit prefix sum	978884	1	1	seg0.12	300
+1.2214	RAND digit prefix sum	895213	28	1	seg0.15	300
+1.2214	RAND digit prefix sum	32155	28	1	seg0.14	300
+1.2214	RAND digit prefix sum	829342	28	1	seg0.9	300
+1.2214	RAND triples reject 986	87016	1	0	seg0.12	300
+1.2208	RAND digit prefix sum	937383	28	1	seg0.14	300
+1.2208	RAND pairs mod 29	260738	28	0	seg0.13	300
+1.2208	RAND pairs mod 29	368567	28	0	seg0.8	300
+1.2208	RAND pairs mod 29	52914	28	1	seg0.15	300
+1.2208	RAND pairs mod 29	113789	1	1	seg0.7	300
+1.2208	RAND pairs mod 29	167676	28	1	seg0.7	300
+1.2208	RAND pairs mod 29	282997	1	1	seg0.15	300
+1.2208	RAND pairs mod 29	301687	1	0	seg0.11	300
+1.2208	RAND pairs mod 29	315780	1	0	seg0.11	300
+1.2208	RAND pairs mod 29	332581	1	1	seg0.15	300
+1.2208	RAND digits	833118	28	0	seg0.14	300
+1.2208	RAND digits	949191	1	0	seg0.12	300
+1.2208	RAND digits	245132	28	0	seg0.14	300
+1.2208	RAND pairs mod 29	368565	28	0	seg0.8	300
+1.2208	RAND triples mod 29	137079	28	1	seg0.15	300
+1.2208	RAND triples mod 29	138269	1	0	seg0.9	300
+1.2208	RAND triples mod 29	45930	1	1	seg0.8	300
+1.2208	RAND pairs reject 87	370562	28	0	seg0.9	300
+1.2208	RAND pairs reject 87	315003	28	1	seg0.15	300
+1.2208	RAND triples mod 29	140699	1	0	seg0.15	300
+1.2208	RAND triples mod 29	1369	28	1	seg0.8	300
+1.2208	RAND triples mod 29	67834	28	1	seg0.12	300
+1.2208	RAND pairs mod 29	2493	28	1	seg0.8	300
+1.2208	RAND pairs mod 29	368566	28	0	seg0.8	300
+1.2208	RAND pairs mod 29	15231	28	0	seg0.9	300
+1.2208	RAND triples reject 986	286283	28	1	seg0.11	300
+1.2208	RAND pairs mod 29	422060	1	0	seg0.11	300
+1.2208	RAND pairs mod 29	205341	28	0	seg0.15	300
+1.2208	RAND digits	780005	28	0	seg0.12	300
+1.2208	RAND digits	27718	1	1	seg0.12	300
+1.2208	RAND digits	360857	28	1	seg0.13	300
+1.2208	RAND digits	116280	1	0	seg0.12	300
+1.2208	RAND pairs reject 87	381065	28	0	seg0.12	300
+1.2208	RAND pairs reject 87	9616	28	1	seg0.13	300
+1.2208	RAND triples mod 29	59585	28	1	seg0.13	300
+1.2208	RAND triples mod 29	173478	1	0	seg0.9	300
+1.2208	RAND pairs reject 87	152032	1	1	seg0.8	300
+1.2208	RAND pairs mod 29	494170	1	1	seg0.11	300
+1.2208	RAND pairs mod 29	29500	28	1	seg0.9	300
+1.2208	RAND triples reject 986	68651	1	0	seg0.14	300
+1.2208	RAND pairs mod 29	191134	28	1	seg0.12	300
+1.2208	RAND pairs mod 29	381441	1	1	seg0.15	300
+1.2208	RAND triples reject 986	88454	28	0	seg0.11	300
+1.2208	RAND triples reject 986	177536	1	1	seg0.9	300
+1.2208	RAND triples reject 986	196454	28	0	seg0.15	300
+1.2208	RAND digit prefix sum	665288	28	0	seg0.9	300
+1.2208	RAND digit prefix sum	856548	28	0	seg0.13	300
+1.2208	RAND digit prefix sum	870314	1	1	seg0.15	300
+1.2208	RAND digit prefix sum	92895	28	1	seg0.14	300
+1.2208	RAND digit prefix sum	874283	28	0	seg0.14	300
+1.2208	RAND digit prefix sum	451721	28	1	seg0.13	300
+1.2208	RAND digit prefix sum	892509	1	1	seg0.9	300
+1.2208	RAND digit prefix sum	202382	1	1	seg0.14	300
+1.2208	RAND digit prefix sum	202384	1	1	seg0.14	300
+1.2208	RAND digit prefix sum	229764	28	1	seg0.12	300
+1.2208	RAND digit prefix sum	473327	1	0	seg0.8	300
+1.2208	RAND digit prefix sum	583065	28	1	seg0.11	300
+1.2208	RAND digit prefix sum	665289	28	0	seg0.9	300
+1.2208	RAND digit prefix sum	251750	28	1	seg0.13	300
+1.2208	RAND digit prefix sum	695486	28	1	seg0.7	300
+1.2208	RAND triples mod 29	177429	28	0	seg0.8	300
+1.2208	RAND digit prefix sum	573371	28	0	seg0.13	300
+1.2208	RAND digit prefix sum	739619	1	1	seg0.9	300
+1.2208	RAND digit prefix sum	1712	1	1	seg0.12	300
+1.2208	RAND digit prefix sum	835341	1	0	seg0.9	300
+1.2208	RAND digit prefix sum	836067	1	1	seg0.15	300
+1.2208	RAND digit prefix sum	126942	28	0	seg0.11	300
+1.2208	RAND digit prefix sum	977278	28	1	seg0.11	300
+1.2208	RAND digit prefix sum	983219	28	1	seg0.14	300
+1.2208	RAND digit prefix sum	277531	28	0	seg0.12	300
+1.2208	RAND digit prefix sum	297562	28	0	seg0.12	300
+1.2208	RAND digit prefix sum	5435	1	1	seg0.15	300
+1.2208	RAND digit prefix sum	105487	28	1	seg0.13	300
+1.2208	RAND digit prefix sum	425793	28	0	seg0.12	300
+1.2208	RAND digit prefix sum	312726	1	0	seg0.12	300
+1.2208	RAND digit prefix sum	410302	1	1	seg0.12	300
+1.2208	RAND digit prefix sum	417379	1	0	seg0.15	300
+1.2208	RAND digit prefix sum	997940	1	1	seg0.9	300
+1.2208	RAND digit prefix sum	136497	28	1	seg0.13	300
+1.2208	RAND pairs mod 29	440968	28	1	seg0.14	300
+1.2201	RAND digits	452934	28	0	seg0.8	300
+1.2201	RAND digits	157827	28	1	seg0.8	300
+1.2201	RAND digits	100077	1	0	seg0.15	300
+1.2201	RAND digits	500175	1	0	seg0.12	300
+1.2201	RAND digits	519915	28	0	seg0.12	300
+1.2201	RAND digits	220771	1	0	seg0.12	300
+1.2201	RAND digits	698940	1	1	seg0.12	300
+1.2201	RAND digits	753342	1	0	seg0.11	300
+1.2201	RAND digits	757581	1	0	seg0.11	300
+1.2201	RAND digits	819829	28	1	seg0.7	300
+1.2201	RAND digits	885309	28	0	seg0.8	300
+1.2201	RAND pairs reject 87	190581	28	1	seg0.12	300
+1.2201	RAND triples mod 29	175959	28	1	seg0.7	300
+1.2201	RAND pairs reject 87	190047	28	1	seg0.12	300
+1.2201	RAND pairs reject 87	430246	28	1	seg0.14	300
+1.2201	RAND triples mod 29	278269	28	0	seg0.13	300
+1.2201	RAND triples mod 29	101554	28	1	seg0.12	300
+1.2201	RAND pairs reject 87	343500	28	0	seg0.11	300
+1.2201	RAND pairs reject 87	100975	28	1	seg0.7	300
+1.2201	RAND pairs reject 87	225224	1	1	seg0.9	300
+1.2201	RAND pairs reject 87	359350	28	1	seg0.9	300
+1.2201	RAND triples mod 29	310957	1	1	seg0.8	300
+1.2201	RAND pairs reject 87	133249	28	1	seg0.11	300
+1.2201	RAND triples mod 29	275329	28	0	seg0.8	300
+1.2201	RAND triples mod 29	138784	1	1	seg0.11	300
+1.2201	RAND triples mod 29	123690	1	0	seg0.7	300
+1.2201	RAND triples mod 29	30112	1	1	seg0.7	300
+1.2201	RAND triples mod 29	129335	1	0	seg0.7	300
+1.2201	RAND pairs reject 87	393640	1	1	seg0.7	300
+1.2201	RAND pairs reject 87	101890	1	0	seg0.14	300
+1.2201	RAND pairs reject 87	286161	1	1	seg0.12	300
+1.2201	RAND pairs reject 87	380138	1	0	seg0.9	300
+1.2201	RAND triples mod 29	214519	28	0	seg0.8	300
+1.2201	RAND triples mod 29	103160	1	1	seg0.12	300
+1.2201	RAND triples mod 29	284489	1	1	seg0.8	300
+1.2201	RAND pairs mod 29	134518	28	0	seg0.9	300
+1.2201	RAND triples reject 986	298197	28	0	seg0.9	300
+1.2201	RAND pairs mod 29	199928	28	1	seg0.7	300
+1.2201	RAND pairs mod 29	239275	28	1	seg0.14	300
+1.2201	RAND pairs mod 29	275778	28	0	seg0.15	300
+1.2201	RAND pairs mod 29	339478	28	1	seg0.13	300
+1.2201	RAND pairs mod 29	354247	1	1	seg0.14	300
+1.2201	RAND triples reject 986	33847	1	0	seg0.12	300
+1.2201	RAND pairs mod 29	3441	28	0	seg0.13	300
+1.2201	RAND pairs mod 29	38141	28	0	seg0.12	300
+1.2201	RAND pairs mod 29	88303	28	0	seg0.15	300
+1.2201	RAND pairs mod 29	237161	1	0	seg0.14	300
+1.2201	RAND pairs mod 29	135913	1	0	seg0.12	300
+1.2201	RAND triples reject 986	125942	1	1	seg0.11	300
+1.2201	RAND pairs mod 29	465951	1	1	seg0.9	300
+1.2201	RAND triples reject 986	193726	28	1	seg0.14	300
+1.2201	RAND digits	133254	1	1	seg0.11	300
+1.2201	RAND digits	67626	1	1	seg0.8	300
+1.2201	RAND digit prefix sum	91963	1	0	seg0.8	300
+1.2201	RAND digit prefix sum	893210	28	1	seg0.8	300
+1.2201	RAND digit prefix sum	895172	28	0	seg0.14	300
+1.2201	RAND digit prefix sum	857596	1	1	seg0.8	300
+1.2201	RAND digit prefix sum	683795	28	1	seg0.11	300
+1.2201	RAND digit prefix sum	453303	28	1	seg0.15	300
+1.2201	RAND digit prefix sum	276682	28	0	seg0.8	300
+1.2201	RAND digit prefix sum	187506	1	1	seg0.15	300
+1.2201	RAND digit prefix sum	363618	1	0	seg0.15	300
+1.2201	RAND digit prefix sum	288223	28	0	seg0.14	300
+1.2201	RAND digit prefix sum	79048	28	1	seg0.13	300
+1.2201	RAND digit prefix sum	154741	28	1	seg0.7	300
+1.2201	RAND digit prefix sum	415616	1	1	seg0.15	300
+1.2201	RAND digit prefix sum	202492	28	0	seg0.11	300
+1.2201	RAND digit prefix sum	153782	1	0	seg0.11	300
+1.2201	RAND digit prefix sum	405933	28	1	seg0.9	300
+1.2201	RAND digit prefix sum	173224	28	1	seg0.13	300
+1.2201	RAND digit prefix sum	773975	1	0	seg0.13	300
+1.2201	RAND digit prefix sum	869028	28	0	seg0.9	300
+1.2201	RAND digit prefix sum	216881	1	0	seg0.9	300
+1.2201	RAND digit prefix sum	891672	28	1	seg0.11	300
+1.2201	RAND digit prefix sum	517529	28	1	seg0.14	300
+1.2201	RAND digit prefix sum	529902	28	1	seg0.11	300
+1.2201	RAND digit prefix sum	533755	28	0	seg0.13	300
+1.2201	RAND digit prefix sum	535084	1	1	seg0.8	300
+1.2201	RAND digit prefix sum	218021	28	0	seg0.13	300
+1.2201	RAND digit prefix sum	227853	28	1	seg0.13	300
+1.2201	RAND digit prefix sum	573221	28	0	seg0.12	300
+1.2201	RAND digit prefix sum	5427	1	1	seg0.15	300
+1.2201	RAND digit prefix sum	582829	28	1	seg0.13	300
+1.2201	RAND digit prefix sum	440929	1	1	seg0.15	300
+1.2201	RAND digit prefix sum	820379	1	1	seg0.7	300
+1.2201	RAND digit prefix sum	961827	1	1	seg0.9	300
+1.2201	RAND digit prefix sum	441905	28	1	seg0.13	300
+1.2201	RAND digit prefix sum	247113	28	0	seg0.13	300
+1.2201	RAND digit prefix sum	5433	1	1	seg0.15	300
+1.2201	RAND digit prefix sum	423732	1	0	seg0.14	300
+1.2201	RAND digit prefix sum	84691	28	1	seg0.14	300
+1.2201	RAND digit prefix sum	352275	1	1	seg0.11	300
+1.2201	RAND digit prefix sum	264096	28	0	seg0.13	300
+1.2201	RAND digit prefix sum	453066	28	1	seg0.14	300
+1.2201	RAND digit prefix sum	754134	28	0	seg0.12	300
+1.2201	RAND digit prefix sum	515083	28	0	seg0.8	300
+1.2201	RAND digits	494534	1	0	seg0.12	300
+1.2201	RAND digits	869907	28	1	seg0.8	300
+1.2195	RAND triples mod 29	26074	28	0	seg0.11	300
+1.2195	RAND pairs mod 29	114843	1	0	seg0.8	300
+1.2195	RAND pairs mod 29	47272	1	1	seg0.11	300
+1.2195	RAND pairs mod 29	180800	1	1	seg0.9	300
+1.2195	RAND pairs reject 87	315718	28	0	seg0.13	300
+1.2195	RAND triples mod 29	6055	1	0	seg0.12	300
+1.2195	RAND pairs reject 87	169661	28	0	seg0.15	300
+1.2195	RAND pairs reject 87	369763	28	1	seg0.12	300
+1.2195	RAND triples mod 29	275864	28	1	seg0.14	300
+1.2195	RAND triples mod 29	87615	1	0	seg0.13	300
+1.2195	RAND digits	244483	28	1	seg0.9	300
+1.2195	RAND pairs reject 87	12896	28	1	seg0.15	300
+1.2195	RAND triples mod 29	202327	1	0	seg0.11	300
+1.2195	RAND triples mod 29	202693	1	1	seg0.14	300
+1.2195	RAND triples mod 29	202695	1	1	seg0.14	300
+1.2195	RAND triples mod 29	205428	28	1	seg0.7	300
+1.2195	RAND pairs reject 87	71692	28	1	seg0.7	300
+1.2195	RAND digits	179788	28	0	seg0.14	300
+1.2195	RAND triples mod 29	85237	28	1	seg0.11	300
+1.2195	RAND pairs reject 87	72523	28	0	seg0.12	300
+1.2195	RAND pairs reject 87	225226	1	1	seg0.9	300
+1.2195	RAND pairs reject 87	253433	28	1	seg0.11	300
+1.2195	RAND pairs reject 87	290441	28	1	seg0.9	300
+1.2195	RAND triples mod 29	306560	28	0	seg0.8	300
+1.2195	RAND pairs reject 87	290584	28	1	seg0.11	300
+1.2195	RAND pairs reject 87	294470	1	0	seg0.8	300
+1.2195	RAND digits	577239	1	1	seg0.14	300
+1.2195	RAND digits	180328	28	1	seg0.13	300
+1.2195	RAND digits	180626	28	1	seg0.14	300
+1.2195	RAND digits	675280	1	1	seg0.8	300
+1.2195	RAND digits	701624	1	1	seg0.11	300
+1.2195	RAND digits	624759	1	0	seg0.14	300
+1.2195	RAND digits	818304	28	1	seg0.12	300
+1.2195	RAND digits	626948	28	0	seg0.12	300
+1.2195	RAND digits	853464	28	1	seg0.12	300
+1.2195	RAND digits	440073	1	0	seg0.12	300
+1.2195	RAND digits	951387	1	1	seg0.14	300
+1.2195	RAND digits	198734	28	1	seg0.9	300
+1.2195	RAND digits	951389	1	1	seg0.14	300
+1.2195	RAND digits	519466	28	0	seg0.14	300
+1.2195	RAND digits	114565	1	0	seg0.12	300
+1.2195	RAND digits	540782	1	1	seg0.8	300
+1.2195	RAND pairs mod 29	59662	28	0	seg0.12	300
+1.2195	RAND pairs mod 29	195704	1	0	seg0.13	300
+1.2195	RAND triples reject 986	271432	1	0	seg0.11	300
+1.2195	RAND pairs mod 29	319099	28	0	seg0.7	300
+1.2195	RAND pairs mod 29	8141	28	1	seg0.9	300
+1.2195	RAND pairs mod 29	247810	28	1	seg0.14	300
+1.2195	RAND pairs mod 29	416636	1	1	seg0.8	300
+1.2195	RAND triples reject 986	5097	1	1	seg0.13	300
+1.2195	RAND pairs mod 29	454981	1	1	seg0.9	300
+1.2195	RAND triples reject 986	125580	28	1	seg0.9	300

@@ -1,0 +1,26 @@
+null (running key, skip 0.81): best score mean 130.0 sd 5.2 max 146.5
+plant kind        frac  score   z vs null  pi recovered
+plant random      1.00   231.0     +19.4   20/29
+plant random      1.00   185.7     +10.7   16/29
+plant random      1.00   235.4     +20.3   23/29
+plant random      0.50   124.6      -1.0   2/29
+plant random      0.50   131.7      +0.3   2/29
+plant random      0.50   129.3      -0.1   3/29
+plant random      0.25   125.4      -0.9   3/29
+plant random      0.25   137.2      +1.4   1/29
+plant random      0.25   131.8      +0.3   0/29
+plant order5      1.00   177.0      +9.0   11/29
+plant order5      1.00   167.2      +7.2   7/29
+plant order5      1.00   170.0      +7.7   9/29
+plant order5      0.50   130.8      +0.2   1/29
+plant order5      0.50   126.9      -0.6   2/29
+plant order5      0.50   139.5      +1.8   5/29
+plant order5      0.25   135.0      +1.0   4/29
+plant order5      0.25   136.7      +1.3   1/29
+plant order5      0.25   129.0      -0.2   2/29
+
+LP2: best score 127.8, z vs null -0.4, above null max: False
+fitted pi: ᚠ>ᛉ ᚢ>ᛁ ᚦ>ᛚ ᚩ>ᚾ ᚱ>ᛡ ᚳ>ᚠ ᚷ>ᚱ ᚹ>ᛝ ᚻ>ᚫ ᚾ>ᛏ ᛁ>ᚦ ᛄ>ᛈ ᛇ>ᚻ ᛈ>ᛟ ᛉ>ᚳ ᛋ>ᚹ ᛏ>ᛠ ᛒ>ᚩ ᛖ>ᛋ ᛗ>ᛒ ᛚ>ᛖ ᛝ>ᚷ ᛟ>ᛞ ᛞ>ᚪ ᚪ>ᛄ ᚫ>ᚣ ᚣ>ᛇ ᛡ>ᛗ ᛠ>ᚢ
+cycles: ['ᚢᛁᚦᛚᛖᛋᚹᛝᚷᚱᛡᛗᛒᚩᚾᛏᛠ', 'ᛄᛈᛟᛞᚪ', 'ᚻᚫᚣᛇ', 'ᚠᛉᚳ']
+fixed points of pi^5: ᛄᛈᛟᛞᚪ | S is not fixed
+pi^6 agrees with x -> 24 - 2x on 2/29 runes (chance about 1)
