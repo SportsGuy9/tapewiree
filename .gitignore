@@ -8,3 +8,5 @@ liber-primus/repos/
 liber-primus/.venv/
 __pycache__/
 liber-primus/attacks/*/out/*.ksb
+liber-primus/attacks/a03_walk/walk_strong_out.txt
+liber-primus/attacks/a01_texts/out/followup_out.txt
