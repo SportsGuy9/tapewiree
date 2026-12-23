@@ -1,0 +1,31 @@
+Part A: offset of each copy from the last restart point (runes, words, slots)
+restart unit                  copy 1                copy 2   equal?
+section                  (28, 5, 33)     (3310, 733, 4043)   -
+page                     (28, 5, 33)          (80, 15, 95)   -
+para                     (28, 5, 33)        (302, 64, 366)   -
+sent                      (9, 2, 11)        (293, 62, 355)   -
+line                      (9, 2, 11)             (6, 1, 7)   -
+global word index [1462, 2894], difference 1432; section word index [5, 733], difference 728
+
+Part B: word-indexed periodic key, pooled coincidence rate (random 1/29 = 0.0345; English runes ~0.06)
+DJU BEI excluded. z uses the binomial sd; rank is among all P = 2..1000 in the same scheme.
+
+[global] 999 periods with >= 200 pairs; z: mean -0.13, sd 0.99, max +3.02 at P=212
+  top 5: P=212 k=0.0367 z=+3.02, P=631 k=0.0384 z=+2.82, P=342 k=0.0372 z=+2.76, P=125 k=0.0360 z=+2.76, P=923 k=0.0393 z=+2.67
+  6 periods the repeat predicts: P=2 z=-1.02 (rank 815), P=4 z=-0.56 (rank 647), P=8 z=-0.55 (rank 640), P=179 z=+0.11 (rank 390), P=358 z=+0.26 (rank 334), P=716 z=+0.42 (rank 286)
+
+[section] 669 periods with >= 200 pairs; z: mean -0.02, sd 0.95, max +2.57 at P=417
+  top 5: P=417 k=0.0487 z=+2.57, P=375 k=0.0469 z=+2.56, P=636 k=0.0599 z=+2.48, P=272 k=0.0418 z=+2.36, P=639 k=0.0584 z=+2.30
+  14 periods the repeat predicts: P=2 z=-0.11 (rank 346), P=4 z=+0.63 (rank 171), P=7 z=+0.90 (rank 124), P=8 z=-0.40 (rank 434), P=13 z=-0.38 (rank 428), P=14 z=+0.38 (rank 231), P=26 z=+0.38 (rank 232), P=28 z=+0.91 (rank 121), P=52 z=+0.30 (rank 254), P=56 z=+0.78 (rank 142), P=91 z=-1.50 (rank 631), P=104 z=+0.62 (rank 174), P=182 z=-1.64 (rank 640), P=364 z=-0.18 (rank 365)
+
+[page] 999 periods with >= 200 pairs; z: mean -1.15, sd 0.23, max +1.43 at P=30
+  top 5: P=30 k=0.0355 z=+1.43, P=10 k=0.0351 z=+1.40, P=15 k=0.0351 z=+1.23, P=5 k=0.0347 z=+0.83, P=20 k=0.0348 z=+0.57
+  3 periods the repeat predicts: P=2 z=-0.82 (rank 32), P=5 z=+0.83 (rank 4), P=10 z=+1.40 (rank 2)
+
+[sentence] 999 periods with >= 200 pairs; z: mean -0.03, sd 0.14, max +0.90 at P=31
+  top 5: P=31 k=0.0351 z=+0.90, P=21 k=0.0350 z=+0.88, P=7 k=0.0348 z=+0.84, P=17 k=0.0347 z=+0.50, P=51 k=0.0348 z=+0.48
+  11 periods the repeat predicts: P=2 z=-1.11 (rank 995), P=3 z=-0.55 (rank 983), P=4 z=-0.76 (rank 991), P=5 z=-0.10 (rank 968), P=6 z=-1.35 (rank 997), P=10 z=-1.02 (rank 994), P=12 z=-1.48 (rank 998), P=15 z=+0.08 (rank 22), P=20 z=-0.32 (rank 977), P=30 z=-0.38 (rank 980), P=60 z=-0.37 (rank 979)
+
+[line] 999 periods with >= 200 pairs; z: mean -1.78, sd 0.04, max -0.65 at P=2
+  top 5: P=2 k=0.0344 z=-0.65, P=5 k=0.0341 z=-1.33, P=7 k=0.0340 z=-1.69, P=3 k=0.0341 z=-1.77, P=9 k=0.0339 z=-1.78
+  the repeat predicts no period here (both copies have the same offset: every P fits)

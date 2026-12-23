@@ -1,0 +1,14 @@
+control  P   skip  rank-of-true-P  z(true)  best
+plant     13  False       1   +61.47   P=13 z=+61.47
+plant     13  True        1   +54.67   P=13 z=+54.67
+plant     56  False       1   +28.48   P=56 z=+28.48
+plant     56  True        1   +25.13   P=56 z=+25.13
+plant    104  False       1   +19.27   P=104 z=+19.27
+plant    104  True        1   +17.41   P=104 z=+17.41
+plant    182  False       1   +15.60   P=182 z=+15.60
+plant    182  True        1   +13.10   P=182 z=+13.10
+plant    364  False       1    +4.17   P=364 z=+4.17
+plant    364  True        1    +3.35   P=364 z=+3.35
+null    -     True   -       -        P=366 z=+3.28
+null    -     True   -       -        P=127 z=+3.24
+null    -     True   -       -        P=356 z=+3.07

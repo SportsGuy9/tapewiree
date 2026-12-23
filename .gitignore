@@ -7,3 +7,4 @@ tapewire.config.json
 liber-primus/repos/
 liber-primus/.venv/
 __pycache__/
+liber-primus/attacks/*/out/*.ksb
