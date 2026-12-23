@@ -6,3 +6,4 @@ tapewire.config.json
 
 liber-primus/repos/
 liber-primus/.venv/
+__pycache__/
