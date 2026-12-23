@@ -1,0 +1,2012 @@
+# kscreen screen family=file:/home/user/tapewiree/liber-primus/attacks/a01_texts/out/texts.ksb windows=data/segments.txt n=300 beam=16 mults=1,28 models=0,1 abort=150:1.2 runs=21051456 aborted=20592399 secs=42 dir=fwd advsep=2
+# best 1.2880
+# window seg0.7 best 1.2880 item=LiberAL prefix sum runes offset=19359 mult=28 model=0
+# window seg0.8 best 1.2861 item=TaoLegge prefix sum runes offset=10273 mult=1 model=1
+# window seg0.9 best 1.2770 item=LiberAL runes reversed offset=5910 mult=28 model=1
+# window seg0.11 best 1.2693 item=LiberAL prefix sum primes offset=16553 mult=28 model=0
+# window seg0.12 best 1.2551 item=LiberAL runes offset=18143 mult=28 model=1
+# window seg0.13 best 1.2576 item=BlakeMHH runes reversed offset=9949 mult=28 model=0
+# window seg0.14 best 1.2673 item=TaoLegge runes offset=40631 mult=28 model=0
+# window seg0.15 best 1.2660 item=BlakeMHH runes reversed offset=9720 mult=28 model=0
+# hist 0.85:8 0.86:22 0.87:82 0.88:263 0.89:749 0.90:2025 0.91:4780 0.92:9868 0.93:19538 0.94:37077 0.95:45749 0.96:98832 0.97:165728 0.98:262128 0.99:395770 1.00:572725 1.01:782076 1.02:742530 1.03:1196830 1.04:1414003 1.05:1593791 1.06:1705863 1.07:1746938 1.08:1718780 1.09:1246793 1.10:1509009 1.11:1327039 1.12:1114576 1.13:916475 1.14:725698 1.15:440425 1.16:460562 1.17:347127 1.18:256631 1.19:189424 1.20:845 1.21:372 1.22:179 1.23:85 1.24:35 1.25:12 1.26:8 1.27:4 1.28:2
+ioc	item	offset	mult	model	window	n
+1.2880	LiberAL prefix sum runes	19359	28	0	seg0.7	300
+1.2861	TaoLegge prefix sum runes	10273	1	1	seg0.8	300
+1.2770	LiberAL runes reversed	5910	28	1	seg0.9	300
+1.2719	TaoLegge prefix sum runes	10271	1	1	seg0.8	300
+1.2706	TaoLegge totient primes mod 29	2869	1	0	seg0.9	300
+1.2706	TaoLegge primes mod 29	2869	1	0	seg0.9	300
+1.2693	LiberAL prefix sum primes	16553	28	0	seg0.11	300
+1.2693	LiberAL prefix sum primes	16554	28	0	seg0.11	300
+1.2673	TaoLegge runes atbash	40631	1	0	seg0.14	300
+1.2673	TaoLegge runes	40631	28	0	seg0.14	300
+1.2660	BlakeMHH runes reversed	9720	28	0	seg0.15	300
+1.2660	TaoLegge runes reversed	32366	1	0	seg0.11	300
+1.2654	TaoLegge runes	33717	1	0	seg0.11	300
+1.2654	TaoLegge runes atbash	33717	28	0	seg0.11	300
+1.2589	LiberAL runes reversed	19715	1	1	seg0.8	300
+1.2576	TaoLegge runes	40630	28	0	seg0.14	300
+1.2576	BlakeMHH runes reversed	9949	28	0	seg0.13	300
+1.2576	TaoLegge runes atbash	40630	1	0	seg0.14	300
+1.2557	TaoLegge prefix sum runes	9427	1	1	seg0.11	300
+1.2551	LiberAL runes	18143	28	1	seg0.12	300
+1.2551	LiberAL runes atbash	18143	1	1	seg0.12	300
+1.2538	TaoLegge prefix sum primes	35834	28	1	seg0.15	300
+1.2531	BlakeMHH runes atbash	13786	28	0	seg0.15	300
+1.2531	BlakeMHH runes	13786	1	0	seg0.15	300
+1.2512	LiberAL runes reversed	2728	28	1	seg0.12	300
+1.2512	LiberAL prefix sum primes	10322	28	1	seg0.9	300
+1.2499	TaoLegge runes	27053	28	1	seg0.9	300
+1.2499	TaoLegge runes atbash	27053	1	1	seg0.9	300
+1.2492	TaoLegge prefix sum runes	24235	28	1	seg0.12	300
+1.2479	TaoLegge runes reversed	18535	1	0	seg0.8	300
+1.2473	LiberAL word sum runes	2081	1	1	seg0.11	300
+1.2473	LiberAL word sum primes	5370	28	1	seg0.13	300
+1.2473	TaoLegge runes reversed	4845	1	0	seg0.12	300
+1.2466	TaoLegge totient primes mod 29	5761	1	0	seg0.11	300
+1.2466	BlakeMHH runes reversed	9948	28	0	seg0.13	300
+1.2466	TaoLegge primes mod 29	5761	1	0	seg0.11	300
+1.2466	BlakeMHH prefix sum primes	8258	1	1	seg0.13	300
+1.2460	BlakeMHH runes reversed	9718	28	1	seg0.15	300
+1.2447	TaoLegge totient primes mod 29	10705	1	0	seg0.8	300
+1.2447	LiberAL prefix sum runes	21235	28	1	seg0.7	300
+1.2447	LiberAL prefix sum runes	6221	1	1	seg0.8	300
+1.2447	TaoLegge primes mod 29	10705	1	0	seg0.8	300
+1.2447	LiberAL prefix sum primes	1595	1	1	seg0.7	300
+1.2434	TaoLegge prefix sum primes	11735	1	1	seg0.7	300
+1.2434	TaoLegge word sum runes	6595	28	0	seg0.12	300
+1.2434	TaoLegge prefix sum primes	11074	1	0	seg0.8	300
+1.2428	TaoLegge word sum runes	6609	1	0	seg0.11	300
+1.2428	TaoLegge prefix sum runes	4837	28	0	seg0.14	300
+1.2428	TaoLegge word sum primes	7287	1	1	seg0.11	300
+1.2428	TaoLegge word sum runes	6610	1	0	seg0.11	300
+1.2428	TaoLegge prefix sum primes	10631	1	0	seg0.12	300
+1.2421	TaoLegge runes reversed	4845	1	1	seg0.12	300
+1.2415	BlakeMHH prefix word sum primes	390	1	0	seg0.11	300
+1.2415	TaoLegge word sum runes	6594	28	0	seg0.12	300
+1.2415	LiberAL prefix sum primes	16090	28	1	seg0.15	300
+1.2415	TaoLegge prefix sum primes	11076	1	0	seg0.8	300
+1.2408	BlakeMHH runes reversed	9720	28	1	seg0.15	300
+1.2402	BlakeMHH prefix sum runes	3585	28	0	seg0.12	300
+1.2402	LiberAL prefix sum runes	6836	1	0	seg0.9	300
+1.2402	LiberAL prefix sum primes	16088	28	1	seg0.15	300
+1.2402	TaoLegge prefix sum primes	4269	28	1	seg0.11	300
+1.2395	BlakeMHH runes reversed	9719	28	0	seg0.15	300
+1.2395	TaoLegge prefix word sum primes	9584	1	0	seg0.9	300
+1.2395	TaoLegge prefix sum primes	11073	1	0	seg0.8	300
+1.2389	BlakeMHH primes mod 29	2947	28	1	seg0.14	300
+1.2389	BlakeMHH totient primes mod 29	2947	28	1	seg0.14	300
+1.2382	TaoLegge primes mod 29	7465	28	0	seg0.9	300
+1.2382	TaoLegge word sum primes	3105	28	1	seg0.14	300
+1.2382	TaoLegge totient primes mod 29	7465	28	0	seg0.9	300
+1.2369	TaoLegge runes	32377	1	0	seg0.9	300
+1.2369	TaoLegge prefix sum primes	11737	1	1	seg0.7	300
+1.2369	BlakeMHH runes atbash	8448	28	0	seg0.11	300
+1.2369	TaoLegge word lengths	5408	28	0	seg0.14	300
+1.2369	TaoLegge word lengths	5409	28	0	seg0.14	300
+1.2369	TaoLegge runes	19604	28	1	seg0.8	300
+1.2369	BlakeMHH runes	8448	1	0	seg0.11	300
+1.2369	TaoLegge runes atbash	19604	1	1	seg0.8	300
+1.2369	TaoLegge runes atbash	32377	28	0	seg0.9	300
+1.2363	TaoLegge primes mod 29	26786	1	0	seg0.13	300
+1.2363	BlakeMHH prefix sum primes	4360	28	1	seg0.8	300
+1.2363	TaoLegge runes	16323	1	0	seg0.12	300
+1.2363	TaoLegge totient primes mod 29	26786	1	0	seg0.13	300
+1.2363	TaoLegge runes atbash	16323	28	0	seg0.12	300
+1.2357	BlakeMHH prefix sum primes	12886	1	1	seg0.7	300
+1.2357	TaoLegge totient primes mod 29	12123	28	1	seg0.9	300
+1.2357	TaoLegge runes	33720	1	0	seg0.11	300
+1.2357	BlakeMHH prefix sum primes	7232	28	0	seg0.9	300
+1.2357	TaoLegge primes mod 29	12123	28	1	seg0.9	300
+1.2357	TaoLegge word sum primes	7283	1	1	seg0.11	300
+1.2357	TaoLegge runes atbash	33720	28	0	seg0.11	300
+1.2357	TaoLegge prefix sum primes	3208	28	0	seg0.11	300
+1.2350	BlakeMHH runes reversed	10281	1	0	seg0.12	300
+1.2350	TaoLegge prefix sum runes	9429	1	1	seg0.11	300
+1.2350	LiberAL runes reversed	2379	1	1	seg0.15	300
+1.2350	LiberAL prefix sum runes	19460	28	1	seg0.7	300
+1.2350	TaoLegge totient primes mod 29	39878	28	1	seg0.7	300
+1.2350	LiberAL prefix sum runes	8505	28	0	seg0.15	300
+1.2350	TaoLegge primes mod 29	39878	28	1	seg0.7	300
+1.2350	LiberAL prefix sum primes	1593	1	1	seg0.7	300
+1.2344	TaoLegge runes	40632	28	0	seg0.14	300
+1.2344	LiberAL runes reversed	13293	28	0	seg0.8	300
+1.2344	LiberAL prefix sum runes	3896	28	0	seg0.7	300
+1.2344	TaoLegge runes atbash	40632	1	0	seg0.14	300
+1.2337	TaoLegge runes	9337	28	0	seg0.12	300
+1.2337	TaoLegge runes reversed	9145	28	1	seg0.14	300
+1.2337	BlakeMHH runes reversed	12324	1	0	seg0.8	300
+1.2337	LiberAL prefix sum runes	3257	1	0	seg0.9	300
+1.2337	LiberAL prefix sum runes	18582	28	0	seg0.13	300
+1.2337	RunePoem runes reversed	1677	28	1	seg0.12	300
+1.2337	BlakeMHH prefix sum primes	1045	28	1	seg0.8	300
+1.2337	TaoLegge prefix sum primes	32235	28	1	seg0.14	300
+1.2337	LiberAL prefix sum primes	5998	28	0	seg0.15	300
+1.2337	TaoLegge runes atbash	9337	1	0	seg0.12	300
+1.2331	TaoLegge prefix word sum primes	454	28	1	seg0.11	300
+1.2331	LiberAL primes mod 29	21193	1	1	seg0.7	300
+1.2331	TaoLegge runes	39584	1	0	seg0.7	300
+1.2331	TaoLegge totient primes mod 29	38721	28	0	seg0.11	300
+1.2331	LiberAL totient primes mod 29	21193	1	1	seg0.7	300
+1.2331	LiberAL runes reversed	6270	28	0	seg0.13	300
+1.2331	TaoLegge primes mod 29	38721	28	0	seg0.11	300
+1.2331	TaoLegge runes atbash	39584	28	0	seg0.7	300
+1.2331	TaoLegge prefix sum primes	28442	28	1	seg0.12	300
+1.2331	BlakeMHH prefix sum primes	9526	1	1	seg0.11	300
+1.2324	TaoLegge runes atbash	1216	1	1	seg0.11	300
+1.2324	TaoLegge runes	1216	28	1	seg0.11	300
+1.2324	TaoLegge runes	7352	1	1	seg0.11	300
+1.2324	TaoLegge runes atbash	7352	28	1	seg0.11	300
+1.2324	TaoLegge prefix sum primes	19603	28	0	seg0.13	300
+1.2318	TaoLegge primes mod 29	5758	1	0	seg0.11	300
+1.2318	TaoLegge word lengths	5410	28	0	seg0.14	300
+1.2318	TaoLegge runes reversed	9143	28	1	seg0.14	300
+1.2318	TaoLegge prefix sum runes	34805	1	1	seg0.7	300
+1.2318	TaoLegge totient primes mod 29	5758	1	0	seg0.11	300
+1.2318	TaoLegge word lengths	5411	28	0	seg0.14	300
+1.2311	LiberAL totient primes mod 29	1200	28	0	seg0.7	300
+1.2311	TaoLegge runes	13450	1	1	seg0.13	300
+1.2311	LiberAL primes mod 29	1200	28	0	seg0.7	300
+1.2311	BlakeMHH primes mod 29	16688	28	1	seg0.7	300
+1.2311	BlakeMHH totient primes mod 29	16688	28	1	seg0.7	300
+1.2311	TaoLegge runes atbash	13450	28	1	seg0.13	300
+1.2311	LiberAL prefix sum runes	21113	28	1	seg0.9	300
+1.2305	LiberAL word sum runes	2366	28	0	seg0.12	300
+1.2305	TaoLegge totient primes mod 29	2583	28	1	seg0.9	300
+1.2305	TaoLegge word lengths	301	28	0	seg0.12	300
+1.2305	BlakeMHH prefix sum primes	15873	1	0	seg0.9	300
+1.2305	TaoLegge primes mod 29	2583	28	1	seg0.9	300
+1.2298	BlakeMHH runes reversed	11719	1	1	seg0.8	300
+1.2298	LiberAL runes reversed	6269	28	0	seg0.13	300
+1.2298	TaoLegge word sum primes	2062	1	0	seg0.9	300
+1.2298	BlakeMHH runes atbash	13785	28	0	seg0.15	300
+1.2298	BlakeMHH runes	13785	1	0	seg0.15	300
+1.2292	LiberAL prefix sum runes	19361	28	0	seg0.7	300
+1.2292	BlakeMHH prefix sum runes	10504	28	0	seg0.12	300
+1.2292	TaoLegge runes	3112	1	1	seg0.11	300
+1.2292	LiberAL prefix sum primes	16910	28	1	seg0.13	300
+1.2292	TaoLegge runes atbash	3112	28	1	seg0.11	300
+1.2285	LiberAL runes reversed	16747	1	0	seg0.7	300
+1.2285	LiberAL runes reversed	17079	28	1	seg0.8	300
+1.2285	TaoLegge prefix sum runes	39937	28	0	seg0.9	300
+1.2285	TaoLegge runes	23878	28	0	seg0.9	300
+1.2285	RunePoem prefix sum primes	1895	1	0	seg0.12	300
+1.2285	TaoLegge runes	20733	1	0	seg0.14	300
+1.2285	TaoLegge runes	23879	28	0	seg0.9	300
+1.2285	TaoLegge runes atbash	20733	28	0	seg0.14	300
+1.2285	TaoLegge runes atbash	23878	1	0	seg0.9	300
+1.2285	TaoLegge runes atbash	23879	1	0	seg0.9	300
+1.2285	LiberAL prefix sum primes	5929	1	1	seg0.9	300
+1.2285	TaoLegge prefix word sum primes	9583	1	0	seg0.9	300
+1.2285	TaoLegge prefix word sum primes	8447	28	0	seg0.12	300
+1.2279	TaoLegge prefix sum primes	4271	28	1	seg0.11	300
+1.2279	BlakeMHH prefix sum primes	1726	28	0	seg0.11	300
+1.2279	LiberAL word sum runes	2367	28	0	seg0.12	300
+1.2279	TaoLegge primes mod 29	2581	28	1	seg0.9	300
+1.2279	TaoLegge primes mod 29	25171	28	1	seg0.14	300
+1.2279	TaoLegge totient primes mod 29	2581	28	1	seg0.9	300
+1.2279	BlakeMHH totient primes mod 29	10326	1	0	seg0.12	300
+1.2279	BlakeMHH primes mod 29	10326	1	0	seg0.12	300
+1.2279	TaoLegge totient primes mod 29	25171	28	1	seg0.14	300
+1.2272	TaoLegge totient primes mod 29	26278	28	1	seg0.14	300
+1.2272	TaoLegge totient primes mod 29	34673	28	1	seg0.11	300
+1.2272	TaoLegge totient primes mod 29	36510	28	0	seg0.8	300
+1.2272	TaoLegge runes	6567	1	1	seg0.13	300
+1.2272	TaoLegge runes	9588	28	1	seg0.13	300
+1.2272	TaoLegge prefix sum runes	40950	1	1	seg0.14	300
+1.2272	TaoLegge primes mod 29	34673	28	1	seg0.11	300
+1.2272	LiberAL prefix sum runes	19462	28	1	seg0.7	300
+1.2272	BlakeMHH prefix sum primes	2941	28	0	seg0.12	300
+1.2272	TaoLegge primes mod 29	36510	28	0	seg0.8	300
+1.2272	TaoLegge primes mod 29	26278	28	1	seg0.14	300
+1.2272	BlakeMHH runes reversed	2914	1	1	seg0.7	300
+1.2272	TaoLegge runes atbash	6567	28	1	seg0.13	300
+1.2272	TaoLegge runes atbash	9588	1	1	seg0.13	300
+1.2266	TaoLegge totient primes mod 29	35043	1	1	seg0.12	300
+1.2266	BlakeMHH word sum primes	3232	1	1	seg0.12	300
+1.2266	BlakeMHH runes reversed	11721	1	1	seg0.8	300
+1.2266	BlakeMHH prefix sum primes	14105	28	1	seg0.9	300
+1.2266	TaoLegge primes mod 29	35043	1	1	seg0.12	300
+1.2266	TaoLegge prefix sum primes	9002	1	1	seg0.14	300
+1.2260	LiberAL prefix sum primes	16908	28	1	seg0.13	300
+1.2260	LiberAL prefix sum runes	6515	1	1	seg0.7	300
+1.2260	BlakeMHH prefix sum runes	3584	28	0	seg0.12	300
+1.2260	LiberAL prefix sum runes	19362	28	0	seg0.7	300
+1.2260	BlakeMHH prefix sum primes	5423	1	0	seg0.14	300
+1.2253	TaoLegge prefix sum runes	29652	28	0	seg0.13	300
+1.2253	LiberAL runes reversed	2703	28	1	seg0.11	300
+1.2253	RunePoem prefix sum primes	2058	28	1	seg0.14	300
+1.2253	TaoLegge runes	9749	28	1	seg0.9	300
+1.2253	TaoLegge runes	20734	1	0	seg0.14	300
+1.2253	LiberAL prefix sum primes	5927	1	1	seg0.9	300
+1.2253	TaoLegge prefix sum primes	22423	1	0	seg0.11	300
+1.2253	TaoLegge runes atbash	20734	28	0	seg0.14	300
+1.2253	TaoLegge runes atbash	9749	1	1	seg0.9	300
+1.2247	TaoLegge runes reversed	40237	1	1	seg0.13	300
+1.2247	TaoLegge primes mod 29	25169	28	1	seg0.14	300
+1.2247	LiberAL prefix sum runes	1288	1	0	seg0.15	300
+1.2247	LiberAL prefix sum runes	6177	28	0	seg0.7	300
+1.2247	BlakeMHH primes mod 29	7144	1	0	seg0.7	300
+1.2247	BlakeMHH primes mod 29	13081	1	0	seg0.14	300
+1.2247	RunePoem prefix sum primes	1151	1	1	seg0.12	300
+1.2247	TaoLegge runes	9335	28	0	seg0.12	300
+1.2247	TaoLegge runes	9336	28	0	seg0.12	300
+1.2247	LiberAL prefix sum primes	1597	1	1	seg0.7	300
+1.2247	BlakeMHH totient primes mod 29	7144	1	0	seg0.7	300
+1.2247	BlakeMHH totient primes mod 29	13081	1	0	seg0.14	300
+1.2247	TaoLegge runes atbash	9335	1	0	seg0.12	300
+1.2247	TaoLegge runes atbash	9336	1	0	seg0.12	300
+1.2247	TaoLegge totient primes mod 29	25169	28	1	seg0.14	300
+1.2240	BlakeMHH runes	16123	1	1	seg0.13	300
+1.2240	RunePoem prefix sum runes	1311	28	0	seg0.9	300
+1.2240	BlakeMHH runes atbash	16123	28	1	seg0.13	300
+1.2240	TaoLegge prefix sum primes	33026	28	1	seg0.14	300
+1.2234	TaoLegge prefix sum primes	18767	1	0	seg0.8	300
+1.2234	TaoLegge primes mod 29	16665	28	0	seg0.7	300
+1.2234	BlakeMHH prefix sum primes	12763	28	1	seg0.8	300
+1.2234	BlakeMHH prefix sum primes	13158	28	0	seg0.8	300
+1.2234	TaoLegge runes	13860	28	0	seg0.8	300
+1.2234	BlakeMHH primes mod 29	3796	1	0	seg0.15	300
+1.2234	TaoLegge totient primes mod 29	16665	28	0	seg0.7	300
+1.2234	TaoLegge prefix sum runes	34801	1	1	seg0.7	300
+1.2234	LiberAL runes reversed	3138	1	0	seg0.13	300
+1.2234	BlakeMHH prefix sum runes	15539	1	1	seg0.8	300
+1.2234	TaoLegge runes reversed	20735	1	1	seg0.13	300
+1.2234	LiberAL prefix sum primes	10324	28	1	seg0.9	300
+1.2234	LiberAL prefix sum primes	18666	28	0	seg0.15	300
+1.2234	BlakeMHH totient primes mod 29	3796	1	0	seg0.15	300
+1.2234	TaoLegge runes atbash	13860	1	0	seg0.8	300
+1.2234	TaoLegge prefix sum primes	18766	1	0	seg0.8	300
+1.2227	LiberAL primes mod 29	1	1	1	seg0.13	300
+1.2227	TaoLegge prefix sum runes	26568	1	0	seg0.9	300
+1.2227	BlakeMHH primes mod 29	1770	28	1	seg0.14	300
+1.2227	TaoLegge totient primes mod 29	10063	28	0	seg0.12	300
+1.2227	TaoLegge totient primes mod 29	10369	28	1	seg0.11	300
+1.2227	LiberAL totient primes mod 29	1	1	1	seg0.13	300
+1.2227	TaoLegge primes mod 29	10369	28	1	seg0.11	300
+1.2227	TaoLegge primes mod 29	23221	28	0	seg0.12	300
+1.2227	LiberAL prefix sum runes	10239	1	0	seg0.12	300
+1.2227	TaoLegge prefix sum runes	28907	1	0	seg0.8	300
+1.2227	LiberAL prefix sum runes	1289	1	0	seg0.15	300
+1.2227	TaoLegge primes mod 29	10063	28	0	seg0.12	300
+1.2227	TaoLegge word sum primes	9503	1	1	seg0.15	300
+1.2227	TaoLegge prefix word sum primes	1566	1	0	seg0.11	300
+1.2227	TaoLegge totient primes mod 29	23221	28	0	seg0.12	300
+1.2227	TaoLegge prefix sum primes	4884	28	0	seg0.8	300
+1.2227	BlakeMHH totient primes mod 29	1770	28	1	seg0.14	300
+1.2221	TaoLegge runes	20170	28	0	seg0.8	300
+1.2221	BlakeMHH primes mod 29	14672	1	1	seg0.11	300
+1.2221	LiberAL prefix sum runes	20486	1	1	seg0.7	300
+1.2221	LiberAL runes reversed	19717	1	1	seg0.8	300
+1.2221	BlakeMHH prefix sum runes	4430	28	0	seg0.15	300
+1.2221	TaoLegge prefix sum runes	6289	28	1	seg0.13	300
+1.2221	TaoLegge prefix sum runes	7503	28	0	seg0.8	300
+1.2221	BlakeMHH runes atbash	1931	28	0	seg0.13	300
+1.2221	TaoLegge runes atbash	20170	1	0	seg0.8	300
+1.2221	BlakeMHH runes	1931	1	0	seg0.13	300
+1.2221	BlakeMHH totient primes mod 29	14672	1	1	seg0.11	300
+1.2221	TaoLegge prefix sum primes	28559	1	0	seg0.15	300
+1.2214	BlakeMHH prefix sum runes	2874	1	1	seg0.14	300
+1.2214	TaoLegge word sum runes	5341	28	1	seg0.14	300
+1.2214	TaoLegge runes	9545	1	1	seg0.12	300
+1.2214	TaoLegge runes	36480	1	1	seg0.8	300
+1.2214	TaoLegge prefix sum runes	11027	1	1	seg0.13	300
+1.2214	BlakeMHH runes atbash	6292	28	0	seg0.8	300
+1.2214	TaoLegge runes atbash	36480	28	1	seg0.8	300
+1.2214	BlakeMHH runes	6292	1	0	seg0.8	300
+1.2214	LiberAL prefix sum primes	9147	1	1	seg0.14	300
+1.2214	LiberAL prefix sum primes	2029	1	0	seg0.11	300
+1.2214	TaoLegge runes atbash	9545	28	1	seg0.12	300
+1.2208	LiberAL prefix sum primes	10781	1	0	seg0.8	300
+1.2208	LiberAL prefix sum runes	11466	28	0	seg0.7	300
+1.2208	RunePoem runes reversed	1585	28	1	seg0.14	300
+1.2208	TaoLegge runes reversed	33888	28	1	seg0.13	300
+1.2208	TaoLegge runes reversed	40362	28	0	seg0.7	300
+1.2208	LiberAL totient primes mod 29	14754	1	0	seg0.14	300
+1.2208	LiberAL runes reversed	13106	1	0	seg0.11	300
+1.2208	RunePoem totient primes mod 29	1591	28	1	seg0.12	300
+1.2208	TaoLegge prefix sum runes	22322	1	0	seg0.14	300
+1.2208	LiberAL primes mod 29	14754	1	0	seg0.14	300
+1.2208	BlakeMHH prefix word sum primes	3813	28	0	seg0.12	300
+1.2208	TaoLegge primes mod 29	26022	1	0	seg0.9	300
+1.2208	TaoLegge runes	36900	28	1	seg0.15	300
+1.2208	TaoLegge totient primes mod 29	26022	1	0	seg0.9	300
+1.2208	TaoLegge prefix sum primes	37954	1	0	seg0.8	300
+1.2208	TaoLegge runes atbash	36900	1	1	seg0.15	300
+1.2208	RunePoem primes mod 29	1591	28	1	seg0.12	300
+1.2208	LiberAL prefix sum runes	4076	28	0	seg0.9	300
+1.2208	LiberAL prefix sum primes	15573	28	1	seg0.7	300
+1.2208	LiberAL prefix sum primes	19895	1	1	seg0.7	300
+1.2208	BlakeMHH word sum primes	2751	1	1	seg0.12	300
+1.2201	LiberAL primes mod 29	20712	1	1	seg0.11	300
+1.2201	TaoLegge totient primes mod 29	19228	28	0	seg0.12	300
+1.2201	TaoLegge primes mod 29	19228	28	0	seg0.12	300
+1.2201	TaoLegge word sum primes	7936	1	1	seg0.9	300
+1.2201	LiberAL prefix sum runes	18583	28	0	seg0.13	300
+1.2201	BlakeMHH runes atbash	777	28	0	seg0.15	300
+1.2201	BlakeMHH prefix sum primes	7230	28	0	seg0.9	300
+1.2201	LiberAL prefix sum runes	9760	28	1	seg0.7	300
+1.2201	TaoLegge prefix sum runes	39935	28	0	seg0.9	300
+1.2201	TaoLegge runes reversed	16375	28	1	seg0.8	300
+1.2201	TaoLegge runes reversed	1481	1	1	seg0.11	300
+1.2201	LiberAL totient primes mod 29	20712	1	1	seg0.11	300
+1.2201	LiberAL runes reversed	7269	1	0	seg0.8	300
+1.2201	BlakeMHH word sum primes	3972	1	0	seg0.15	300
+1.2201	BlakeMHH runes	777	1	0	seg0.15	300
+1.2201	TaoLegge prefix sum primes	4885	28	0	seg0.8	300
+1.2201	TaoLegge prefix sum primes	35341	1	0	seg0.11	300
+1.2195	LiberAL word sum primes	5366	28	1	seg0.13	300
+1.2195	TaoLegge runes reversed	10693	1	0	seg0.9	300
+1.2195	TaoLegge runes reversed	14697	28	1	seg0.9	300
+1.2195	TaoLegge prefix sum runes	5242	1	0	seg0.14	300
+1.2195	BlakeMHH runes reversed	13696	28	0	seg0.14	300
+1.2195	TaoLegge runes	33634	28	1	seg0.11	300
+1.2195	TaoLegge runes	36482	1	1	seg0.8	300
+1.2195	RunePoem prefix sum primes	33	28	1	seg0.14	300
+1.2195	BlakeMHH primes mod 29	6265	1	0	seg0.15	300
+1.2195	LiberAL runes	8106	28	1	seg0.12	300
+1.2195	TaoLegge totient primes mod 29	30266	1	0	seg0.9	300
+1.2195	TaoLegge totient primes mod 29	30718	1	0	seg0.12	300
+1.2195	TaoLegge totient primes mod 29	36511	28	0	seg0.8	300
+1.2195	TaoLegge primes mod 29	30266	1	0	seg0.9	300
+1.2195	TaoLegge primes mod 29	36511	28	0	seg0.8	300
+1.2195	TaoLegge primes mod 29	30718	1	0	seg0.12	300
+1.2195	LiberAL runes	4792	28	1	seg0.7	300
+1.2195	RunePoem prefix sum runes	1574	1	0	seg0.14	300
+1.2195	BlakeMHH runes atbash	9863	1	1	seg0.8	300
+1.2195	TaoLegge runes reversed	7271	1	1	seg0.12	300
+1.2195	TaoLegge runes atbash	33634	1	1	seg0.11	300
+1.2195	LiberAL runes atbash	4792	1	1	seg0.7	300
+1.2195	TaoLegge runes atbash	36482	28	1	seg0.8	300
+1.2195	LiberAL runes atbash	8106	1	1	seg0.12	300
+1.2195	TaoLegge prefix sum primes	20368	1	0	seg0.11	300
+1.2195	BlakeMHH totient primes mod 29	6265	1	0	seg0.15	300
+1.2195	BlakeMHH runes	9863	28	1	seg0.8	300
+1.2195	LiberAL prefix sum primes	1083	28	1	seg0.15	300
+1.2195	TaoLegge runes reversed	10692	1	0	seg0.9	300
+1.2188	LiberAL prefix sum primes	18168	28	1	seg0.14	300
+1.2188	LiberAL runes reversed	2819	1	1	seg0.12	300
+1.2188	BlakeMHH runes reversed	12251	28	0	seg0.12	300
+1.2188	BlakeMHH prefix sum runes	1563	28	0	seg0.7	300
+1.2188	BlakeMHH word lengths	3255	28	1	seg0.12	300
+1.2188	TaoLegge totient primes mod 29	609	28	0	seg0.7	300
+1.2188	LiberAL word sum runes	2365	28	0	seg0.12	300
+1.2188	TaoLegge totient primes mod 29	28973	28	1	seg0.12	300
+1.2188	TaoLegge totient primes mod 29	34675	28	1	seg0.11	300
+1.2188	TaoLegge totient primes mod 29	35872	1	0	seg0.15	300
+1.2188	TaoLegge primes mod 29	34675	28	1	seg0.11	300
+1.2188	TaoLegge primes mod 29	28973	28	1	seg0.12	300
+1.2188	TaoLegge primes mod 29	35872	1	0	seg0.15	300
+1.2188	BlakeMHH prefix sum primes	12695	28	0	seg0.8	300
+1.2188	TaoLegge primes mod 29	609	28	0	seg0.7	300
+1.2188	LiberAL runes	4865	28	0	seg0.11	300
+1.2188	TaoLegge prefix sum primes	10191	28	1	seg0.7	300
+1.2188	TaoLegge prefix sum primes	18053	28	1	seg0.11	300
+1.2188	LiberAL runes atbash	4865	1	0	seg0.11	300
+1.2188	TaoLegge prefix sum primes	36246	1	0	seg0.11	300
+1.2188	TaoLegge prefix sum runes	33537	28	0	seg0.15	300
+1.2182	LiberAL prefix sum runes	18661	28	0	seg0.9	300
+1.2182	TaoLegge runes atbash	5305	1	1	seg0.7	300
+1.2182	LiberAL runes reversed	14085	28	0	seg0.11	300
+1.2182	BlakeMHH runes reversed	14294	1	0	seg0.7	300
+1.2182	BlakeMHH runes reversed	5976	28	0	seg0.11	300
+1.2182	TaoLegge prefix sum runes	39936	28	0	seg0.9	300
+1.2182	TaoLegge totient primes mod 29	23010	1	1	seg0.14	300
+1.2182	TaoLegge runes	5305	28	1	seg0.7	300
+1.2182	TaoLegge word sum runes	8535	1	1	seg0.9	300
+1.2182	LiberAL runes	11516	28	0	seg0.9	300
+1.2182	TaoLegge runes	8604	28	1	seg0.11	300
+1.2182	LiberAL word sum runes	2431	28	0	seg0.9	300
+1.2182	TaoLegge runes atbash	8604	1	1	seg0.11	300
+1.2182	TaoLegge prefix sum primes	21789	1	0	seg0.7	300
+1.2182	LiberAL runes atbash	11516	1	0	seg0.9	300
+1.2182	LiberAL prefix sum primes	9709	28	0	seg0.8	300
+1.2182	TaoLegge primes mod 29	23010	1	1	seg0.14	300
+1.2175	LiberAL totient primes mod 29	17228	28	1	seg0.9	300
+1.2175	BlakeMHH runes reversed	17587	28	1	seg0.7	300
+1.2175	TaoLegge word sum primes	2061	1	0	seg0.9	300
+1.2175	TaoLegge word sum primes	4759	1	1	seg0.15	300
+1.2175	TaoLegge prefix word sum primes	6423	1	0	seg0.8	300
+1.2175	BlakeMHH prefix sum primes	11397	28	1	seg0.12	300
+1.2175	TaoLegge prefix sum runes	8286	28	1	seg0.7	300
+1.2175	TaoLegge prefix sum runes	16705	1	0	seg0.15	300
+1.2175	TaoLegge primes mod 29	5830	1	1	seg0.9	300
+1.2175	LiberAL primes mod 29	17228	28	1	seg0.9	300
+1.2175	TaoLegge totient primes mod 29	5830	1	1	seg0.9	300
+1.2175	TaoLegge runes reversed	21655	1	0	seg0.15	300
+1.2175	LiberAL runes reversed	14532	1	0	seg0.7	300
+1.2175	LiberAL runes reversed	16810	1	1	seg0.7	300
+1.2175	BlakeMHH primes mod 29	2021	28	1	seg0.12	300
+1.2175	LiberAL runes reversed	14191	1	1	seg0.14	300
+1.2175	BlakeMHH totient primes mod 29	2021	28	1	seg0.12	300
+1.2175	LiberAL prefix sum primes	11846	1	1	seg0.14	300
+1.2175	LiberAL prefix sum primes	3702	1	1	seg0.12	300
+1.2175	TaoLegge prefix sum primes	31477	28	1	seg0.11	300
+1.2175	TaoLegge prefix sum primes	7055	28	1	seg0.12	300
+1.2169	LiberAL prefix sum runes	11105	28	1	seg0.9	300
+1.2169	LiberAL runes	4934	1	0	seg0.8	300
+1.2169	TaoLegge word sum primes	4753	1	1	seg0.15	300
+1.2169	TaoLegge word sum runes	4418	28	1	seg0.9	300
+1.2169	TaoLegge prefix word sum primes	2583	28	1	seg0.11	300
+1.2169	TaoLegge primes mod 29	16877	1	0	seg0.12	300
+1.2169	TaoLegge primes mod 29	18679	1	1	seg0.8	300
+1.2169	LiberAL runes	3856	28	1	seg0.15	300
+1.2169	LiberAL word sum primes	721	28	0	seg0.13	300
+1.2169	LiberAL primes mod 29	21117	28	1	seg0.7	300
+1.2169	LiberAL primes mod 29	739	28	1	seg0.14	300
+1.2169	TaoLegge totient primes mod 29	16877	1	0	seg0.12	300
+1.2169	TaoLegge totient primes mod 29	18679	1	1	seg0.8	300
+1.2169	LiberAL word sum runes	2060	28	1	seg0.11	300
+1.2169	TaoLegge runes reversed	13855	1	0	seg0.15	300
+1.2169	BlakeMHH runes reversed	5604	1	1	seg0.11	300
+1.2169	BlakeMHH runes reversed	17525	1	0	seg0.9	300
+1.2169	LiberAL totient primes mod 29	739	28	1	seg0.14	300
+1.2169	LiberAL totient primes mod 29	21117	28	1	seg0.7	300
+1.2169	TaoLegge prefix sum primes	7256	28	0	seg0.13	300
+1.2169	LiberAL runes atbash	4934	28	0	seg0.8	300
+1.2169	LiberAL runes atbash	3856	1	1	seg0.15	300
+1.2169	TaoLegge runes atbash	38078	28	1	seg0.8	300
+1.2169	TaoLegge prefix sum primes	26407	1	1	seg0.14	300
+1.2169	TaoLegge prefix sum primes	32233	28	1	seg0.14	300
+1.2169	TaoLegge prefix sum primes	36194	28	1	seg0.12	300
+1.2169	TaoLegge runes	38078	1	1	seg0.8	300
+1.2163	TaoLegge totient primes mod 29	36253	1	1	seg0.7	300
+1.2163	TaoLegge totient primes mod 29	8003	1	1	seg0.8	300
+1.2163	TaoLegge primes mod 29	36253	1	1	seg0.7	300
+1.2163	TaoLegge word sum runes	1158	1	1	seg0.7	300
+1.2163	TaoLegge primes mod 29	18815	1	0	seg0.9	300
+1.2163	BlakeMHH prefix sum primes	9896	28	1	seg0.7	300
+1.2163	LiberAL prefix sum runes	4075	28	0	seg0.9	300
+1.2163	TaoLegge primes mod 29	608	28	0	seg0.7	300
+1.2163	LiberAL prefix sum runes	17829	28	1	seg0.12	300
+1.2163	TaoLegge primes mod 29	14278	1	0	seg0.9	300
+1.2163	BlakeMHH runes reversed	14838	28	1	seg0.15	300
+1.2163	TaoLegge primes mod 29	8003	1	1	seg0.8	300
+1.2163	TaoLegge runes atbash	27543	1	1	seg0.11	300
+1.2163	TaoLegge runes	27543	28	1	seg0.11	300
+1.2163	TaoLegge totient primes mod 29	608	28	0	seg0.7	300
+1.2163	TaoLegge totient primes mod 29	14278	1	0	seg0.9	300
+1.2163	TaoLegge totient primes mod 29	18815	1	0	seg0.9	300
+1.2163	TaoLegge runes	23377	28	1	seg0.8	300
+1.2163	TaoLegge runes atbash	23377	1	1	seg0.8	300
+1.2156	BlakeMHH prefix sum primes	13157	28	0	seg0.8	300
+1.2156	TaoLegge prefix sum primes	27832	28	1	seg0.14	300
+1.2156	TaoLegge prefix word sum primes	7884	28	1	seg0.14	300
+1.2156	TaoLegge primes mod 29	35041	1	1	seg0.12	300
+1.2156	TaoLegge word sum primes	3529	1	0	seg0.11	300
+1.2156	TaoLegge word sum primes	8280	28	0	seg0.12	300
+1.2156	LiberAL primes mod 29	12433	1	0	seg0.9	300
+1.2156	BlakeMHH primes mod 29	14063	1	1	seg0.9	300
+1.2156	LiberAL primes mod 29	12432	1	0	seg0.9	300
+1.2156	LiberAL totient primes mod 29	12433	1	0	seg0.9	300
+1.2156	LiberAL runes reversed	4277	28	1	seg0.14	300
+1.2156	TaoLegge runes reversed	40361	28	0	seg0.7	300
+1.2156	LiberAL totient primes mod 29	12432	1	0	seg0.9	300
+1.2156	TaoLegge prefix sum runes	40202	28	1	seg0.7	300
+1.2156	TaoLegge runes	29989	1	1	seg0.13	300
+1.2156	TaoLegge totient primes mod 29	35041	1	1	seg0.12	300
+1.2156	BlakeMHH primes mod 29	14061	1	1	seg0.9	300
+1.2156	TaoLegge prefix sum primes	32245	28	1	seg0.14	300
+1.2156	BlakeMHH totient primes mod 29	14061	1	1	seg0.9	300
+1.2156	BlakeMHH totient primes mod 29	14063	1	1	seg0.9	300
+1.2156	TaoLegge runes atbash	29989	28	1	seg0.13	300
+1.2156	TaoLegge prefix sum primes	7741	1	0	seg0.14	300
+1.2156	TaoLegge prefix sum primes	11955	1	1	seg0.11	300
+1.2156	TaoLegge prefix sum primes	13702	28	1	seg0.7	300
+1.2150	TaoLegge prefix sum runes	30487	1	1	seg0.9	300
+1.2150	TaoLegge runes reversed	40235	1	1	seg0.13	300
+1.2150	LiberAL primes mod 29	2452	1	0	seg0.7	300
+1.2150	TaoLegge runes	8336	1	1	seg0.9	300
+1.2150	TaoLegge totient primes mod 29	38291	1	0	seg0.8	300
+1.2150	BlakeMHH primes mod 29	14670	1	1	seg0.11	300
+1.2150	LiberAL totient primes mod 29	2452	1	0	seg0.7	300
+1.2150	TaoLegge runes reversed	4889	1	0	seg0.14	300
+1.2150	LiberAL runes reversed	19713	1	1	seg0.8	300
+1.2150	BlakeMHH runes reversed	7881	1	0	seg0.12	300
+1.2150	TaoLegge prefix word sum primes	193	28	1	seg0.15	300
+1.2150	BlakeMHH runes reversed	2143	1	1	seg0.13	300
+1.2150	TaoLegge primes mod 29	38291	1	0	seg0.8	300
+1.2150	RunePoem prefix sum primes	2060	28	1	seg0.14	300
+1.2150	BlakeMHH totient primes mod 29	14670	1	1	seg0.11	300
+1.2150	LiberAL prefix sum primes	11586	28	0	seg0.8	300
+1.2150	TaoLegge runes atbash	8336	28	1	seg0.9	300
+1.2143	TaoLegge prefix sum primes	12158	28	1	seg0.7	300
+1.2143	TaoLegge totient primes mod 29	18683	1	1	seg0.8	300
+1.2143	LiberAL totient primes mod 29	13876	1	0	seg0.7	300
+1.2143	LiberAL runes reversed	12600	1	0	seg0.8	300
+1.2143	BlakeMHH word sum runes	3974	28	0	seg0.12	300
+1.2143	LiberAL prefix word sum primes	617	1	1	seg0.8	300
+1.2143	TaoLegge prefix sum runes	17957	28	1	seg0.14	300
+1.2143	LiberAL primes mod 29	13876	1	0	seg0.7	300
+1.2143	TaoLegge prefix sum runes	28906	1	0	seg0.8	300
+1.2143	TaoLegge totient primes mod 29	34890	28	0	seg0.9	300
+1.2143	TaoLegge runes	25036	1	0	seg0.7	300
+1.2143	LiberAL prefix sum runes	17872	28	0	seg0.15	300
+1.2143	BlakeMHH runes atbash	13784	28	0	seg0.15	300
+1.2143	BlakeMHH prefix sum primes	9746	28	1	seg0.13	300
+1.2143	LiberAL prefix sum runes	4341	1	1	seg0.7	300
+1.2143	TaoLegge primes mod 29	18683	1	1	seg0.8	300
+1.2143	TaoLegge primes mod 29	34890	28	0	seg0.9	300
+1.2143	TaoLegge prefix word sum primes	1221	1	0	seg0.12	300
+1.2143	TaoLegge prefix word sum primes	2969	1	1	seg0.7	300
+1.2143	BlakeMHH runes	13784	1	0	seg0.15	300
+1.2143	LiberAL prefix sum primes	15571	28	1	seg0.7	300
+1.2143	TaoLegge runes atbash	25036	28	0	seg0.7	300
+1.2143	TaoLegge prefix sum primes	35971	28	0	seg0.9	300
+1.2143	TaoLegge prefix sum runes	34803	1	1	seg0.7	300
+1.2143	TaoLegge prefix sum primes	26413	1	1	seg0.14	300
+1.2137	TaoLegge prefix sum runes	30317	28	0	seg0.14	300
+1.2137	TaoLegge prefix sum primes	32079	28	0	seg0.11	300
+1.2137	LiberAL prefix sum runes	9247	28	0	seg0.14	300
+1.2137	LiberAL runes	3854	28	1	seg0.15	300
+1.2137	TaoLegge primes mod 29	7713	28	1	seg0.12	300
+1.2137	TaoLegge prefix word sum primes	7461	1	0	seg0.11	300
+1.2137	BlakeMHH prefix sum runes	6568	1	1	seg0.14	300
+1.2137	BlakeMHH prefix sum runes	6712	1	0	seg0.9	300
+1.2137	BlakeMHH runes reversed	7880	1	0	seg0.12	300
+1.2137	LiberAL runes reversed	7470	28	1	seg0.11	300
+1.2137	LiberAL runes reversed	2730	28	1	seg0.12	300
+1.2137	RunePoem prefix sum primes	213	28	1	seg0.13	300
+1.2137	TaoLegge totient primes mod 29	7713	28	1	seg0.12	300
+1.2137	LiberAL prefix word sum primes	615	1	1	seg0.8	300
+1.2137	BlakeMHH word sum runes	3937	1	0	seg0.11	300
+1.2137	BlakeMHH primes mod 29	3746	28	1	seg0.7	300
+1.2137	BlakeMHH prefix sum runes	1282	1	0	seg0.12	300
+1.2137	LiberAL prefix sum primes	1895	1	1	seg0.7	300
+1.2137	LiberAL prefix sum primes	9161	28	1	seg0.12	300
+1.2137	BlakeMHH totient primes mod 29	3746	28	1	seg0.7	300
+1.2137	LiberAL runes atbash	3854	1	1	seg0.15	300
+1.2137	LiberAL prefix sum primes	9149	1	1	seg0.14	300
+1.2137	TaoLegge prefix sum primes	15183	1	1	seg0.15	300
+1.2130	BlakeMHH runes	10043	28	0	seg0.8	300
+1.2130	TaoLegge prefix sum primes	26409	1	1	seg0.14	300
+1.2130	TaoLegge prefix sum runes	37049	28	1	seg0.12	300
+1.2130	LiberAL totient primes mod 29	19215	1	0	seg0.13	300
+1.2130	LiberAL runes reversed	19573	28	1	seg0.14	300
+1.2130	BlakeMHH word sum runes	2505	28	0	seg0.7	300
+1.2130	BlakeMHH word sum runes	4177	1	0	seg0.11	300
+1.2130	BlakeMHH primes mod 29	14676	1	1	seg0.11	300
+1.2130	TaoLegge runes reversed	1202	1	0	seg0.9	300
+1.2130	BlakeMHH primes mod 29	17571	28	0	seg0.13	300
+1.2130	LiberAL primes mod 29	19215	1	0	seg0.13	300
+1.2130	LiberAL prefix word sum primes	3596	1	0	seg0.15	300
+1.2130	TaoLegge runes	11093	28	0	seg0.8	300
+1.2130	TaoLegge prefix sum runes	39777	1	0	seg0.13	300
+1.2130	TaoLegge runes reversed	15500	28	0	seg0.8	300
+1.2130	TaoLegge runes reversed	16492	28	1	seg0.13	300
+1.2130	BlakeMHH prefix sum runes	11173	28	1	seg0.7	300
+1.2130	TaoLegge prefix sum runes	4836	28	0	seg0.14	300
+1.2130	LiberAL runes	8030	28	1	seg0.13	300
+1.2130	LiberAL runes	4717	1	0	seg0.13	300
+1.2130	BlakeMHH prefix sum primes	5992	1	0	seg0.12	300
+1.2130	LiberAL runes	6113	28	1	seg0.11	300
+1.2130	BlakeMHH runes atbash	10043	1	0	seg0.8	300
+1.2130	TaoLegge prefix word sum primes	565	28	1	seg0.9	300
+1.2130	LiberAL runes atbash	8030	1	1	seg0.13	300
+1.2130	LiberAL runes atbash	4717	28	0	seg0.13	300
+1.2130	BlakeMHH totient primes mod 29	14676	1	1	seg0.11	300
+1.2130	BlakeMHH totient primes mod 29	17571	28	0	seg0.13	300
+1.2130	TaoLegge runes reversed	19031	28	1	seg0.14	300
+1.2130	LiberAL runes atbash	6113	1	1	seg0.11	300
+1.2130	TaoLegge runes atbash	11093	1	0	seg0.8	300
+1.2130	TaoLegge prefix sum primes	40725	1	0	seg0.8	300
+1.2130	BlakeMHH prefix word sum primes	2343	28	1	seg0.8	300
+1.2124	TaoLegge prefix word sum primes	195	28	1	seg0.15	300
+1.2124	TaoLegge prefix sum runes	12695	28	1	seg0.12	300
+1.2124	TaoLegge runes reversed	33886	28	1	seg0.13	300
+1.2124	TaoLegge prefix sum runes	37047	28	1	seg0.12	300
+1.2124	BlakeMHH runes reversed	16371	28	0	seg0.15	300
+1.2124	TaoLegge totient primes mod 29	15309	1	1	seg0.11	300
+1.2124	TaoLegge prefix word sum primes	7977	1	1	seg0.8	300
+1.2124	TaoLegge primes mod 29	15309	1	1	seg0.11	300
+1.2124	BlakeMHH runes atbash	13355	28	0	seg0.15	300
+1.2124	LiberAL prefix sum runes	7454	28	1	seg0.13	300
+1.2124	LiberAL prefix sum runes	8439	28	0	seg0.12	300
+1.2124	TaoLegge word sum primes	6627	28	0	seg0.15	300
+1.2124	LiberAL prefix sum runes	4897	28	1	seg0.12	300
+1.2124	TaoLegge prefix sum primes	12162	28	1	seg0.7	300
+1.2124	TaoLegge primes mod 29	9189	1	0	seg0.11	300
+1.2124	TaoLegge runes reversed	1595	28	0	seg0.15	300
+1.2124	LiberAL word sum runes	4711	28	0	seg0.15	300
+1.2124	LiberAL word sum runes	0	1	1	seg0.8	300
+1.2124	TaoLegge totient primes mod 29	9189	1	0	seg0.11	300
+1.2124	LiberAL runes reversed	907	1	1	seg0.13	300
+1.2124	LiberAL prefix sum primes	1087	28	1	seg0.15	300
+1.2124	TaoLegge prefix sum primes	5477	1	0	seg0.8	300
+1.2124	BlakeMHH runes	13355	1	0	seg0.15	300
+1.2117	BlakeMHH prefix sum runes	14374	28	0	seg0.7	300
+1.2117	TaoLegge prefix sum primes	32180	1	0	seg0.7	300
+1.2117	TaoLegge runes	1222	28	1	seg0.11	300
+1.2117	TaoLegge word sum runes	2155	28	0	seg0.11	300
+1.2117	TaoLegge primes mod 29	610	28	0	seg0.7	300
+1.2117	LiberAL runes	4790	28	1	seg0.7	300
+1.2117	BlakeMHH prefix sum primes	4613	1	1	seg0.7	300
+1.2117	TaoLegge word sum primes	8279	28	0	seg0.12	300
+1.2117	BlakeMHH runes atbash	13110	28	0	seg0.12	300
+1.2117	TaoLegge word sum primes	8810	28	1	seg0.9	300
+1.2117	BlakeMHH runes atbash	4565	28	1	seg0.12	300
+1.2117	TaoLegge word sum runes	6382	28	0	seg0.7	300
+1.2117	TaoLegge word sum runes	6678	1	0	seg0.14	300
+1.2117	BlakeMHH primes mod 29	14939	28	0	seg0.13	300
+1.2117	LiberAL primes mod 29	741	28	1	seg0.14	300
+1.2117	LiberAL primes mod 29	11379	1	1	seg0.15	300
+1.2117	TaoLegge totient primes mod 29	610	28	0	seg0.7	300
+1.2117	LiberAL totient primes mod 29	11379	1	1	seg0.15	300
+1.2117	BlakeMHH prefix sum runes	8405	1	0	seg0.15	300
+1.2117	TaoLegge runes reversed	24990	28	0	seg0.8	300
+1.2117	BlakeMHH runes reversed	13182	28	0	seg0.7	300
+1.2117	BlakeMHH runes reversed	17424	1	1	seg0.13	300
+1.2117	LiberAL totient primes mod 29	741	28	1	seg0.14	300
+1.2117	BlakeMHH runes reversed	11488	1	0	seg0.14	300
+1.2117	LiberAL runes reversed	12147	28	0	seg0.9	300
+1.2117	TaoLegge runes atbash	16364	1	0	seg0.8	300
+1.2117	BlakeMHH runes	4565	1	1	seg0.12	300
+1.2117	LiberAL runes atbash	4790	1	1	seg0.7	300
+1.2117	TaoLegge prefix sum primes	21788	1	0	seg0.7	300
+1.2117	LiberAL prefix sum primes	18336	28	0	seg0.13	300
+1.2117	BlakeMHH totient primes mod 29	14939	28	0	seg0.13	300
+1.2117	TaoLegge runes atbash	1222	1	1	seg0.11	300
+1.2117	BlakeMHH runes	13110	1	0	seg0.12	300
+1.2117	TaoLegge runes	16364	28	0	seg0.8	300
+1.2111	TaoLegge prefix sum primes	28908	28	1	seg0.7	300
+1.2111	TaoLegge runes	3110	1	1	seg0.11	300
+1.2111	BlakeMHH word sum runes	3716	1	0	seg0.8	300
+1.2111	BlakeMHH word sum runes	2764	1	1	seg0.14	300
+1.2111	LiberAL primes mod 29	16676	1	0	seg0.15	300
+1.2111	BlakeMHH word sum runes	3984	1	1	seg0.13	300
+1.2111	TaoLegge totient primes mod 29	5403	1	1	seg0.12	300
+1.2111	TaoLegge totient primes mod 29	11803	28	1	seg0.13	300
+1.2111	TaoLegge totient primes mod 29	21646	1	0	seg0.8	300
+1.2111	BlakeMHH prefix sum primes	10052	28	0	seg0.7	300
+1.2111	TaoLegge word sum primes	4757	1	1	seg0.15	300
+1.2111	TaoLegge runes reversed	40377	1	1	seg0.14	300
+1.2111	TaoLegge runes reversed	4064	28	1	seg0.11	300
+1.2111	LiberAL totient primes mod 29	16676	1	0	seg0.15	300
+1.2111	LiberAL runes reversed	2815	1	1	seg0.12	300
+1.2111	TaoLegge runes reversed	21653	1	0	seg0.15	300
+1.2111	TaoLegge runes reversed	7469	1	1	seg0.8	300
+1.2111	TaoLegge prefix sum runes	32745	28	1	seg0.7	300
+1.2111	TaoLegge primes mod 29	21646	1	0	seg0.8	300
+1.2111	TaoLegge primes mod 29	11803	28	1	seg0.13	300
+1.2111	LiberAL prefix sum runes	13236	1	0	seg0.8	300
+1.2111	LiberAL prefix sum runes	2424	1	0	seg0.11	300
+1.2111	RunePoem prefix sum runes	936	28	1	seg0.9	300
+1.2111	TaoLegge primes mod 29	5403	1	1	seg0.12	300
+1.2111	BlakeMHH prefix sum primes	8267	28	1	seg0.13	300
+1.2111	LiberAL prefix sum primes	12417	28	1	seg0.12	300
+1.2111	TaoLegge runes atbash	3110	28	1	seg0.11	300
+1.2104	TaoLegge runes atbash	40589	1	1	seg0.13	300
+1.2104	TaoLegge word lengths	8809	1	0	seg0.8	300
+1.2104	TaoLegge primes mod 29	27752	28	0	seg0.11	300
+1.2104	LiberAL prefix sum runes	6475	1	0	seg0.9	300
+1.2104	LiberAL prefix sum runes	10734	1	0	seg0.15	300
+1.2104	BlakeMHH prefix word sum primes	3577	1	0	seg0.7	300
+1.2104	TaoLegge runes	40589	28	1	seg0.13	300
+1.2104	TaoLegge runes	20173	28	0	seg0.8	300
+1.2104	RunePoem prefix sum primes	154	28	1	seg0.9	300
+1.2104	LiberAL primes mod 29	17224	28	1	seg0.9	300
+1.2104	TaoLegge totient primes mod 29	36512	28	0	seg0.8	300
+1.2104	TaoLegge prefix sum runes	32215	28	1	seg0.7	300
+1.2104	TaoLegge prefix sum runes	7775	1	1	seg0.11	300
+1.2104	LiberAL runes reversed	19141	1	1	seg0.14	300
+1.2104	TaoLegge prefix sum runes	15666	1	0	seg0.7	300
+1.2104	LiberAL totient primes mod 29	17224	28	1	seg0.9	300
+1.2104	TaoLegge prefix sum runes	18617	28	0	seg0.15	300
+1.2104	LiberAL runes reversed	2812	28	1	seg0.11	300
+1.2104	TaoLegge totient primes mod 29	27752	28	0	seg0.11	300
+1.2104	TaoLegge word sum runes	7732	1	1	seg0.12	300
+1.2104	TaoLegge primes mod 29	14993	1	0	seg0.15	300
+1.2104	BlakeMHH runes atbash	2011	28	0	seg0.11	300
+1.2104	BlakeMHH prefix sum primes	16767	28	1	seg0.13	300
+1.2104	LiberAL prefix sum runes	15285	28	1	seg0.8	300
+1.2104	LiberAL prefix sum primes	13186	28	0	seg0.15	300
+1.2104	BlakeMHH runes	2011	1	0	seg0.11	300
+1.2104	TaoLegge runes atbash	20173	1	0	seg0.8	300
+1.2104	LiberAL prefix sum primes	17873	28	0	seg0.13	300
+1.2104	TaoLegge prefix sum primes	12109	28	0	seg0.15	300
+1.2104	TaoLegge totient primes mod 29	14993	1	0	seg0.15	300
+1.2104	TaoLegge prefix sum primes	20458	28	1	seg0.12	300
+1.2104	TaoLegge primes mod 29	36512	28	0	seg0.8	300
+1.2098	BlakeMHH runes	11341	1	0	seg0.9	300
+1.2098	TaoLegge runes reversed	22175	28	1	seg0.15	300
+1.2098	TaoLegge runes reversed	22256	1	1	seg0.8	300
+1.2098	TaoLegge runes reversed	7585	1	1	seg0.7	300
+1.2098	LiberAL runes reversed	7472	28	1	seg0.11	300
+1.2098	LiberAL runes reversed	7474	28	1	seg0.11	300
+1.2098	BlakeMHH runes reversed	2145	1	1	seg0.13	300
+1.2098	BlakeMHH prefix sum runes	10887	1	1	seg0.15	300
+1.2098	LiberAL runes reversed	2813	1	1	seg0.12	300
+1.2098	LiberAL runes reversed	2695	28	1	seg0.11	300
+1.2098	LiberAL totient primes mod 29	13826	28	0	seg0.11	300
+1.2098	LiberAL runes reversed	10633	28	1	seg0.13	300
+1.2098	LiberAL runes reversed	2693	28	1	seg0.11	300
+1.2098	BlakeMHH prefix sum runes	9491	1	1	seg0.13	300
+1.2098	BlakeMHH prefix sum primes	17957	28	1	seg0.13	300
+1.2098	BlakeMHH prefix sum primes	12696	28	0	seg0.8	300
+1.2098	TaoLegge primes mod 29	15307	1	1	seg0.11	300
+1.2098	TaoLegge primes mod 29	25720	28	1	seg0.8	300
+1.2098	BlakeMHH primes mod 29	4156	1	0	seg0.12	300
+1.2098	LiberAL primes mod 29	13826	28	0	seg0.11	300
+1.2098	BlakeMHH runes atbash	11341	28	0	seg0.9	300
+1.2098	LiberAL runes	2113	1	1	seg0.7	300
+1.2098	BlakeMHH prefix sum primes	534	28	0	seg0.14	300
+1.2098	LiberAL prefix sum runes	8438	28	0	seg0.12	300
+1.2098	TaoLegge primes mod 29	26991	1	0	seg0.14	300
+1.2098	RunePoem prefix sum runes	940	28	1	seg0.9	300
+1.2098	RunePoem prefix sum runes	1258	28	1	seg0.14	300
+1.2098	LiberAL prefix sum runes	4339	1	1	seg0.7	300
+1.2098	TaoLegge totient primes mod 29	15307	1	1	seg0.11	300
+1.2098	BlakeMHH word sum runes	303	1	0	seg0.15	300
+1.2098	TaoLegge totient primes mod 29	25720	28	1	seg0.8	300
+1.2098	LiberAL prefix sum runes	19075	1	1	seg0.11	300
+1.2098	TaoLegge totient primes mod 29	26991	1	0	seg0.14	300
+1.2098	TaoLegge prefix sum primes	10862	28	0	seg0.8	300
+1.2098	TaoLegge prefix sum primes	12156	28	1	seg0.7	300
+1.2098	TaoLegge runes atbash	28391	1	1	seg0.13	300
+1.2098	BlakeMHH totient primes mod 29	4156	1	0	seg0.12	300
+1.2098	LiberAL runes atbash	2113	28	1	seg0.7	300
+1.2098	TaoLegge runes	28391	28	1	seg0.13	300
+1.2098	TaoLegge runes atbash	10835	1	0	seg0.11	300
+1.2098	TaoLegge prefix sum primes	11957	1	1	seg0.11	300
+1.2098	TaoLegge prefix sum primes	32231	28	1	seg0.14	300
+1.2098	TaoLegge runes	10835	28	0	seg0.11	300
+1.2091	LiberAL prefix sum primes	9681	1	0	seg0.8	300
+1.2091	LiberAL runes reversed	548	1	1	seg0.11	300
+1.2091	LiberAL runes reversed	4555	1	1	seg0.11	300
+1.2091	LiberAL runes reversed	19571	28	1	seg0.14	300
+1.2091	BlakeMHH prefix sum runes	9470	1	1	seg0.9	300
+1.2091	TaoLegge runes	37669	1	1	seg0.13	300
+1.2091	BlakeMHH primes mod 29	8055	1	0	seg0.13	300
+1.2091	TaoLegge runes	9547	1	1	seg0.12	300
+1.2091	TaoLegge runes	13641	1	0	seg0.12	300
+1.2091	TaoLegge totient primes mod 29	2585	28	1	seg0.9	300
+1.2091	BlakeMHH runes atbash	10067	28	0	seg0.15	300
+1.2091	LiberAL prefix sum runes	12754	1	0	seg0.8	300
+1.2091	LiberAL runes reversed	1417	1	0	seg0.7	300
+1.2091	TaoLegge prefix sum runes	10078	28	0	seg0.7	300
+1.2091	TaoLegge runes reversed	37633	1	0	seg0.15	300
+1.2091	TaoLegge runes reversed	37634	1	0	seg0.15	300
+1.2091	LiberAL prefix sum primes	1899	1	1	seg0.7	300
+1.2091	BlakeMHH runes atbash	15279	28	1	seg0.12	300
+1.2091	BlakeMHH runes atbash	17498	1	0	seg0.9	300
+1.2091	TaoLegge primes mod 29	2585	28	1	seg0.9	300
+1.2091	BlakeMHH runes reversed	7309	28	1	seg0.8	300
+1.2091	TaoLegge runes atbash	13641	28	0	seg0.12	300
+1.2091	BlakeMHH runes	10067	1	0	seg0.15	300
+1.2091	LiberAL prefix sum primes	4361	1	0	seg0.9	300
+1.2091	LiberAL prefix sum primes	13866	28	0	seg0.11	300
+1.2091	TaoLegge runes atbash	37669	28	1	seg0.13	300
+1.2091	LiberAL prefix sum primes	16512	28	0	seg0.9	300
+1.2091	TaoLegge prefix sum primes	10632	1	0	seg0.12	300
+1.2091	BlakeMHH runes	15279	1	1	seg0.12	300
+1.2091	BlakeMHH runes	17498	28	0	seg0.9	300
+1.2091	TaoLegge runes atbash	9547	28	1	seg0.12	300
+1.2091	BlakeMHH totient primes mod 29	8055	1	0	seg0.13	300
+1.2091	TaoLegge prefix sum primes	27830	28	1	seg0.14	300
+1.2091	LiberAL prefix sum primes	19897	1	1	seg0.7	300
+1.2091	TaoLegge prefix sum primes	28906	28	1	seg0.7	300
+1.2091	LiberAL prefix sum primes	18132	28	0	seg0.15	300
+1.2091	TaoLegge runes reversed	18168	28	1	seg0.12	300
+1.2085	BlakeMHH prefix sum primes	12816	1	0	seg0.8	300
+1.2085	LiberAL word sum runes	2079	1	1	seg0.11	300
+1.2085	LiberAL primes mod 29	6116	28	0	seg0.8	300
+1.2085	LiberAL prefix sum runes	4793	28	0	seg0.7	300
+1.2085	LiberAL runes	13063	28	0	seg0.8	300
+1.2085	BlakeMHH prefix sum primes	7231	28	0	seg0.9	300
+1.2085	TaoLegge prefix sum runes	20529	28	1	seg0.15	300
+1.2085	BlakeMHH prefix sum primes	17940	28	1	seg0.7	300
+1.2085	TaoLegge word sum primes	5555	1	1	seg0.8	300
+1.2085	LiberAL primes mod 29	1853	28	0	seg0.9	300
+1.2085	BlakeMHH word sum runes	2204	28	1	seg0.13	300
+1.2085	TaoLegge runes	22282	1	1	seg0.11	300
+1.2085	LiberAL word sum runes	2077	1	1	seg0.11	300
+1.2085	LiberAL totient primes mod 29	6116	28	0	seg0.8	300
+1.2085	BlakeMHH primes mod 29	14059	1	1	seg0.9	300
+1.2085	TaoLegge runes	1220	28	1	seg0.11	300
+1.2085	LiberAL totient primes mod 29	16821	1	1	seg0.7	300
+1.2085	LiberAL primes mod 29	16821	1	1	seg0.7	300
+1.2085	LiberAL primes mod 29	19170	1	1	seg0.14	300
+1.2085	TaoLegge prefix sum runes	12401	28	0	seg0.8	300
+1.2085	LiberAL runes reversed	4279	28	1	seg0.14	300
+1.2085	LiberAL totient primes mod 29	1853	28	0	seg0.9	300
+1.2085	BlakeMHH runes reversed	4176	1	0	seg0.7	300
+1.2085	BlakeMHH runes reversed	12323	1	0	seg0.8	300
+1.2085	TaoLegge prefix sum runes	24495	28	0	seg0.9	300
+1.2085	BlakeMHH runes reversed	14840	28	1	seg0.15	300
+1.2085	LiberAL totient primes mod 29	19170	1	1	seg0.14	300
+1.2085	TaoLegge prefix sum primes	23230	1	0	seg0.14	300
+1.2085	TaoLegge prefix sum primes	16358	28	1	seg0.8	300
+1.2085	BlakeMHH totient primes mod 29	14059	1	1	seg0.9	300
+1.2085	TaoLegge runes atbash	1220	1	1	seg0.11	300
+1.2085	LiberAL runes atbash	13063	1	0	seg0.8	300
+1.2085	TaoLegge runes atbash	22282	28	1	seg0.11	300
+1.2085	LiberAL prefix sum primes	1897	1	1	seg0.7	300
+1.2085	TaoLegge prefix sum primes	17931	28	0	seg0.8	300
+1.2085	LiberAL prefix sum primes	16180	28	0	seg0.11	300
+1.2085	TaoLegge prefix sum primes	3838	28	0	seg0.11	300
+1.2085	BlakeMHH word sum runes	2202	28	1	seg0.13	300
+1.2078	TaoLegge word sum primes	1191	28	1	seg0.15	300
+1.2078	TaoLegge totient primes mod 29	35045	1	1	seg0.12	300
+1.2078	TaoLegge runes	19317	28	0	seg0.9	300
+1.2078	LiberAL totient primes mod 29	1496	28	1	seg0.11	300
+1.2078	TaoLegge prefix sum runes	2409	1	0	seg0.13	300
+1.2078	TaoLegge runes reversed	7280	1	0	seg0.9	300
+1.2078	LiberAL totient primes mod 29	13827	28	0	seg0.11	300
+1.2078	LiberAL runes reversed	1668	1	0	seg0.8	300
+1.2078	TaoLegge totient primes mod 29	38204	1	1	seg0.14	300
+1.2078	LiberAL primes mod 29	13827	28	0	seg0.11	300
+1.2078	TaoLegge prefix sum runes	30592	28	0	seg0.9	300
+1.2078	BlakeMHH prefix sum runes	5276	28	0	seg0.9	300
+1.2078	LiberAL totient primes mod 29	8832	28	1	seg0.8	300
+1.2078	BlakeMHH prefix sum runes	12175	1	1	seg0.12	300
+1.2078	RunePoem prefix sum runes	50	28	1	seg0.15	300
+1.2078	BlakeMHH prefix sum primes	16778	28	1	seg0.13	300
+1.2078	TaoLegge primes mod 29	35045	1	1	seg0.12	300
+1.2078	TaoLegge primes mod 29	38204	1	1	seg0.14	300
+1.2078	TaoLegge runes reversed	13854	1	0	seg0.15	300
+1.2078	TaoLegge word sum primes	5708	28	1	seg0.15	300
+1.2078	TaoLegge runes	23375	28	1	seg0.8	300
+1.2078	LiberAL prefix sum runes	8875	28	1	seg0.15	300
+1.2078	LiberAL prefix sum runes	8877	28	1	seg0.15	300
+1.2078	LiberAL prefix sum runes	4342	1	0	seg0.7	300
+1.2078	LiberAL prefix sum runes	5932	28	1	seg0.15	300
+1.2078	BlakeMHH runes atbash	13657	28	0	seg0.8	300
+1.2078	TaoLegge runes	3116	1	1	seg0.11	300
+1.2078	LiberAL primes mod 29	8832	28	1	seg0.8	300
+1.2078	LiberAL primes mod 29	1496	28	1	seg0.11	300
+1.2078	TaoLegge runes	2321	28	0	seg0.9	300
+1.2078	LiberAL prefix sum primes	2512	28	0	seg0.14	300
+1.2078	TaoLegge runes atbash	23375	1	1	seg0.8	300
+1.2078	TaoLegge prefix sum primes	18741	28	0	seg0.9	300
+1.2078	TaoLegge prefix sum primes	5498	28	0	seg0.11	300
+1.2078	TaoLegge prefix sum primes	25625	28	1	seg0.7	300
+1.2078	TaoLegge prefix sum primes	26543	1	0	seg0.8	300
+1.2078	TaoLegge runes atbash	19317	1	0	seg0.9	300
+1.2078	TaoLegge prefix sum primes	12154	28	1	seg0.7	300
+1.2078	LiberAL prefix sum primes	16063	1	1	seg0.8	300
+1.2078	TaoLegge runes atbash	3116	28	1	seg0.11	300
+1.2078	BlakeMHH runes	13657	1	0	seg0.8	300
+1.2078	TaoLegge runes atbash	2321	1	0	seg0.9	300
+1.2078	LiberAL prefix sum primes	14961	28	0	seg0.15	300
+1.2078	TaoLegge word sum runes	592	1	0	seg0.14	300
+1.2072	BlakeMHH prefix sum runes	7050	1	0	seg0.14	300
+1.2072	RunePoem runes atbash	193	1	0	seg0.9	300
+1.2072	LiberAL primes mod 29	15061	1	1	seg0.13	300
+1.2072	BlakeMHH primes mod 29	5247	1	1	seg0.7	300
+1.2072	BlakeMHH primes mod 29	7356	28	1	seg0.13	300
+1.2072	TaoLegge totient primes mod 29	23898	28	0	seg0.11	300
+1.2072	BlakeMHH word sum primes	3983	28	1	seg0.8	300
+1.2072	TaoLegge totient primes mod 29	5759	1	0	seg0.11	300
+1.2072	LiberAL prefix word sum primes	3152	1	1	seg0.8	300
+1.2072	LiberAL runes reversed	17778	1	0	seg0.13	300
+1.2072	LiberAL totient primes mod 29	15061	1	1	seg0.13	300
+1.2072	BlakeMHH prefix sum runes	3259	1	1	seg0.12	300
+1.2072	TaoLegge runes reversed	41086	28	1	seg0.14	300
+1.2072	TaoLegge prefix sum runes	8065	1	0	seg0.8	300
+1.2072	TaoLegge prefix sum runes	8152	1	0	seg0.13	300
+1.2072	BlakeMHH prefix sum runes	7049	1	0	seg0.14	300
+1.2072	TaoLegge runes	17719	28	0	seg0.15	300
+1.2072	TaoLegge runes reversed	22092	1	0	seg0.7	300
+1.2072	TaoLegge prefix sum runes	12828	1	0	seg0.14	300
+1.2072	TaoLegge primes mod 29	5759	1	0	seg0.11	300
+1.2072	BlakeMHH runes atbash	17227	1	1	seg0.8	300
+1.2072	TaoLegge word sum runes	9227	1	0	seg0.7	300
+1.2072	TaoLegge primes mod 29	23898	28	0	seg0.11	300
+1.2072	LiberAL runes	6111	28	1	seg0.11	300
+1.2072	TaoLegge word sum primes	5631	1	1	seg0.11	300
+1.2072	BlakeMHH runes atbash	778	28	0	seg0.15	300
+1.2072	BlakeMHH runes atbash	5632	1	1	seg0.7	300
+1.2072	LiberAL runes atbash	6111	1	1	seg0.11	300
+1.2072	TaoLegge prefix sum primes	21535	28	1	seg0.7	300
+1.2072	BlakeMHH totient primes mod 29	5247	1	1	seg0.7	300
+1.2072	BlakeMHH runes	778	1	0	seg0.15	300
+1.2072	TaoLegge prefix sum primes	6791	28	0	seg0.14	300
+1.2072	BlakeMHH runes	17227	28	1	seg0.8	300
+1.2072	BlakeMHH totient primes mod 29	7356	28	1	seg0.13	300
+1.2072	BlakeMHH runes	5632	28	1	seg0.7	300
+1.2072	TaoLegge runes atbash	17719	1	0	seg0.15	300
+1.2072	RunePoem runes	193	28	0	seg0.9	300
+1.2066	TaoLegge runes	10834	28	0	seg0.11	300
+1.2066	TaoLegge runes	1218	28	1	seg0.11	300
+1.2066	TaoLegge runes	1529	28	0	seg0.12	300
+1.2066	LiberAL prefix word sum primes	3948	1	0	seg0.14	300
+1.2066	LiberAL primes mod 29	2301	1	0	seg0.7	300
+1.2066	TaoLegge totient primes mod 29	23178	28	0	seg0.14	300
+1.2066	TaoLegge totient primes mod 29	23179	28	0	seg0.14	300
+1.2066	LiberAL word sum primes	2394	1	0	seg0.8	300
+1.2066	BlakeMHH primes mod 29	6739	28	0	seg0.14	300
+1.2066	RunePoem prefix sum primes	2062	28	1	seg0.14	300
+1.2066	BlakeMHH prefix sum runes	4431	28	0	seg0.15	300
+1.2066	LiberAL runes reversed	2817	1	1	seg0.12	300
+1.2066	LiberAL runes reversed	15163	1	0	seg0.14	300
+1.2066	TaoLegge prefix sum runes	30219	28	1	seg0.7	300
+1.2066	TaoLegge prefix sum runes	20527	28	1	seg0.15	300
+1.2066	LiberAL totient primes mod 29	2301	1	0	seg0.7	300
+1.2066	TaoLegge prefix sum runes	21493	28	1	seg0.15	300
+1.2066	RunePoem totient primes mod 29	1235	1	0	seg0.7	300
+1.2066	BlakeMHH prefix sum runes	15097	28	0	seg0.12	300
+1.2066	TaoLegge runes reversed	10343	1	0	seg0.7	300
+1.2066	TaoLegge runes reversed	35554	28	0	seg0.13	300
+1.2066	TaoLegge prefix sum runes	17221	28	1	seg0.15	300
+1.2066	BlakeMHH prefix sum runes	1823	1	1	seg0.8	300
+1.2066	LiberAL runes reversed	16323	1	1	seg0.11	300
+1.2066	TaoLegge prefix sum runes	14568	1	1	seg0.15	300
+1.2066	BlakeMHH prefix sum runes	2666	28	1	seg0.15	300
+1.2066	TaoLegge runes	24519	28	0	seg0.7	300
+1.2066	TaoLegge runes	29991	1	1	seg0.13	300
+1.2066	TaoLegge prefix sum primes	9647	1	0	seg0.13	300
+1.2066	TaoLegge primes mod 29	23178	28	0	seg0.14	300
+1.2066	TaoLegge word sum primes	7232	28	1	seg0.13	300
+1.2066	TaoLegge primes mod 29	23179	28	0	seg0.14	300
+1.2066	TaoLegge word sum runes	3440	1	1	seg0.7	300
+1.2066	TaoLegge word sum runes	4827	28	1	seg0.13	300
+1.2066	TaoLegge word sum runes	6381	28	0	seg0.7	300
+1.2066	TaoLegge prefix word sum primes	461	28	1	seg0.14	300
+1.2066	LiberAL runes	3262	28	0	seg0.8	300
+1.2066	RunePoem runes reversed	1675	28	1	seg0.12	300
+1.2066	LiberAL prefix sum runes	18302	28	0	seg0.9	300
+1.2066	LiberAL runes	453	1	1	seg0.12	300
+1.2066	BlakeMHH runes atbash	3998	1	0	seg0.14	300
+1.2066	TaoLegge word sum primes	4443	1	0	seg0.9	300
+1.2066	TaoLegge runes atbash	1218	1	1	seg0.11	300
+1.2066	BlakeMHH totient primes mod 29	6739	28	0	seg0.14	300
+1.2066	TaoLegge prefix sum primes	28444	28	1	seg0.12	300
+1.2066	RunePoem primes mod 29	1235	1	0	seg0.7	300
+1.2066	BlakeMHH runes	3998	28	0	seg0.14	300
+1.2066	LiberAL prefix sum primes	4447	1	1	seg0.8	300
+1.2066	TaoLegge runes atbash	1529	1	0	seg0.12	300
+1.2066	LiberAL runes atbash	453	28	1	seg0.12	300
+1.2066	LiberAL runes atbash	3262	1	0	seg0.8	300
+1.2066	TaoLegge prefix sum primes	4712	1	1	seg0.11	300
+1.2066	LiberAL prefix sum primes	13269	28	1	seg0.13	300
+1.2066	TaoLegge runes atbash	24519	1	0	seg0.7	300
+1.2066	TaoLegge runes atbash	29991	28	1	seg0.13	300
+1.2066	LiberAL prefix sum primes	16061	1	1	seg0.8	300
+1.2066	TaoLegge runes atbash	10834	1	0	seg0.11	300
+1.2066	LiberAL prefix sum runes	8721	1	1	seg0.8	300
+1.2059	TaoLegge word sum runes	7230	1	1	seg0.11	300
+1.2059	TaoLegge runes reversed	36354	1	0	seg0.7	300
+1.2059	TaoLegge prefix sum runes	10077	28	0	seg0.7	300
+1.2059	TaoLegge prefix sum runes	32747	28	1	seg0.7	300
+1.2059	LiberAL totient primes mod 29	16609	1	0	seg0.7	300
+1.2059	TaoLegge totient primes mod 29	30368	1	1	seg0.14	300
+1.2059	LiberAL primes mod 29	9505	1	1	seg0.14	300
+1.2059	TaoLegge totient primes mod 29	3255	28	1	seg0.7	300
+1.2059	LiberAL prefix word sum primes	4575	1	0	seg0.14	300
+1.2059	BlakeMHH primes mod 29	8310	28	0	seg0.9	300
+1.2059	BlakeMHH word sum primes	2386	1	0	seg0.13	300
+1.2059	TaoLegge prefix word sum primes	1219	1	0	seg0.12	300
+1.2059	TaoLegge word sum runes	593	1	0	seg0.14	300
+1.2059	TaoLegge word sum runes	4193	1	0	seg0.7	300
+1.2059	LiberAL runes	8322	28	1	seg0.13	300
+1.2059	TaoLegge primes mod 29	30366	1	1	seg0.14	300
+1.2059	TaoLegge primes mod 29	30368	1	1	seg0.14	300
+1.2059	BlakeMHH runes atbash	96	28	1	seg0.12	300
+1.2059	BlakeMHH prefix sum primes	16616	1	1	seg0.7	300
+1.2059	LiberAL prefix sum runes	18301	28	0	seg0.9	300
+1.2059	BlakeMHH runes atbash	7707	28	0	seg0.8	300
+1.2059	TaoLegge prefix word sum primes	6702	28	0	seg0.8	300
+1.2059	TaoLegge primes mod 29	3255	28	1	seg0.7	300
+1.2059	BlakeMHH word sum primes	3973	1	0	seg0.15	300
+1.2059	TaoLegge runes reversed	30468	28	0	seg0.11	300
+1.2059	TaoLegge totient primes mod 29	30366	1	1	seg0.14	300
+1.2059	LiberAL primes mod 29	14377	28	0	seg0.14	300
+1.2059	LiberAL primes mod 29	16609	1	0	seg0.7	300
+1.2059	LiberAL primes mod 29	9507	1	1	seg0.14	300
+1.2059	LiberAL primes mod 29	20142	1	1	seg0.13	300
+1.2059	LiberAL word sum runes	1960	1	0	seg0.11	300
+1.2059	LiberAL primes mod 29	21119	28	1	seg0.7	300
+1.2059	TaoLegge prefix sum runes	20270	1	0	seg0.13	300
+1.2059	LiberAL totient primes mod 29	14377	28	0	seg0.14	300
+1.2059	LiberAL totient primes mod 29	21119	28	1	seg0.7	300
+1.2059	RunePoem totient primes mod 29	1234	1	0	seg0.7	300
+1.2059	BlakeMHH runes reversed	3012	1	1	seg0.7	300
+1.2059	LiberAL totient primes mod 29	20142	1	1	seg0.13	300
+1.2059	LiberAL runes reversed	9539	28	1	seg0.13	300
+1.2059	LiberAL totient primes mod 29	9505	1	1	seg0.14	300
+1.2059	LiberAL totient primes mod 29	9507	1	1	seg0.14	300
+1.2059	TaoLegge runes reversed	30382	28	0	seg0.7	300
+1.2059	BlakeMHH runes	7707	1	0	seg0.8	300
+1.2059	BlakeMHH runes	96	1	1	seg0.12	300
+1.2059	BlakeMHH totient primes mod 29	8310	28	0	seg0.9	300
+1.2059	LiberAL runes atbash	8322	1	1	seg0.13	300
+1.2059	LiberAL prefix sum primes	13859	1	0	seg0.12	300
+1.2059	BlakeMHH totient primes mod 29	12320	1	0	seg0.11	300
+1.2059	TaoLegge prefix sum primes	20060	1	0	seg0.12	300
+1.2059	RunePoem primes mod 29	1234	1	0	seg0.7	300
+1.2059	TaoLegge prefix sum primes	4035	1	1	seg0.14	300
+1.2059	TaoLegge prefix sum primes	296	1	0	seg0.7	300
+1.2059	BlakeMHH primes mod 29	12320	1	0	seg0.11	300
+1.2053	BlakeMHH prefix sum primes	3959	1	0	seg0.12	300
+1.2053	BlakeMHH runes reversed	15177	28	1	seg0.11	300
+1.2053	RunePoem runes	1305	28	0	seg0.7	300
+1.2053	RunePoem runes	1306	28	0	seg0.7	300
+1.2053	LiberAL primes mod 29	17226	28	1	seg0.9	300
+1.2053	RunePoem totient primes mod 29	1154	1	0	seg0.12	300
+1.2053	BlakeMHH prefix sum runes	14717	1	1	seg0.8	300
+1.2053	BlakeMHH runes reversed	4447	28	0	seg0.7	300
+1.2053	LiberAL runes reversed	12529	1	0	seg0.9	300
+1.2053	TaoLegge runes reversed	35797	28	0	seg0.11	300
+1.2053	LiberAL totient primes mod 29	7190	28	1	seg0.13	300
+1.2053	TaoLegge prefix sum runes	970	28	0	seg0.9	300
+1.2053	TaoLegge runes reversed	15065	1	1	seg0.15	300
+1.2053	TaoLegge prefix sum runes	19538	1	0	seg0.15	300
+1.2053	BlakeMHH prefix sum primes	16629	28	0	seg0.14	300
+1.2053	LiberAL runes	10269	28	1	seg0.12	300
+1.2053	TaoLegge primes mod 29	12125	28	1	seg0.9	300
+1.2053	TaoLegge primes mod 29	13585	1	1	seg0.14	300
+1.2053	TaoLegge prefix word sum primes	1463	1	0	seg0.12	300
+1.2053	BlakeMHH prefix sum primes	7559	1	1	seg0.15	300
+1.2053	LiberAL prefix sum runes	17304	1	1	seg0.9	300
+1.2053	BlakeMHH primes mod 29	10325	1	0	seg0.12	300
+1.2053	RunePoem prefix sum runes	1573	1	0	seg0.14	300
+1.2053	TaoLegge prefix sum runes	22014	1	1	seg0.7	300
+1.2053	LiberAL primes mod 29	10248	28	1	seg0.8	300
+1.2053	BlakeMHH runes reversed	8449	1	1	seg0.12	300
+1.2053	LiberAL primes mod 29	7190	28	1	seg0.13	300
+1.2053	TaoLegge totient primes mod 29	12125	28	1	seg0.9	300
+1.2053	TaoLegge totient primes mod 29	13585	1	1	seg0.14	300
+1.2053	LiberAL primes mod 29	14376	28	0	seg0.14	300
+1.2053	RunePoem runes atbash	51	1	0	seg0.13	300
+1.2053	RunePoem runes atbash	1305	1	0	seg0.7	300
+1.2053	LiberAL runes reversed	9537	28	1	seg0.13	300
+1.2053	LiberAL runes reversed	15003	28	0	seg0.8	300
+1.2053	LiberAL totient primes mod 29	10248	28	1	seg0.8	300
+1.2053	LiberAL totient primes mod 29	14376	28	0	seg0.14	300
+1.2053	LiberAL totient primes mod 29	17226	28	1	seg0.9	300
+1.2053	RunePoem runes	51	28	0	seg0.13	300
+1.2053	RunePoem runes atbash	1306	1	0	seg0.7	300
+1.2053	LiberAL word sum primes	1509	1	0	seg0.12	300
+1.2053	LiberAL word sum runes	4710	28	0	seg0.15	300
+1.2053	TaoLegge prefix sum primes	21180	1	0	seg0.9	300
+1.2053	RunePoem primes mod 29	1154	1	0	seg0.12	300
+1.2053	LiberAL prefix sum primes	8463	1	0	seg0.13	300
+1.2053	LiberAL prefix sum primes	19654	28	0	seg0.9	300
+1.2053	LiberAL runes atbash	10269	1	1	seg0.12	300
+1.2053	LiberAL prefix sum primes	18664	28	0	seg0.15	300
+1.2053	TaoLegge prefix sum primes	3839	28	0	seg0.11	300
+1.2053	TaoLegge prefix sum primes	19304	28	0	seg0.11	300
+1.2053	TaoLegge prefix sum primes	20460	28	1	seg0.12	300
+1.2053	BlakeMHH totient primes mod 29	10325	1	0	seg0.12	300
+1.2053	TaoLegge prefix sum runes	27136	28	1	seg0.15	300
+1.2046	TaoLegge runes reversed	35202	1	1	seg0.9	300
+1.2046	TaoLegge prefix sum runes	31449	28	1	seg0.7	300
+1.2046	BlakeMHH runes reversed	8451	1	1	seg0.12	300
+1.2046	LiberAL word sum runes	4709	28	0	seg0.15	300
+1.2046	TaoLegge runes reversed	35204	1	1	seg0.9	300
+1.2046	BlakeMHH prefix sum runes	7051	1	0	seg0.14	300
+1.2046	BlakeMHH prefix sum runes	1768	28	1	seg0.12	300
+1.2046	TaoLegge totient primes mod 29	38202	1	1	seg0.14	300
+1.2046	TaoLegge totient primes mod 29	25173	28	1	seg0.14	300
+1.2046	LiberAL primes mod 29	9912	1	0	seg0.11	300
+1.2046	BlakeMHH word lengths	3092	28	0	seg0.14	300
+1.2046	TaoLegge prefix sum primes	27387	1	0	seg0.14	300
+1.2046	TaoLegge totient primes mod 29	23008	1	1	seg0.14	300
+1.2046	TaoLegge runes reversed	26967	1	0	seg0.9	300
+1.2046	LiberAL totient primes mod 29	9912	1	0	seg0.11	300
+1.2046	BlakeMHH prefix sum runes	13154	28	0	seg0.9	300
+1.2046	LiberAL totient primes mod 29	11168	1	0	seg0.11	300
+1.2046	LiberAL totient primes mod 29	15920	1	1	seg0.8	300
+1.2046	TaoLegge runes reversed	30307	1	1	seg0.12	300
+1.2046	TaoLegge runes reversed	21654	1	0	seg0.15	300
+1.2046	TaoLegge totient primes mod 29	16881	28	0	seg0.11	300
+1.2046	BlakeMHH prefix sum runes	3349	28	0	seg0.15	300
+1.2046	BlakeMHH word sum runes	1677	28	0	seg0.9	300
+1.2046	BlakeMHH primes mod 29	5038	28	0	seg0.11	300
+1.2046	TaoLegge prefix word sum primes	5790	28	0	seg0.12	300
+1.2046	LiberAL prefix sum runes	1974	28	1	seg0.14	300
+1.2046	TaoLegge primes mod 29	25173	28	1	seg0.14	300
+1.2046	LiberAL prefix sum runes	18318	1	0	seg0.9	300
+1.2046	LiberAL prefix sum runes	18667	28	0	seg0.9	300
+1.2046	RunePoem runes reversed	859	1	0	seg0.7	300
+1.2046	BlakeMHH prefix sum primes	8860	28	0	seg0.9	300
+1.2046	BlakeMHH prefix sum primes	11327	28	0	seg0.9	300
+1.2046	TaoLegge word sum runes	1408	28	1	seg0.7	300
+1.2046	BlakeMHH prefix sum primes	12658	28	0	seg0.8	300
+1.2046	BlakeMHH prefix sum primes	12748	28	0	seg0.7	300
+1.2046	TaoLegge primes mod 29	16881	28	0	seg0.11	300
+1.2046	LiberAL runes	15608	1	1	seg0.14	300
+1.2046	TaoLegge primes mod 29	23008	1	1	seg0.14	300
+1.2046	LiberAL prefix sum runes	575	1	0	seg0.13	300
+1.2046	TaoLegge prefix word sum primes	7922	1	1	seg0.11	300
+1.2046	TaoLegge primes mod 29	38202	1	1	seg0.14	300
+1.2046	LiberAL primes mod 29	11168	1	0	seg0.11	300
+1.2046	LiberAL primes mod 29	15920	1	1	seg0.8	300
+1.2046	LiberAL runes atbash	15608	28	1	seg0.14	300
+1.2046	BlakeMHH totient primes mod 29	5038	28	0	seg0.11	300
+1.2046	TaoLegge prefix sum primes	12152	28	1	seg0.7	300
+1.2046	TaoLegge prefix sum primes	23491	28	1	seg0.7	300
+1.2046	BlakeMHH runes reversed	7993	28	1	seg0.8	300
+1.2040	TaoLegge prefix sum primes	27192	28	0	seg0.7	300
+1.2040	TaoLegge totient primes mod 29	25734	1	1	seg0.9	300
+1.2040	TaoLegge totient primes mod 29	27328	28	1	seg0.11	300
+1.2040	LiberAL prefix word sum primes	1551	28	1	seg0.14	300
+1.2040	LiberAL word sum runes	2858	28	0	seg0.13	300
+1.2040	LiberAL primes mod 29	7701	1	1	seg0.14	300
+1.2040	LiberAL word sum runes	2860	28	0	seg0.13	300
+1.2040	LiberAL primes mod 29	2300	1	0	seg0.7	300
+1.2040	BlakeMHH primes mod 29	11830	1	1	seg0.13	300
+1.2040	TaoLegge runes	20172	28	0	seg0.8	300
+1.2040	TaoLegge runes reversed	36572	28	1	seg0.13	300
+1.2040	LiberAL totient primes mod 29	7701	1	1	seg0.14	300
+1.2040	BlakeMHH runes reversed	11717	1	1	seg0.8	300
+1.2040	BlakeMHH runes reversed	13159	1	0	seg0.14	300
+1.2040	BlakeMHH prefix sum runes	6065	28	0	seg0.11	300
+1.2040	TaoLegge runes reversed	28804	28	0	seg0.8	300
+1.2040	BlakeMHH prefix sum runes	8404	1	0	seg0.15	300
+1.2040	LiberAL runes reversed	20523	1	0	seg0.11	300
+1.2040	LiberAL totient primes mod 29	2300	1	0	seg0.7	300
+1.2040	TaoLegge runes reversed	1094	28	0	seg0.15	300
+1.2040	TaoLegge prefix sum runes	40120	1	0	seg0.13	300
+1.2040	TaoLegge prefix sum runes	13443	1	1	seg0.7	300
+1.2040	TaoLegge prefix sum runes	18125	28	1	seg0.7	300
+1.2040	TaoLegge runes reversed	20796	28	0	seg0.14	300
+1.2040	TaoLegge prefix sum primes	36290	1	0	seg0.8	300
+1.2040	LiberAL prefix sum runes	18660	28	0	seg0.9	300
+1.2040	TaoLegge primes mod 29	27328	28	1	seg0.11	300
+1.2040	BlakeMHH runes atbash	17739	1	0	seg0.13	300
+1.2040	LiberAL runes	80	28	1	seg0.7	300
+1.2040	LiberAL runes	8760	28	1	seg0.11	300
+1.2040	LiberAL runes	17319	1	0	seg0.12	300
+1.2040	LiberAL prefix sum runes	18580	28	0	seg0.13	300
+1.2040	TaoLegge prefix word sum primes	4956	28	0	seg0.13	300
+1.2040	LiberAL prefix sum runes	18581	28	0	seg0.13	300
+1.2040	TaoLegge word sum runes	6379	28	0	seg0.7	300
+1.2040	LiberAL prefix sum runes	18659	28	0	seg0.9	300
+1.2040	RunePoem prefix sum runes	2048	28	0	seg0.14	300
+1.2040	BlakeMHH runes atbash	8385	1	0	seg0.8	300
+1.2040	LiberAL prefix sum runes	19752	28	1	seg0.13	300
+1.2040	TaoLegge word sum runes	7419	28	0	seg0.8	300
+1.2040	LiberAL prefix sum runes	21058	28	0	seg0.9	300
+1.2040	BlakeMHH runes atbash	10303	1	0	seg0.14	300
+1.2040	TaoLegge primes mod 29	25734	1	1	seg0.9	300
+1.2040	TaoLegge prefix sum primes	27352	28	0	seg0.13	300
+1.2040	TaoLegge prefix sum primes	36291	1	0	seg0.8	300
+1.2040	LiberAL runes atbash	80	1	1	seg0.7	300
+1.2040	LiberAL runes atbash	8760	1	1	seg0.11	300
+1.2040	BlakeMHH runes	17739	28	0	seg0.13	300
+1.2040	BlakeMHH runes	8385	28	0	seg0.8	300
+1.2040	LiberAL runes atbash	17319	28	0	seg0.12	300
+1.2040	TaoLegge runes atbash	20172	1	0	seg0.8	300
+1.2040	BlakeMHH totient primes mod 29	11830	1	1	seg0.13	300
+1.2040	BlakeMHH runes	10303	28	0	seg0.14	300
+1.2040	LiberAL prefix sum primes	3696	1	1	seg0.12	300
+1.2040	TaoLegge runes reversed	6886	1	1	seg0.14	300
+1.2033	BlakeMHH runes	1672	1	0	seg0.15	300
+1.2033	BlakeMHH runes reversed	17480	28	0	seg0.15	300
+1.2033	TaoLegge runes reversed	15063	1	1	seg0.15	300
+1.2033	BlakeMHH prefix sum runes	15841	28	0	seg0.12	300
+1.2033	LiberAL runes reversed	19575	28	1	seg0.14	300
+1.2033	LiberAL totient primes mod 29	19214	1	0	seg0.13	300
+1.2033	LiberAL totient primes mod 29	19776	28	1	seg0.13	300
+1.2033	LiberAL runes reversed	1439	1	0	seg0.9	300
+1.2033	RunePoem runes	1861	28	1	seg0.9	300
+1.2033	TaoLegge runes reversed	32216	28	0	seg0.15	300
+1.2033	RunePoem runes	1863	28	1	seg0.9	300
+1.2033	TaoLegge runes reversed	40787	1	1	seg0.12	300
+1.2033	TaoLegge prefix sum runes	19375	1	0	seg0.15	300
+1.2033	TaoLegge prefix sum runes	24137	1	1	seg0.8	300
+1.2033	BlakeMHH prefix sum primes	17784	1	0	seg0.9	300
+1.2033	TaoLegge prefix word sum primes	7330	28	1	seg0.12	300
+1.2033	TaoLegge primes mod 29	29279	28	1	seg0.13	300
+1.2033	TaoLegge word sum primes	8106	28	1	seg0.9	300
+1.2033	BlakeMHH primes mod 29	11204	1	0	seg0.14	300
+1.2033	RunePoem runes atbash	1863	1	1	seg0.9	300
+1.2033	TaoLegge runes	30703	1	0	seg0.11	300
+1.2033	RunePoem prefix sum primes	217	28	1	seg0.13	300
+1.2033	LiberAL primes mod 29	19214	1	0	seg0.13	300
+1.2033	LiberAL primes mod 29	19776	28	1	seg0.13	300
+1.2033	BlakeMHH prefix word sum primes	110	1	0	seg0.13	300
+1.2033	TaoLegge runes	39583	1	0	seg0.7	300
+1.2033	RunePoem runes atbash	1861	1	1	seg0.9	300
+1.2033	TaoLegge runes	26378	1	1	seg0.13	300
+1.2033	LiberAL word sum runes	5223	28	0	seg0.13	300
+1.2033	TaoLegge prefix word sum primes	197	28	1	seg0.15	300
+1.2033	BlakeMHH prefix sum primes	16986	1	1	seg0.11	300
+1.2033	LiberAL prefix sum runes	13214	1	1	seg0.15	300
+1.2033	BlakeMHH runes atbash	1672	28	0	seg0.15	300
+1.2033	BlakeMHH runes reversed	9284	28	1	seg0.14	300
+1.2033	TaoLegge runes reversed	14144	28	1	seg0.9	300
+1.2033	BlakeMHH totient primes mod 29	11204	1	0	seg0.14	300
+1.2033	BlakeMHH totient primes mod 29	16595	28	1	seg0.11	300
+1.2033	LiberAL prefix sum primes	11415	28	0	seg0.9	300
+1.2033	TaoLegge runes atbash	26378	28	1	seg0.13	300
+1.2033	LiberAL prefix sum primes	5340	28	0	seg0.9	300
+1.2033	BlakeMHH primes mod 29	16595	28	1	seg0.11	300
+1.2033	TaoLegge runes atbash	30703	28	0	seg0.11	300
+1.2033	TaoLegge runes atbash	39583	28	0	seg0.7	300
+1.2033	TaoLegge prefix sum primes	5175	28	1	seg0.13	300
+1.2033	TaoLegge prefix sum primes	15185	1	1	seg0.15	300
+1.2033	TaoLegge prefix sum primes	16431	28	1	seg0.12	300
+1.2033	TaoLegge prefix sum primes	16433	28	1	seg0.12	300
+1.2033	TaoLegge prefix sum primes	23365	1	1	seg0.13	300
+1.2033	TaoLegge prefix sum primes	34905	1	1	seg0.15	300
+1.2033	TaoLegge totient primes mod 29	29279	28	1	seg0.13	300
+1.2027	BlakeMHH prefix sum runes	16246	28	0	seg0.15	300
+1.2027	TaoLegge primes mod 29	38274	28	0	seg0.9	300
+1.2027	TaoLegge runes	18007	1	0	seg0.9	300
+1.2027	LiberAL word sum runes	274	1	1	seg0.13	300
+1.2027	LiberAL primes mod 29	8539	1	0	seg0.13	300
+1.2027	LiberAL word sum primes	2584	1	1	seg0.9	300
+1.2027	LiberAL word lengths	4307	1	1	seg0.11	300
+1.2027	BlakeMHH word sum runes	2256	28	0	seg0.11	300
+1.2027	BlakeMHH prefix word sum primes	2532	1	1	seg0.8	300
+1.2027	TaoLegge runes	23880	28	0	seg0.9	300
+1.2027	TaoLegge totient primes mod 29	2095	1	1	seg0.14	300
+1.2027	TaoLegge totient primes mod 29	21016	1	0	seg0.7	300
+1.2027	TaoLegge totient primes mod 29	23757	28	0	seg0.12	300
+1.2027	LiberAL primes mod 29	6622	28	1	seg0.9	300
+1.2027	BlakeMHH runes atbash	14267	1	1	seg0.11	300
+1.2027	LiberAL runes	7359	1	0	seg0.7	300
+1.2027	LiberAL prefix sum runes	6474	1	0	seg0.9	300
+1.2027	LiberAL prefix sum runes	17841	28	1	seg0.14	300
+1.2027	BlakeMHH prefix sum primes	2089	1	1	seg0.7	300
+1.2027	BlakeMHH prefix sum primes	14087	1	0	seg0.8	300
+1.2027	BlakeMHH prefix sum primes	8177	1	0	seg0.14	300
+1.2027	TaoLegge primes mod 29	2095	1	1	seg0.14	300
+1.2027	TaoLegge totient primes mod 29	38274	28	0	seg0.9	300
+1.2027	BlakeMHH runes atbash	950	28	0	seg0.11	300
+1.2027	LiberAL runes	5109	28	0	seg0.7	300
+1.2027	TaoLegge primes mod 29	21016	1	0	seg0.7	300
+1.2027	BlakeMHH runes reversed	18064	1	1	seg0.11	300
+1.2027	LiberAL runes reversed	11861	28	0	seg0.13	300
+1.2027	TaoLegge word sum runes	3075	28	0	seg0.9	300
+1.2027	BlakeMHH prefix sum runes	2653	1	1	seg0.14	300
+1.2027	BlakeMHH prefix sum runes	3351	28	0	seg0.15	300
+1.2027	LiberAL runes reversed	5871	28	0	seg0.12	300
+1.2027	BlakeMHH runes reversed	6862	28	0	seg0.11	300
+1.2027	TaoLegge runes reversed	17220	28	0	seg0.8	300
+1.2027	LiberAL totient primes mod 29	8539	1	0	seg0.13	300
+1.2027	TaoLegge primes mod 29	23757	28	0	seg0.12	300
+1.2027	LiberAL runes reversed	955	1	1	seg0.14	300
+1.2027	LiberAL totient primes mod 29	6622	28	1	seg0.9	300
+1.2027	TaoLegge prefix sum runes	8143	28	0	seg0.12	300
+1.2027	TaoLegge prefix sum runes	8403	28	1	seg0.7	300
+1.2027	TaoLegge runes reversed	15499	28	0	seg0.8	300
+1.2027	TaoLegge runes reversed	7537	1	0	seg0.13	300
+1.2027	TaoLegge prefix sum runes	24494	28	0	seg0.9	300
+1.2027	TaoLegge prefix sum runes	30593	28	0	seg0.9	300
+1.2027	TaoLegge runes reversed	34041	1	1	seg0.8	300
+1.2027	TaoLegge prefix sum runes	40107	1	0	seg0.9	300
+1.2027	TaoLegge prefix sum primes	23549	28	1	seg0.8	300
+1.2027	TaoLegge prefix sum primes	5972	28	1	seg0.9	300
+1.2027	TaoLegge prefix sum primes	10918	28	0	seg0.14	300
+1.2027	TaoLegge runes atbash	23880	1	0	seg0.9	300
+1.2027	LiberAL runes atbash	5109	1	0	seg0.7	300
+1.2027	TaoLegge prefix sum primes	18349	1	1	seg0.14	300
+1.2027	TaoLegge prefix sum primes	19183	1	1	seg0.14	300
+1.2027	TaoLegge runes atbash	18007	28	0	seg0.9	300
+1.2027	LiberAL runes atbash	7359	28	0	seg0.7	300
+1.2027	BlakeMHH runes	14267	28	1	seg0.11	300
+1.2027	TaoLegge prefix sum primes	26545	1	0	seg0.8	300
+1.2027	LiberAL prefix sum primes	3698	1	1	seg0.12	300
+1.2027	LiberAL prefix sum primes	16535	28	1	seg0.7	300
+1.2027	BlakeMHH runes	950	1	0	seg0.11	300
+1.2027	TaoLegge runes reversed	39329	1	0	seg0.8	300
+1.2020	LiberAL runes reversed	21209	28	1	seg0.14	300
+1.2020	TaoLegge prefix sum runes	35959	1	0	seg0.13	300
+1.2020	LiberAL runes reversed	14193	1	1	seg0.14	300
+1.2020	TaoLegge runes	15435	28	1	seg0.7	300
+1.2020	TaoLegge runes	20912	28	0	seg0.14	300
+1.2020	LiberAL primes mod 29	14047	1	1	seg0.15	300
+1.2020	LiberAL primes mod 29	2198	28	0	seg0.11	300
+1.2020	BlakeMHH primes mod 29	9792	28	0	seg0.11	300
+1.2020	LiberAL primes mod 29	3205	1	1	seg0.8	300
+1.2020	RunePoem runes atbash	194	1	0	seg0.9	300
+1.2020	BlakeMHH word sum runes	3425	28	1	seg0.12	300
+1.2020	TaoLegge runes	7085	28	0	seg0.13	300
+1.2020	BlakeMHH prefix word sum primes	2082	1	0	seg0.11	300
+1.2020	TaoLegge totient primes mod 29	24453	1	1	seg0.15	300
+1.2020	TaoLegge totient primes mod 29	35414	1	1	seg0.8	300
+1.2020	TaoLegge prefix sum runes	10277	1	1	seg0.8	300
+1.2020	RunePoem prefix sum runes	1572	1	0	seg0.14	300
+1.2020	BlakeMHH prefix sum primes	776	28	0	seg0.14	300
+1.2020	LiberAL runes	14200	28	1	seg0.13	300
+1.2020	LiberAL prefix sum runes	9762	28	1	seg0.7	300
+1.2020	LiberAL prefix sum runes	11621	1	1	seg0.7	300
+1.2020	LiberAL prefix sum runes	18666	28	0	seg0.9	300
+1.2020	BlakeMHH prefix sum primes	14471	28	1	seg0.9	300
+1.2020	BlakeMHH prefix sum primes	17640	28	0	seg0.7	300
+1.2020	TaoLegge word sum runes	6548	1	0	seg0.12	300
+1.2020	TaoLegge word sum runes	8531	1	1	seg0.9	300
+1.2020	TaoLegge word sum runes	8533	1	1	seg0.9	300
+1.2020	TaoLegge primes mod 29	24453	1	1	seg0.15	300
+1.2020	TaoLegge primes mod 29	35414	1	1	seg0.8	300
+1.2020	TaoLegge word sum primes	6219	28	1	seg0.8	300
+1.2020	LiberAL totient primes mod 29	14047	1	1	seg0.15	300
+1.2020	TaoLegge prefix sum runes	18884	1	0	seg0.11	300
+1.2020	TaoLegge prefix sum runes	6385	28	1	seg0.14	300
+1.2020	TaoLegge runes reversed	11234	1	0	seg0.11	300
+1.2020	LiberAL runes reversed	11152	28	0	seg0.7	300
+1.2020	TaoLegge prefix sum runes	20271	1	0	seg0.13	300
+1.2020	TaoLegge prefix sum runes	3909	1	0	seg0.11	300
+1.2020	LiberAL runes reversed	18702	28	1	seg0.9	300
+1.2020	BlakeMHH prefix sum runes	2917	28	1	seg0.9	300
+1.2020	TaoLegge prefix sum runes	13202	1	0	seg0.11	300
+1.2020	TaoLegge word sum primes	7236	28	1	seg0.13	300
+1.2020	TaoLegge prefix sum runes	17025	28	1	seg0.11	300
+1.2020	LiberAL totient primes mod 29	2198	28	0	seg0.11	300
+1.2020	TaoLegge prefix sum runes	9457	1	1	seg0.7	300
+1.2020	BlakeMHH prefix sum runes	3942	1	1	seg0.12	300
+1.2020	TaoLegge prefix sum runes	3910	1	0	seg0.11	300
+1.2020	TaoLegge prefix sum runes	2214	1	1	seg0.12	300
+1.2020	RunePoem runes	194	28	0	seg0.9	300
+1.2020	LiberAL totient primes mod 29	3205	1	1	seg0.8	300
+1.2020	BlakeMHH runes reversed	8455	1	1	seg0.12	300
+1.2020	BlakeMHH runes reversed	8457	1	1	seg0.12	300
+1.2020	BlakeMHH prefix sum runes	9856	1	0	seg0.13	300
+1.2020	BlakeMHH prefix sum runes	13510	28	1	seg0.14	300
+1.2020	LiberAL runes reversed	12718	1	1	seg0.7	300
+1.2020	BlakeMHH totient primes mod 29	9792	28	0	seg0.11	300
+1.2020	LiberAL runes atbash	14200	1	1	seg0.13	300
+1.2020	TaoLegge runes atbash	7085	1	0	seg0.13	300
+1.2020	LiberAL prefix sum primes	12449	28	0	seg0.8	300
+1.2020	LiberAL prefix sum primes	5025	28	1	seg0.9	300
+1.2020	TaoLegge prefix sum primes	3530	1	0	seg0.11	300
+1.2020	TaoLegge runes atbash	15435	1	1	seg0.7	300
+1.2020	TaoLegge prefix sum primes	19505	28	0	seg0.13	300
+1.2020	TaoLegge prefix sum primes	21531	28	1	seg0.7	300
+1.2020	TaoLegge prefix sum primes	28444	28	0	seg0.12	300
+1.2020	LiberAL prefix sum primes	6593	1	1	seg0.8	300
+1.2020	TaoLegge runes atbash	20912	1	0	seg0.14	300
+1.2020	TaoLegge prefix sum primes	35869	28	1	seg0.7	300
+1.2020	LiberAL runes reversed	1390	28	0	seg0.12	300
+1.2014	BlakeMHH prefix sum primes	9752	28	1	seg0.13	300
+1.2014	TaoLegge totient primes mod 29	35416	1	1	seg0.8	300
+1.2014	TaoLegge totient primes mod 29	38292	1	0	seg0.8	300
+1.2014	TaoLegge primes mod 29	38292	1	0	seg0.8	300
+1.2014	BlakeMHH prefix sum primes	6979	1	1	seg0.13	300
+1.2014	TaoLegge prefix word sum primes	6701	28	0	seg0.8	300
+1.2014	TaoLegge word sum primes	5629	1	1	seg0.11	300
+1.2014	LiberAL prefix sum runes	19754	28	1	seg0.13	300
+1.2014	LiberAL prefix sum runes	8382	1	0	seg0.11	300
+1.2014	LiberAL prefix sum runes	8994	1	1	seg0.15	300
+1.2014	TaoLegge primes mod 29	35416	1	1	seg0.8	300
+1.2014	LiberAL prefix sum runes	11464	28	0	seg0.7	300
+1.2014	LiberAL runes reversed	7270	1	0	seg0.8	300
+1.2014	TaoLegge primes mod 29	33803	1	1	seg0.15	300
+1.2014	LiberAL totient primes mod 29	15296	1	0	seg0.8	300
+1.2014	LiberAL totient primes mod 29	13752	1	1	seg0.12	300
+1.2014	BlakeMHH prefix sum runes	13502	28	1	seg0.14	300
+1.2014	BlakeMHH runes reversed	11734	28	1	seg0.13	300
+1.2014	TaoLegge prefix sum runes	39360	28	1	seg0.15	300
+1.2014	TaoLegge prefix sum runes	41099	28	0	seg0.8	300
+1.2014	TaoLegge primes mod 29	26882	1	0	seg0.8	300
+1.2014	TaoLegge word sum runes	7418	28	0	seg0.8	300
+1.2014	TaoLegge primes mod 29	24395	1	1	seg0.15	300
+1.2014	LiberAL prefix sum runes	18317	1	0	seg0.9	300
+1.2014	TaoLegge primes mod 29	24110	28	1	seg0.13	300
+1.2014	LiberAL prefix sum runes	20044	1	0	seg0.13	300
+1.2014	LiberAL prefix sum runes	21215	1	1	seg0.8	300
+1.2014	TaoLegge word lengths	3034	1	1	seg0.14	300
+1.2014	LiberAL prefix sum runes	21217	1	1	seg0.8	300
+1.2014	TaoLegge word sum runes	1258	1	0	seg0.8	300
+1.2014	TaoLegge primes mod 29	26996	1	0	seg0.14	300
+1.2014	TaoLegge primes mod 29	24455	1	1	seg0.15	300
+1.2014	TaoLegge primes mod 29	32786	28	0	seg0.13	300
+1.2014	BlakeMHH prefix sum runes	7255	1	0	seg0.14	300
+1.2014	TaoLegge runes reversed	40233	1	1	seg0.13	300
+1.2014	TaoLegge runes reversed	8177	1	0	seg0.8	300
+1.2014	TaoLegge prefix sum runes	3908	1	0	seg0.11	300
+1.2014	TaoLegge runes reversed	14103	28	0	seg0.8	300
+1.2014	TaoLegge runes reversed	20150	1	0	seg0.14	300
+1.2014	TaoLegge prefix sum runes	17223	28	1	seg0.15	300
+1.2014	BlakeMHH word sum primes	3640	28	1	seg0.13	300
+1.2014	TaoLegge runes reversed	22059	1	1	seg0.11	300
+1.2014	BlakeMHH runes reversed	11832	1	1	seg0.7	300
+1.2014	LiberAL totient primes mod 29	16805	28	0	seg0.9	300
+1.2014	LiberAL runes reversed	12044	28	1	seg0.11	300
+1.2014	TaoLegge totient primes mod 29	26996	1	0	seg0.14	300
+1.2014	LiberAL prefix word sum primes	3150	1	1	seg0.8	300
+1.2014	RunePoem prefix sum primes	215	28	1	seg0.13	300
+1.2014	BlakeMHH word sum runes	837	28	1	seg0.13	300
+1.2014	TaoLegge runes	31928	28	1	seg0.8	300
+1.2014	LiberAL word sum primes	2978	28	1	seg0.12	300
+1.2014	LiberAL primes mod 29	16805	28	0	seg0.9	300
+1.2014	BlakeMHH primes mod 29	14441	1	0	seg0.11	300
+1.2014	LiberAL primes mod 29	15296	1	0	seg0.8	300
+1.2014	TaoLegge runes	34266	28	0	seg0.12	300
+1.2014	TaoLegge runes	24343	28	1	seg0.13	300
+1.2014	TaoLegge runes	21012	1	1	seg0.14	300
+1.2014	TaoLegge totient primes mod 29	24110	28	1	seg0.13	300
+1.2014	TaoLegge totient primes mod 29	24395	1	1	seg0.15	300
+1.2014	BlakeMHH primes mod 29	6603	28	0	seg0.12	300
+1.2014	TaoLegge totient primes mod 29	24455	1	1	seg0.15	300
+1.2014	TaoLegge totient primes mod 29	26882	1	0	seg0.8	300
+1.2014	LiberAL primes mod 29	13752	1	1	seg0.12	300
+1.2014	TaoLegge totient primes mod 29	32786	28	0	seg0.13	300
+1.2014	TaoLegge totient primes mod 29	33803	1	1	seg0.15	300
+1.2014	TaoLegge prefix sum primes	35074	28	1	seg0.9	300
+1.2014	TaoLegge runes atbash	34266	1	0	seg0.12	300
+1.2014	LiberAL prefix sum primes	12032	28	1	seg0.7	300
+1.2014	BlakeMHH totient primes mod 29	14441	1	0	seg0.11	300
+1.2014	TaoLegge prefix sum primes	15409	1	0	seg0.8	300
+1.2014	LiberAL prefix sum primes	19922	28	1	seg0.12	300
+1.2014	LiberAL prefix sum primes	7045	28	0	seg0.11	300
+1.2014	TaoLegge runes atbash	24343	1	1	seg0.13	300
+1.2014	TaoLegge runes atbash	31928	1	1	seg0.8	300
+1.2014	BlakeMHH totient primes mod 29	6603	28	0	seg0.12	300
+1.2014	TaoLegge prefix sum primes	30749	1	1	seg0.8	300
+1.2014	TaoLegge runes atbash	21012	28	1	seg0.14	300
+1.2014	TaoLegge prefix sum runes	17953	28	1	seg0.14	300
+1.2007	LiberAL primes mod 29	18377	1	1	seg0.12	300
+1.2007	LiberAL prefix sum runes	18288	28	0	seg0.11	300
+1.2007	LiberAL runes	20374	28	1	seg0.9	300
+1.2007	TaoLegge primes mod 29	9758	28	1	seg0.11	300
+1.2007	TaoLegge runes reversed	7581	1	1	seg0.7	300
+1.2007	TaoLegge prefix sum runes	5339	28	0	seg0.8	300
+1.2007	TaoLegge prefix sum runes	33399	1	0	seg0.14	300
+1.2007	TaoLegge prefix sum runes	5340	28	0	seg0.8	300
+1.2007	TaoLegge prefix sum runes	7136	28	0	seg0.7	300
+1.2007	TaoLegge runes reversed	22258	1	1	seg0.8	300
+1.2007	TaoLegge prefix sum runes	21113	28	0	seg0.7	300
+1.2007	TaoLegge prefix sum runes	2408	1	0	seg0.13	300
+1.2007	LiberAL runes reversed	5306	1	0	seg0.15	300
+1.2007	TaoLegge runes reversed	37457	28	1	seg0.12	300
+1.2007	BlakeMHH runes reversed	15526	1	0	seg0.12	300
+1.2007	BlakeMHH runes reversed	4085	28	0	seg0.7	300
+1.2007	LiberAL totient primes mod 29	18377	1	1	seg0.12	300
+1.2007	RunePoem totient primes mod 29	922	1	0	seg0.12	300
+1.2007	TaoLegge prefix sum runes	4516	1	1	seg0.14	300
+1.2007	TaoLegge prefix sum runes	40952	1	1	seg0.14	300
+1.2007	TaoLegge primes mod 29	6134	1	1	seg0.8	300
+1.2007	TaoLegge primes mod 29	6584	28	1	seg0.8	300
+1.2007	TaoLegge word sum primes	9506	1	0	seg0.15	300
+1.2007	LiberAL runes	10814	1	1	seg0.8	300
+1.2007	BlakeMHH prefix sum primes	16070	28	0	seg0.9	300
+1.2007	BlakeMHH runes atbash	8653	1	1	seg0.14	300
+1.2007	TaoLegge primes mod 29	1504	1	1	seg0.11	300
+1.2007	LiberAL prefix sum runes	10735	1	0	seg0.15	300
+1.2007	TaoLegge primes mod 29	15056	1	0	seg0.8	300
+1.2007	TaoLegge runes	27541	28	1	seg0.11	300
+1.2007	BlakeMHH primes mod 29	2305	1	1	seg0.15	300
+1.2007	TaoLegge totient primes mod 29	6134	1	1	seg0.8	300
+1.2007	TaoLegge totient primes mod 29	6584	28	1	seg0.8	300
+1.2007	TaoLegge totient primes mod 29	9758	28	1	seg0.11	300
+1.2007	TaoLegge totient primes mod 29	15056	1	0	seg0.8	300
+1.2007	TaoLegge runes	25918	1	0	seg0.13	300
+1.2007	TaoLegge runes atbash	1431	28	0	seg0.13	300
+1.2007	BlakeMHH word sum runes	839	28	1	seg0.13	300
+1.2007	LiberAL word sum runes	1244	1	1	seg0.7	300
+1.2007	LiberAL runes	18258	1	1	seg0.13	300
+1.2007	BlakeMHH primes mod 29	13794	28	1	seg0.7	300
+1.2007	BlakeMHH primes mod 29	201	1	0	seg0.14	300
+1.2007	BlakeMHH primes mod 29	11008	1	0	seg0.8	300
+1.2007	TaoLegge runes	1431	1	0	seg0.13	300
+1.2007	TaoLegge runes	1729	1	0	seg0.11	300
+1.2007	TaoLegge runes	1761	1	1	seg0.9	300
+1.2007	TaoLegge runes	4630	28	1	seg0.14	300
+1.2007	TaoLegge totient primes mod 29	1504	1	1	seg0.11	300
+1.2007	BlakeMHH totient primes mod 29	11008	1	0	seg0.8	300
+1.2007	TaoLegge prefix sum primes	6792	28	0	seg0.14	300
+1.2007	BlakeMHH totient primes mod 29	13794	28	1	seg0.7	300
+1.2007	TaoLegge prefix sum primes	12301	1	0	seg0.7	300
+1.2007	TaoLegge runes atbash	27541	1	1	seg0.11	300
+1.2007	BlakeMHH runes	8653	28	1	seg0.14	300
+1.2007	BlakeMHH totient primes mod 29	2305	1	1	seg0.15	300
+1.2007	RunePoem primes mod 29	922	1	0	seg0.12	300
+1.2007	LiberAL runes atbash	18258	28	1	seg0.13	300
+1.2007	TaoLegge prefix sum primes	3544	28	1	seg0.15	300
+1.2007	LiberAL prefix sum primes	19821	28	0	seg0.13	300
+1.2007	TaoLegge prefix sum primes	23233	1	0	seg0.14	300
+1.2007	BlakeMHH totient primes mod 29	201	1	0	seg0.14	300
+1.2007	TaoLegge runes atbash	25918	28	0	seg0.13	300
+1.2007	LiberAL prefix sum primes	4453	1	1	seg0.8	300
+1.2007	TaoLegge runes atbash	1729	28	0	seg0.11	300
+1.2007	TaoLegge runes atbash	1761	28	1	seg0.9	300
+1.2007	TaoLegge runes atbash	4630	1	1	seg0.14	300
+1.2007	TaoLegge prefix sum primes	33014	1	0	seg0.9	300
+1.2007	LiberAL runes atbash	20374	1	1	seg0.9	300
+1.2007	LiberAL runes atbash	10814	28	1	seg0.8	300
+1.2007	TaoLegge prefix sum primes	37414	28	0	seg0.9	300
+1.2007	BlakeMHH word sum runes	476	1	0	seg0.15	300
+1.2001	TaoLegge word sum primes	3562	1	1	seg0.7	300
+1.2001	LiberAL prefix sum runes	7146	28	0	seg0.7	300
+1.2001	TaoLegge primes mod 29	8176	1	1	seg0.7	300
+1.2001	TaoLegge primes mod 29	32785	28	0	seg0.13	300
+1.2001	LiberAL prefix sum runes	7145	28	0	seg0.7	300
+1.2001	TaoLegge word lengths	300	28	0	seg0.12	300
+1.2001	BlakeMHH prefix sum primes	7557	1	1	seg0.15	300
+1.2001	LiberAL prefix sum runes	8265	28	1	seg0.7	300
+1.2001	RunePoem prefix sum runes	373	1	0	seg0.11	300
+1.2001	LiberAL runes reversed	6467	28	0	seg0.13	300
+1.2001	TaoLegge prefix sum runes	8263	1	1	seg0.7	300
+1.2001	LiberAL totient primes mod 29	3934	28	0	seg0.8	300
+1.2001	TaoLegge prefix sum runes	14104	28	0	seg0.12	300
+1.2001	TaoLegge prefix sum runes	3640	28	0	seg0.8	300
+1.2001	BlakeMHH prefix sum runes	17985	28	1	seg0.11	300
+1.2001	TaoLegge prefix sum runes	30485	1	1	seg0.9	300
+1.2001	TaoLegge prefix sum runes	32213	28	1	seg0.7	300
+1.2001	BlakeMHH prefix sum runes	10567	28	1	seg0.8	300
+1.2001	LiberAL totient primes mod 29	19708	1	1	seg0.8	300
+1.2001	LiberAL prefix word sum primes	1363	28	0	seg0.13	300
+1.2001	TaoLegge runes	1432	1	0	seg0.13	300
+1.2001	TaoLegge totient primes mod 29	8176	1	1	seg0.7	300
+1.2001	BlakeMHH primes mod 29	2945	28	1	seg0.14	300
+1.2001	LiberAL primes mod 29	19708	1	1	seg0.8	300
+1.2001	TaoLegge prefix sum primes	18942	28	1	seg0.11	300
+1.2001	TaoLegge runes	19242	28	0	seg0.14	300
+1.2001	LiberAL word lengths	2366	1	0	seg0.9	300
+1.2001	RunePoem runes atbash	653	28	0	seg0.14	300
+1.2001	TaoLegge totient primes mod 29	32785	28	0	seg0.13	300
+1.2001	LiberAL primes mod 29	3934	28	0	seg0.8	300
+1.2001	LiberAL primes mod 29	2249	1	0	seg0.13	300
+1.2001	TaoLegge runes	139	28	0	seg0.13	300
+1.2001	TaoLegge prefix sum runes	35854	28	1	seg0.7	300
+1.2001	RunePoem runes	653	1	0	seg0.14	300
+1.2001	LiberAL runes reversed	6558	28	1	seg0.12	300
+1.2001	BlakeMHH runes reversed	308	28	0	seg0.12	300
+1.2001	TaoLegge prefix sum runes	40306	1	0	seg0.7	300
+1.2001	BlakeMHH prefix sum runes	4562	1	0	seg0.14	300
+1.2001	LiberAL totient primes mod 29	2249	1	0	seg0.13	300
+1.2001	LiberAL prefix sum primes	8241	28	1	seg0.11	300
+1.2001	LiberAL prefix sum primes	2749	1	0	seg0.9	300
+1.2001	TaoLegge runes atbash	1432	28	0	seg0.13	300
+1.2001	TaoLegge runes atbash	139	1	0	seg0.13	300
+1.2001	TaoLegge prefix sum primes	33015	1	0	seg0.9	300
+1.2001	TaoLegge prefix sum primes	10791	28	0	seg0.11	300
+1.2001	TaoLegge runes atbash	19242	1	0	seg0.14	300
+1.2001	TaoLegge prefix sum primes	35115	1	0	seg0.7	300
+1.2001	TaoLegge prefix sum primes	35116	1	0	seg0.7	300
+1.2001	LiberAL prefix sum primes	3587	28	0	seg0.12	300
+1.2001	BlakeMHH totient primes mod 29	2945	28	1	seg0.14	300
+1.2001	TaoLegge runes atbash	36346	28	1	seg0.15	300
+1.2001	TaoLegge runes	36346	1	1	seg0.15	300
+1.1994	BlakeMHH word sum primes	3230	1	1	seg0.12	300
+1.1994	LiberAL runes	18256	1	1	seg0.13	300
+1.1994	LiberAL prefix sum runes	7148	28	0	seg0.7	300
+1.1994	TaoLegge primes mod 29	9949	1	0	seg0.9	300
+1.1994	BlakeMHH prefix word sum primes	1477	28	1	seg0.15	300
+1.1994	TaoLegge runes	5303	28	1	seg0.7	300
+1.1994	BlakeMHH primes mod 29	9310	28	1	seg0.13	300
+1.1994	TaoLegge runes	19440	28	0	seg0.9	300
+1.1994	TaoLegge totient primes mod 29	16666	28	0	seg0.7	300
+1.1994	TaoLegge totient primes mod 29	16876	1	0	seg0.12	300
+1.1994	TaoLegge totient primes mod 29	18563	28	0	seg0.9	300
+1.1994	TaoLegge runes	28101	28	1	seg0.9	300
+1.1994	TaoLegge totient primes mod 29	21017	1	0	seg0.7	300
+1.1994	TaoLegge totient primes mod 29	21139	1	1	seg0.8	300
+1.1994	TaoLegge runes	18006	1	0	seg0.9	300
+1.1994	LiberAL word lengths	3497	1	0	seg0.8	300
+1.1994	LiberAL primes mod 29	15838	28	0	seg0.13	300
+1.1994	BlakeMHH primes mod 29	1799	28	0	seg0.9	300
+1.1994	BlakeMHH word sum runes	340	28	0	seg0.12	300
+1.1994	TaoLegge totient primes mod 29	27603	1	0	seg0.9	300
+1.1994	TaoLegge totient primes mod 29	32318	1	0	seg0.13	300
+1.1994	TaoLegge totient primes mod 29	9949	1	0	seg0.9	300
+1.1994	TaoLegge totient primes mod 29	9962	1	0	seg0.14	300
+1.1994	BlakeMHH primes mod 29	9739	28	0	seg0.9	300
+1.1994	TaoLegge prefix sum runes	29299	28	1	seg0.14	300
+1.1994	LiberAL primes mod 29	2053	28	0	seg0.7	300
+1.1994	BlakeMHH primes mod 29	16267	1	1	seg0.9	300
+1.1994	TaoLegge primes mod 29	9962	1	0	seg0.14	300
+1.1994	BlakeMHH prefix sum primes	12164	1	0	seg0.15	300
+1.1994	BlakeMHH runes atbash	17540	28	0	seg0.13	300
+1.1994	LiberAL runes	18254	1	1	seg0.13	300
+1.1994	LiberAL runes	15610	1	1	seg0.14	300
+1.1994	LiberAL prefix sum runes	15359	28	0	seg0.15	300
+1.1994	LiberAL prefix sum runes	20225	1	1	seg0.15	300
+1.1994	BlakeMHH prefix sum runes	6711	1	0	seg0.9	300
+1.1994	TaoLegge runes reversed	15611	1	0	seg0.12	300
+1.1994	LiberAL runes reversed	276	1	1	seg0.9	300
+1.1994	LiberAL runes reversed	8765	1	0	seg0.8	300
+1.1994	TaoLegge prefix sum runes	8739	1	1	seg0.15	300
+1.1994	BlakeMHH prefix sum runes	7254	1	0	seg0.14	300
+1.1994	TaoLegge prefix sum runes	18882	1	0	seg0.11	300
+1.1994	LiberAL totient primes mod 29	2053	28	0	seg0.7	300
+1.1994	TaoLegge runes reversed	23766	1	1	seg0.13	300
+1.1994	TaoLegge runes reversed	8636	28	0	seg0.8	300
+1.1994	BlakeMHH runes reversed	4177	1	0	seg0.7	300
+1.1994	TaoLegge prefix sum runes	38215	28	0	seg0.13	300
+1.1994	BlakeMHH runes reversed	13667	28	0	seg0.14	300
+1.1994	BlakeMHH runes reversed	16045	28	1	seg0.8	300
+1.1994	LiberAL totient primes mod 29	15838	28	0	seg0.13	300
+1.1994	TaoLegge prefix sum runes	27094	28	1	seg0.15	300
+1.1994	LiberAL prefix sum runes	3409	28	0	seg0.9	300
+1.1994	TaoLegge primes mod 29	16666	28	0	seg0.7	300
+1.1994	TaoLegge primes mod 29	16876	1	0	seg0.12	300
+1.1994	TaoLegge primes mod 29	18563	28	0	seg0.9	300
+1.1994	TaoLegge primes mod 29	21017	1	0	seg0.7	300
+1.1994	TaoLegge primes mod 29	21139	1	1	seg0.8	300
+1.1994	TaoLegge primes mod 29	27603	1	0	seg0.9	300
+1.1994	TaoLegge primes mod 29	32318	1	0	seg0.13	300
+1.1994	TaoLegge word sum runes	3398	1	1	seg0.8	300
+1.1994	TaoLegge prefix word sum primes	4955	28	0	seg0.13	300
+1.1994	TaoLegge runes reversed	14693	28	1	seg0.9	300
+1.1994	TaoLegge runes reversed	4847	1	0	seg0.12	300
+1.1994	TaoLegge prefix word sum primes	1461	1	0	seg0.12	300
+1.1994	TaoLegge runes atbash	18006	28	0	seg0.9	300
+1.1994	TaoLegge prefix sum primes	13114	28	1	seg0.8	300
+1.1994	TaoLegge prefix sum primes	16177	28	1	seg0.9	300
+1.1994	TaoLegge runes atbash	28101	1	1	seg0.9	300
+1.1994	TaoLegge prefix sum primes	39114	28	0	seg0.11	300
+1.1994	TaoLegge prefix sum primes	17480	1	0	seg0.8	300
+1.1994	TaoLegge prefix sum primes	4240	28	0	seg0.8	300
+1.1994	TaoLegge runes atbash	19440	1	0	seg0.9	300
+1.1994	TaoLegge prefix sum primes	2608	1	1	seg0.15	300
+1.1994	TaoLegge prefix sum primes	26094	28	0	seg0.13	300
+1.1994	TaoLegge prefix sum primes	26544	1	0	seg0.8	300
+1.1994	LiberAL prefix sum primes	8839	1	1	seg0.9	300
+1.1994	BlakeMHH totient primes mod 29	16267	1	1	seg0.9	300
+1.1994	BlakeMHH totient primes mod 29	9310	28	1	seg0.13	300
+1.1994	BlakeMHH totient primes mod 29	9739	28	0	seg0.9	300
+1.1994	TaoLegge runes atbash	5303	1	1	seg0.7	300
+1.1994	TaoLegge prefix sum primes	32898	28	1	seg0.7	300
+1.1994	LiberAL runes atbash	15610	28	1	seg0.14	300
+1.1994	BlakeMHH runes	17540	1	0	seg0.13	300
+1.1994	BlakeMHH totient primes mod 29	1799	28	0	seg0.9	300
+1.1994	LiberAL prefix sum primes	9680	1	0	seg0.8	300
+1.1994	LiberAL runes atbash	18254	28	1	seg0.13	300
+1.1994	LiberAL runes atbash	18256	28	1	seg0.13	300
+1.1994	TaoLegge prefix sum runes	37065	28	0	seg0.11	300
+1.1988	BlakeMHH runes	10486	1	0	seg0.11	300
+1.1988	BlakeMHH prefix sum runes	15356	1	0	seg0.12	300
+1.1988	LiberAL runes reversed	12537	28	0	seg0.14	300
+1.1988	LiberAL totient primes mod 29	14151	1	1	seg0.15	300
+1.1988	BlakeMHH runes reversed	860	28	1	seg0.7	300
+1.1988	TaoLegge prefix sum runes	10258	28	0	seg0.14	300
+1.1988	LiberAL runes reversed	6889	1	1	seg0.13	300
+1.1988	TaoLegge prefix sum runes	20531	28	1	seg0.15	300
+1.1988	TaoLegge prefix sum runes	20647	1	1	seg0.11	300
+1.1988	BlakeMHH runes reversed	14844	28	1	seg0.15	300
+1.1988	TaoLegge prefix sum runes	28102	28	0	seg0.7	300
+1.1988	TaoLegge prefix sum runes	28488	28	1	seg0.9	300
+1.1988	TaoLegge prefix sum runes	29263	1	0	seg0.9	300
+1.1988	LiberAL totient primes mod 29	1989	28	0	seg0.11	300
+1.1988	TaoLegge prefix sum runes	4119	1	1	seg0.8	300
+1.1988	TaoLegge prefix sum runes	12827	1	0	seg0.14	300
+1.1988	BlakeMHH runes reversed	15321	28	0	seg0.8	300
+1.1988	LiberAL totient primes mod 29	2815	1	0	seg0.9	300
+1.1988	LiberAL runes reversed	4097	28	0	seg0.8	300
+1.1988	BlakeMHH runes reversed	16452	28	1	seg0.9	300
+1.1988	LiberAL runes reversed	18397	1	1	seg0.15	300
+1.1988	BlakeMHH prefix sum runes	6713	1	0	seg0.9	300
+1.1988	TaoLegge runes reversed	13223	28	0	seg0.11	300
+1.1988	LiberAL runes reversed	323	28	0	seg0.12	300
+1.1988	TaoLegge runes reversed	8636	28	1	seg0.8	300
+1.1988	TaoLegge prefix sum runes	7137	28	0	seg0.7	300
+1.1988	BlakeMHH runes atbash	10705	1	1	seg0.12	300
+1.1988	BlakeMHH runes atbash	6149	28	0	seg0.11	300
+1.1988	BlakeMHH runes atbash	10065	28	0	seg0.15	300
+1.1988	LiberAL prefix sum runes	10238	1	0	seg0.12	300
+1.1988	BlakeMHH prefix sum primes	12818	1	0	seg0.15	300
+1.1988	BlakeMHH prefix sum primes	2581	1	0	seg0.11	300
+1.1988	BlakeMHH runes atbash	10486	28	0	seg0.11	300
+1.1988	TaoLegge prefix word sum primes	5199	28	1	seg0.14	300
+1.1988	BlakeMHH runes atbash	12972	28	0	seg0.13	300
+1.1988	BlakeMHH prefix sum primes	7262	1	0	seg0.9	300
+1.1988	TaoLegge primes mod 29	36510	28	1	seg0.8	300
+1.1988	TaoLegge primes mod 29	40197	28	1	seg0.14	300
+1.1988	TaoLegge word sum runes	1201	28	1	seg0.9	300
+1.1988	BlakeMHH prefix sum primes	13667	1	1	seg0.9	300
+1.1988	LiberAL primes mod 29	14151	1	1	seg0.15	300
+1.1988	BlakeMHH prefix sum primes	17826	1	1	seg0.7	300
+1.1988	TaoLegge runes reversed	13958	28	1	seg0.7	300
+1.1988	RunePoem totient primes mod 29	1155	1	0	seg0.12	300
+1.1988	LiberAL primes mod 29	2815	1	0	seg0.9	300
+1.1988	TaoLegge runes	37658	28	0	seg0.13	300
+1.1988	TaoLegge runes	9549	1	1	seg0.12	300
+1.1988	LiberAL prefix word sum primes	4029	28	1	seg0.13	300
+1.1988	LiberAL word sum runes	2350	1	0	seg0.9	300
+1.1988	BlakeMHH primes mod 29	200	1	0	seg0.14	300
+1.1988	TaoLegge totient primes mod 29	36510	28	1	seg0.8	300
+1.1988	BlakeMHH prefix word sum primes	3713	28	1	seg0.11	300
+1.1988	TaoLegge totient primes mod 29	40197	28	1	seg0.14	300
+1.1988	BlakeMHH primes mod 29	7354	28	1	seg0.13	300
+1.1988	LiberAL primes mod 29	1989	28	0	seg0.11	300
+1.1988	TaoLegge prefix sum primes	5779	28	1	seg0.8	300
+1.1988	TaoLegge runes atbash	37658	1	0	seg0.13	300
+1.1988	TaoLegge runes atbash	9549	28	1	seg0.12	300
+1.1988	LiberAL prefix sum primes	4362	1	0	seg0.9	300
+1.1988	BlakeMHH runes	10065	1	0	seg0.15	300
+1.1988	TaoLegge runes atbash	20519	28	0	seg0.15	300
+1.1988	LiberAL prefix sum primes	7483	28	0	seg0.15	300
+1.1988	TaoLegge prefix sum primes	17545	1	1	seg0.15	300
+1.1988	LiberAL prefix sum primes	5839	28	1	seg0.15	300
+1.1988	RunePoem primes mod 29	1155	1	0	seg0.12	300
+1.1988	TaoLegge prefix sum primes	29812	28	0	seg0.14	300
+1.1988	TaoLegge prefix sum primes	31060	28	0	seg0.9	300
+1.1988	TaoLegge prefix sum primes	31239	1	0	seg0.15	300
+1.1988	TaoLegge prefix sum primes	18578	28	1	seg0.14	300
+1.1988	BlakeMHH totient primes mod 29	200	1	0	seg0.14	300
+1.1988	BlakeMHH totient primes mod 29	7354	28	1	seg0.13	300
+1.1988	TaoLegge runes	20519	1	0	seg0.15	300
+1.1988	BlakeMHH runes	6149	1	0	seg0.11	300
+1.1988	TaoLegge prefix sum primes	9522	1	1	seg0.7	300
+1.1988	TaoLegge prefix sum primes	36190	28	1	seg0.12	300
+1.1988	BlakeMHH runes	10705	28	1	seg0.12	300
+1.1988	BlakeMHH runes	12972	1	0	seg0.13	300
+1.1988	TaoLegge word sum runes	4245	28	0	seg0.9	300
+1.1981	TaoLegge runes reversed	20972	28	0	seg0.7	300
+1.1981	TaoLegge prefix sum primes	38471	1	1	seg0.7	300
+1.1981	TaoLegge totient primes mod 29	40513	1	0	seg0.9	300
+1.1981	TaoLegge totient primes mod 29	8615	1	1	seg0.7	300
+1.1981	TaoLegge runes	20482	1	1	seg0.8	300
+1.1981	TaoLegge runes	28758	28	1	seg0.7	300
+1.1981	BlakeMHH word sum runes	4174	1	0	seg0.8	300
+1.1981	LiberAL word sum runes	1027	1	0	seg0.14	300
+1.1981	LiberAL prefix word sum primes	1739	1	1	seg0.8	300
+1.1981	LiberAL primes mod 29	13877	1	0	seg0.7	300
+1.1981	TaoLegge runes	7116	28	0	seg0.13	300
+1.1981	TaoLegge totient primes mod 29	22068	28	1	seg0.14	300
+1.1981	TaoLegge totient primes mod 29	23135	28	1	seg0.11	300
+1.1981	TaoLegge totient primes mod 29	3238	28	0	seg0.14	300
+1.1981	TaoLegge runes	23749	1	1	seg0.13	300
+1.1981	TaoLegge runes	23751	1	1	seg0.13	300
+1.1981	TaoLegge runes	34142	1	1	seg0.12	300
+1.1981	TaoLegge runes	20171	28	0	seg0.8	300
+1.1981	TaoLegge totient primes mod 29	39489	28	0	seg0.14	300
+1.1981	TaoLegge word sum runes	7776	28	1	seg0.7	300
+1.1981	TaoLegge primes mod 29	23135	28	1	seg0.11	300
+1.1981	BlakeMHH runes atbash	14204	28	0	seg0.13	300
+1.1981	BlakeMHH runes atbash	2012	28	0	seg0.11	300
+1.1981	BlakeMHH runes atbash	15559	1	0	seg0.8	300
+1.1981	TaoLegge primes mod 29	3238	28	0	seg0.14	300
+1.1981	BlakeMHH prefix sum primes	912	1	0	seg0.9	300
+1.1981	LiberAL prefix sum runes	11444	28	0	seg0.8	300
+1.1981	BlakeMHH runes atbash	9089	28	0	seg0.13	300
+1.1981	LiberAL prefix sum runes	11578	28	1	seg0.12	300
+1.1981	LiberAL prefix sum runes	14032	28	1	seg0.8	300
+1.1981	BlakeMHH prefix sum primes	3945	1	0	seg0.12	300
+1.1981	LiberAL prefix sum runes	19030	1	1	seg0.8	300
+1.1981	TaoLegge primes mod 29	37427	1	1	seg0.14	300
+1.1981	TaoLegge primes mod 29	39489	28	0	seg0.14	300
+1.1981	TaoLegge primes mod 29	40513	1	0	seg0.9	300
+1.1981	TaoLegge word sum primes	2596	28	0	seg0.12	300
+1.1981	BlakeMHH runes atbash	10713	1	1	seg0.12	300
+1.1981	TaoLegge word sum primes	8238	1	1	seg0.14	300
+1.1981	TaoLegge primes mod 29	8615	1	1	seg0.7	300
+1.1981	LiberAL prefix sum runes	780	1	1	seg0.14	300
+1.1981	TaoLegge word sum runes	5692	28	1	seg0.11	300
+1.1981	TaoLegge prefix word sum primes	1565	1	0	seg0.11	300
+1.1981	TaoLegge primes mod 29	22068	28	1	seg0.14	300
+1.1981	BlakeMHH prefix sum primes	5370	28	0	seg0.8	300
+1.1981	BlakeMHH runes reversed	17527	1	0	seg0.9	300
+1.1981	BlakeMHH runes reversed	5975	28	0	seg0.11	300
+1.1981	LiberAL totient primes mod 29	13877	1	0	seg0.7	300
+1.1981	BlakeMHH runes reversed	15301	1	0	seg0.11	300
+1.1981	LiberAL runes reversed	3633	1	0	seg0.11	300
+1.1981	RunePoem totient primes mod 29	467	1	1	seg0.11	300
+1.1981	LiberAL runes reversed	9959	1	0	seg0.8	300
+1.1981	TaoLegge prefix sum runes	33669	28	1	seg0.14	300
+1.1981	BlakeMHH prefix sum runes	9472	1	1	seg0.9	300
+1.1981	TaoLegge prefix sum runes	14485	28	1	seg0.12	300
+1.1981	LiberAL runes reversed	13236	1	1	seg0.14	300
+1.1981	TaoLegge prefix sum runes	5780	28	1	seg0.9	300
+1.1981	TaoLegge runes reversed	17202	1	0	seg0.8	300
+1.1981	TaoLegge runes reversed	23434	28	1	seg0.9	300
+1.1981	TaoLegge prefix sum runes	28345	1	0	seg0.8	300
+1.1981	TaoLegge prefix sum runes	7387	1	0	seg0.14	300
+1.1981	TaoLegge prefix sum runes	17955	28	1	seg0.14	300
+1.1981	TaoLegge prefix sum runes	19623	28	0	seg0.8	300
+1.1981	BlakeMHH runes reversed	15320	28	0	seg0.8	300
+1.1981	BlakeMHH prefix sum runes	1841	1	0	seg0.12	300
+1.1981	TaoLegge runes reversed	7538	1	0	seg0.13	300
+1.1981	LiberAL runes reversed	15950	1	1	seg0.12	300
+1.1981	TaoLegge runes atbash	23749	28	1	seg0.13	300
+1.1981	LiberAL prefix sum primes	11835	1	1	seg0.8	300
+1.1981	TaoLegge runes atbash	20171	1	0	seg0.8	300
+1.1981	TaoLegge prefix sum primes	15431	28	1	seg0.15	300
+1.1981	TaoLegge runes atbash	23751	28	1	seg0.13	300
+1.1981	LiberAL prefix sum primes	16415	1	1	seg0.11	300
+1.1981	TaoLegge prefix sum primes	20367	1	0	seg0.11	300
+1.1981	TaoLegge prefix sum primes	15433	28	1	seg0.15	300
+1.1981	RunePoem primes mod 29	467	1	1	seg0.11	300
+1.1981	TaoLegge prefix sum primes	11900	1	0	seg0.12	300
+1.1981	BlakeMHH runes	2012	1	0	seg0.11	300
+1.1981	BlakeMHH runes	9089	1	0	seg0.13	300
+1.1981	TaoLegge prefix sum primes	18548	1	0	seg0.9	300
+1.1981	BlakeMHH runes	10713	28	1	seg0.12	300
+1.1981	BlakeMHH runes	14204	1	0	seg0.13	300
+1.1981	TaoLegge prefix sum primes	2181	28	0	seg0.14	300
+1.1981	TaoLegge runes atbash	7116	1	0	seg0.13	300
+1.1981	TaoLegge prefix sum primes	10863	28	0	seg0.8	300
+1.1981	TaoLegge runes atbash	34142	28	1	seg0.12	300
+1.1981	TaoLegge prefix sum primes	35617	1	1	seg0.12	300
+1.1981	TaoLegge runes atbash	20482	28	1	seg0.8	300
+1.1981	TaoLegge prefix sum primes	24868	28	0	seg0.11	300
+1.1981	BlakeMHH runes	15559	28	0	seg0.8	300
+1.1981	TaoLegge prefix sum primes	15408	1	0	seg0.8	300
+1.1981	TaoLegge prefix sum primes	36647	28	0	seg0.11	300
+1.1981	TaoLegge runes atbash	28758	1	1	seg0.7	300
+1.1981	TaoLegge totient primes mod 29	37427	1	1	seg0.14	300
+1.1975	LiberAL runes reversed	15864	28	1	seg0.8	300
+1.1975	LiberAL word sum primes	3433	1	1	seg0.13	300
+1.1975	TaoLegge word sum primes	7234	28	1	seg0.13	300
+1.1975	TaoLegge primes mod 29	35367	28	1	seg0.12	300
+1.1975	TaoLegge primes mod 29	35369	28	1	seg0.12	300
+1.1975	LiberAL prefix sum runes	20983	28	0	seg0.12	300
+1.1975	BlakeMHH prefix sum primes	9834	1	0	seg0.8	300
+1.1975	LiberAL runes	3130	1	0	seg0.13	300
+1.1975	TaoLegge primes mod 29	15729	1	0	seg0.9	300
+1.1975	TaoLegge primes mod 29	3700	1	0	seg0.14	300
+1.1975	BlakeMHH prefix sum primes	11376	1	0	seg0.7	300
+1.1975	TaoLegge word sum primes	3912	28	0	seg0.9	300
+1.1975	TaoLegge word sum primes	5307	28	1	seg0.9	300
+1.1975	LiberAL runes	5865	1	0	seg0.7	300
+1.1975	RunePoem prefix sum runes	1256	28	1	seg0.14	300
+1.1975	LiberAL runes	16629	1	0	seg0.15	300
+1.1975	BlakeMHH prefix sum primes	3553	1	0	seg0.7	300
+1.1975	LiberAL runes	3129	1	0	seg0.13	300
+1.1975	TaoLegge prefix word sum primes	173	28	0	seg0.7	300
+1.1975	BlakeMHH prefix sum primes	15059	28	1	seg0.8	300
+1.1975	LiberAL prefix sum runes	15842	28	0	seg0.8	300
+1.1975	TaoLegge primes mod 29	24072	1	0	seg0.9	300
+1.1975	LiberAL word sum primes	2393	1	0	seg0.8	300
+1.1975	BlakeMHH primes mod 29	16265	1	1	seg0.9	300
+1.1975	BlakeMHH word sum primes	3591	28	0	seg0.15	300
+1.1975	TaoLegge totient primes mod 29	24072	1	0	seg0.9	300
+1.1975	TaoLegge totient primes mod 29	3700	1	0	seg0.14	300
+1.1975	LiberAL word sum runes	2135	28	0	seg0.11	300
+1.1975	TaoLegge totient primes mod 29	35369	28	1	seg0.12	300
+1.1975	BlakeMHH prefix sum runes	15407	1	1	seg0.11	300
+1.1975	TaoLegge prefix sum runes	31774	28	1	seg0.9	300
+1.1975	LiberAL runes reversed	20457	28	0	seg0.12	300
+1.1975	TaoLegge prefix sum runes	31776	28	1	seg0.9	300
+1.1975	TaoLegge runes reversed	18166	28	1	seg0.12	300
+1.1975	LiberAL totient primes mod 29	20714	1	1	seg0.11	300
+1.1975	BlakeMHH prefix sum runes	1988	28	1	seg0.14	300
+1.1975	LiberAL totient primes mod 29	14576	28	1	seg0.12	300
+1.1975	LiberAL runes reversed	3059	28	0	seg0.11	300
+1.1975	TaoLegge prefix sum runes	28413	1	0	seg0.9	300
+1.1975	TaoLegge prefix sum runes	4845	28	0	seg0.9	300
+1.1975	TaoLegge prefix sum runes	3690	28	0	seg0.14	300
+1.1975	TaoLegge prefix sum runes	4995	1	0	seg0.12	300
+1.1975	LiberAL totient primes mod 29	12085	28	1	seg0.11	300
+1.1975	BlakeMHH primes mod 29	10664	28	1	seg0.15	300
+1.1975	TaoLegge runes	2017	1	0	seg0.9	300
+1.1975	LiberAL runes reversed	20963	1	0	seg0.14	300
+1.1975	TaoLegge prefix sum runes	30690	1	0	seg0.14	300
+1.1975	LiberAL runes reversed	6488	28	1	seg0.11	300
+1.1975	TaoLegge runes reversed	15498	28	0	seg0.8	300
+1.1975	LiberAL word sum primes	3611	1	0	seg0.9	300
+1.1975	LiberAL word sum runes	4835	1	1	seg0.12	300
+1.1975	TaoLegge runes	2015	1	0	seg0.9	300
+1.1975	BlakeMHH primes mod 29	464	28	0	seg0.14	300
+1.1975	LiberAL primes mod 29	20714	1	1	seg0.11	300
+1.1975	LiberAL primes mod 29	12085	28	1	seg0.11	300
+1.1975	TaoLegge runes	2016	1	0	seg0.9	300
+1.1975	TaoLegge runes	11543	1	0	seg0.14	300
+1.1975	TaoLegge totient primes mod 29	35367	28	1	seg0.12	300
+1.1975	TaoLegge runes	25330	1	1	seg0.12	300
+1.1975	TaoLegge runes	41065	1	0	seg0.8	300
+1.1975	TaoLegge totient primes mod 29	15729	1	0	seg0.9	300
+1.1975	TaoLegge runes	22280	1	1	seg0.11	300
+1.1975	TaoLegge runes	25581	1	1	seg0.7	300
+1.1975	LiberAL primes mod 29	14576	28	1	seg0.12	300
+1.1975	BlakeMHH prefix word sum primes	810	28	0	seg0.8	300
+1.1975	BlakeMHH totient primes mod 29	10664	28	1	seg0.15	300
+1.1975	TaoLegge prefix sum primes	33852	28	0	seg0.13	300
+1.1975	TaoLegge runes atbash	22280	28	1	seg0.11	300
+1.1975	TaoLegge runes atbash	25330	28	1	seg0.12	300
+1.1975	TaoLegge runes atbash	25581	28	1	seg0.7	300
+1.1975	BlakeMHH totient primes mod 29	464	28	0	seg0.14	300
+1.1975	LiberAL runes atbash	3130	28	0	seg0.13	300
+1.1975	LiberAL runes atbash	3129	28	0	seg0.13	300
+1.1975	LiberAL runes atbash	16629	28	0	seg0.15	300
+1.1975	LiberAL runes atbash	5865	28	0	seg0.7	300
+1.1975	LiberAL prefix sum primes	21269	1	1	seg0.15	300
+1.1975	BlakeMHH totient primes mod 29	16265	1	1	seg0.9	300
+1.1975	TaoLegge runes atbash	2015	28	0	seg0.9	300
+1.1975	TaoLegge runes atbash	2016	28	0	seg0.9	300
+1.1975	TaoLegge runes atbash	2017	28	0	seg0.9	300
+1.1975	TaoLegge runes atbash	11543	28	0	seg0.14	300
+1.1975	TaoLegge runes atbash	41065	28	0	seg0.8	300
+1.1975	TaoLegge runes reversed	19279	28	1	seg0.8	300
+1.1969	LiberAL prefix sum primes	4516	1	0	seg0.8	300
+1.1969	TaoLegge runes reversed	18924	1	0	seg0.14	300
+1.1969	TaoLegge runes reversed	34239	1	1	seg0.12	300
+1.1969	TaoLegge prefix sum runes	2326	1	1	seg0.13	300
+1.1969	TaoLegge prefix sum runes	3638	28	0	seg0.8	300
+1.1969	TaoLegge prefix sum runes	3639	28	0	seg0.8	300
+1.1969	TaoLegge prefix sum runes	7844	1	0	seg0.13	300
+1.1969	TaoLegge prefix sum runes	18883	1	0	seg0.11	300
+1.1969	TaoLegge prefix sum runes	19537	1	0	seg0.15	300
+1.1969	TaoLegge prefix sum runes	21956	28	0	seg0.12	300
+1.1969	BlakeMHH prefix sum runes	6214	28	1	seg0.13	300
+1.1969	TaoLegge prefix sum runes	33671	28	1	seg0.14	300
+1.1969	BlakeMHH prefix sum runes	7253	1	0	seg0.14	300
+1.1969	LiberAL primes mod 29	15197	28	1	seg0.8	300
+1.1969	RunePoem prefix sum primes	1385	1	1	seg0.12	300
+1.1969	TaoLegge totient primes mod 29	25055	1	0	seg0.15	300
+1.1969	TaoLegge runes	24629	28	0	seg0.15	300
+1.1969	TaoLegge totient primes mod 29	6740	28	0	seg0.14	300
+1.1969	LiberAL prefix sum runes	8379	1	0	seg0.11	300
+1.1969	TaoLegge primes mod 29	8613	1	1	seg0.7	300
+1.1969	TaoLegge word lengths	1479	1	1	seg0.14	300
+1.1969	TaoLegge runes	34983	28	1	seg0.7	300
+1.1969	BlakeMHH primes mod 29	7135	28	1	seg0.15	300
+1.1969	BlakeMHH word sum runes	2328	28	1	seg0.8	300
+1.1969	TaoLegge runes	23849	28	0	seg0.9	300
+1.1969	LiberAL primes mod 29	15195	28	1	seg0.8	300
+1.1969	TaoLegge word sum primes	213	28	0	seg0.15	300
+1.1969	LiberAL runes	4387	1	0	seg0.7	300
+1.1969	TaoLegge word sum primes	8555	1	0	seg0.15	300
+1.1969	TaoLegge word lengths	4583	1	1	seg0.12	300
+1.1969	TaoLegge primes mod 29	6740	28	0	seg0.14	300
+1.1969	TaoLegge primes mod 29	11992	28	0	seg0.15	300
+1.1969	TaoLegge word sum runes	3159	1	0	seg0.9	300
+1.1969	TaoLegge primes mod 29	25055	1	0	seg0.15	300
+1.1969	LiberAL runes	11761	28	0	seg0.15	300
+1.1969	LiberAL runes	16631	1	0	seg0.15	300
+1.1969	BlakeMHH runes atbash	10608	28	0	seg0.7	300
+1.1969	LiberAL runes	16726	1	0	seg0.12	300
+1.1969	TaoLegge runes	5130	1	1	seg0.14	300
+1.1969	TaoLegge runes	37820	28	1	seg0.15	300
+1.1969	TaoLegge runes	36545	28	1	seg0.11	300
+1.1969	TaoLegge totient primes mod 29	11992	28	0	seg0.15	300
+1.1969	TaoLegge totient primes mod 29	8613	1	1	seg0.7	300
+1.1969	LiberAL runes	8823	28	1	seg0.12	300
+1.1969	TaoLegge runes reversed	16422	1	0	seg0.7	300
+1.1969	BlakeMHH prefix word sum primes	806	28	1	seg0.12	300
+1.1969	BlakeMHH primes mod 29	17883	1	1	seg0.12	300
+1.1969	BlakeMHH word sum primes	273	1	1	seg0.9	300
+1.1969	BlakeMHH word sum primes	3575	1	0	seg0.11	300
+1.1969	TaoLegge prefix sum runes	38276	1	0	seg0.14	300
+1.1969	BlakeMHH runes reversed	862	28	1	seg0.7	300
+1.1969	BlakeMHH prefix sum runes	2930	1	0	seg0.8	300
+1.1969	BlakeMHH runes reversed	8407	1	1	seg0.9	300
+1.1969	BlakeMHH runes reversed	7783	28	1	seg0.11	300
+1.1969	LiberAL totient primes mod 29	15195	28	1	seg0.8	300
+1.1969	LiberAL totient primes mod 29	15197	28	1	seg0.8	300
+1.1969	TaoLegge runes reversed	16420	1	1	seg0.14	300
+1.1969	BlakeMHH totient primes mod 29	2843	1	0	seg0.11	300
+1.1969	BlakeMHH runes	10608	1	0	seg0.7	300
+1.1969	TaoLegge prefix sum primes	9440	28	0	seg0.9	300
+1.1969	TaoLegge prefix sum primes	10481	28	0	seg0.14	300
+1.1969	TaoLegge runes atbash	23849	1	0	seg0.9	300
+1.1969	TaoLegge runes atbash	24629	1	0	seg0.15	300
+1.1969	TaoLegge prefix sum primes	21168	28	0	seg0.14	300
+1.1969	TaoLegge runes atbash	36545	1	1	seg0.11	300
+1.1969	TaoLegge runes atbash	37820	1	1	seg0.15	300
+1.1969	BlakeMHH totient primes mod 29	7135	28	1	seg0.15	300
+1.1969	LiberAL runes atbash	16631	28	0	seg0.15	300
+1.1969	BlakeMHH totient primes mod 29	17883	1	1	seg0.12	300
+1.1969	TaoLegge prefix sum primes	28939	28	1	seg0.9	300
+1.1969	TaoLegge prefix sum primes	5829	1	0	seg0.7	300
+1.1969	TaoLegge word sum runes	1199	28	1	seg0.9	300
+1.1969	LiberAL prefix sum primes	12468	28	0	seg0.15	300
+1.1969	LiberAL prefix sum primes	7680	28	0	seg0.11	300
+1.1969	LiberAL runes atbash	4387	28	0	seg0.7	300
+1.1969	LiberAL prefix sum primes	18406	28	0	seg0.13	300
+1.1969	LiberAL prefix sum primes	18407	28	0	seg0.13	300
+1.1969	LiberAL runes atbash	8823	1	1	seg0.12	300
+1.1969	TaoLegge runes atbash	5130	28	1	seg0.14	300
+1.1969	LiberAL prefix sum primes	944	1	1	seg0.15	300
+1.1969	LiberAL runes atbash	11761	1	0	seg0.15	300
+1.1969	LiberAL prefix sum primes	16000	28	0	seg0.14	300
+1.1969	LiberAL runes atbash	16726	28	0	seg0.12	300
+1.1969	LiberAL prefix sum primes	11585	28	0	seg0.8	300
+1.1969	LiberAL prefix sum primes	9022	28	1	seg0.15	300
+1.1969	TaoLegge prefix sum primes	38469	1	1	seg0.7	300
+1.1969	TaoLegge runes atbash	34983	1	1	seg0.7	300
+1.1969	BlakeMHH primes mod 29	2843	1	0	seg0.11	300
+1.1962	TaoLegge prefix sum primes	12453	28	0	seg0.8	300
+1.1962	BlakeMHH runes	9865	28	1	seg0.8	300
+1.1962	TaoLegge primes mod 29	5756	1	0	seg0.11	300
+1.1962	BlakeMHH prefix sum primes	15008	28	0	seg0.15	300
+1.1962	BlakeMHH prefix sum primes	12283	28	1	seg0.15	300
+1.1962	BlakeMHH prefix sum primes	13912	1	1	seg0.12	300
+1.1962	BlakeMHH prefix sum primes	2617	1	0	seg0.15	300
+1.1962	BlakeMHH runes atbash	9865	1	1	seg0.8	300
+1.1962	BlakeMHH runes atbash	15496	1	0	seg0.12	300
+1.1962	BlakeMHH runes atbash	10799	1	1	seg0.11	300
+1.1962	BlakeMHH runes atbash	14923	28	0	seg0.12	300
+1.1962	LiberAL totient primes mod 29	13288	28	0	seg0.7	300
+1.1962	TaoLegge prefix sum runes	40200	1	0	seg0.14	300
+1.1962	LiberAL totient primes mod 29	16608	1	0	seg0.7	300
+1.1962	LiberAL runes reversed	7496	1	1	seg0.14	300
+1.1962	LiberAL totient primes mod 29	3560	28	0	seg0.14	300
+1.1962	TaoLegge runes reversed	32544	28	1	seg0.8	300
+1.1962	BlakeMHH prefix sum runes	10506	28	0	seg0.12	300
+1.1962	LiberAL totient primes mod 29	13287	28	0	seg0.7	300
+1.1962	TaoLegge prefix sum runes	7111	28	1	seg0.13	300
+1.1962	BlakeMHH prefix sum runes	4469	1	1	seg0.13	300
+1.1962	TaoLegge prefix sum runes	12402	28	0	seg0.8	300
+1.1962	LiberAL runes reversed	3634	1	0	seg0.11	300
+1.1962	TaoLegge runes reversed	11397	28	1	seg0.8	300
+1.1962	BlakeMHH prefix sum runes	5403	28	1	seg0.14	300
+1.1962	TaoLegge prefix sum runes	21966	28	0	seg0.11	300
+1.1962	TaoLegge prefix sum runes	30293	28	1	seg0.15	300
+1.1962	TaoLegge prefix sum runes	30295	28	1	seg0.15	300
+1.1962	TaoLegge prefix sum runes	32713	28	1	seg0.7	300

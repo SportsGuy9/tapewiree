@@ -1,0 +1,52 @@
+== lp2_texts
+# best 1.3242
+# window seg0.7 best 1.2854 item=LiberAL runes atbash offset=13794 mult=2 model=0
+# window seg0.8 best 1.3242 item=TaoLegge primes mod 29 offset=19 mult=19 model=1
+# window seg0.9 best 1.2977 item=LiberAL prefix sum primes offset=12059 mult=15 model=1
+# window seg0.11 best 1.2932 item=BlakeMHH prefix sum primes offset=8234 mult=15 model=0
+# window seg0.12 best 1.2887 item=TaoLegge prefix sum primes offset=5279 mult=4 model=0
+# window seg0.13 best 1.2919 item=TaoLegge prefix sum runes offset=23123 mult=13 model=1
+# window seg0.14 best 1.3010 item=TaoLegge prefix sum primes offset=18591 mult=16 model=1
+# window seg0.15 best 1.3035 item=TaoLegge prefix sum runes offset=28298 mult=16 model=1
+== lp2_rand
+# best 1.3074
+# window seg0.7 best 1.2887 item=RAND digit prefix sum offset=65186 mult=28 model=0
+# window seg0.8 best 1.2945 item=RAND pairs mod 29 offset=66339 mult=28 model=0
+# window seg0.9 best 1.2777 item=RAND triples reject 986 offset=267809 mult=28 model=1
+# window seg0.11 best 1.3074 item=RAND digit prefix sum offset=295072 mult=28 model=1
+# window seg0.12 best 1.2893 item=RAND triples mod 29 offset=84429 mult=28 model=0
+# window seg0.13 best 1.2913 item=RAND pairs mod 29 offset=455422 mult=1 model=0
+# window seg0.14 best 1.2926 item=RAND pairs mod 29 offset=65855 mult=28 model=1
+# window seg0.15 best 1.2932 item=RAND digit prefix sum offset=20299 mult=1 model=1
+== null
+# best 1.3313
+# window seg0.7 best 1.2984 item=RANDOM 36 offset=17252 mult=19 model=0
+# window seg0.8 best 1.3087 item=RANDOM 6 offset=12362 mult=2 model=0
+# window seg0.9 best 1.3197 item=RANDOM 11 offset=15044 mult=17 model=1
+# window seg0.11 best 1.3313 item=RANDOM 0 offset=10033 mult=24 model=1
+# window seg0.12 best 1.3100 item=RANDOM 15 offset=12933 mult=20 model=1
+# window seg0.13 best 1.2861 item=RANDOM 3 offset=220 mult=13 model=1
+# window seg0.14 best 1.3132 item=RANDOM 16 offset=10648 mult=17 model=0
+# window seg0.15 best 1.3113 item=RANDOM 1 offset=19246 mult=7 model=1
+kscreen: 21071168 decodes (20613825 aborted early) in 55 s; best IoC 1.2744; wrote /home/user/tapewiree/liber-primus/attacks/a01_texts/out/lp2_texts_advsep1.tsv
+== advsep=1
+# best 1.2744
+# window seg0.7 best 1.2473 item=TaoLegge runes reversed offset=6981 mult=1 model=0
+# window seg0.8 best 1.2680 item=TaoLegge word lengths offset=9815 mult=1 model=1
+# window seg0.9 best 1.2570 item=LiberAL runes atbash offset=12616 mult=28 model=0
+# window seg0.11 best 1.2660 item=TaoLegge totient primes mod 29 offset=9392 mult=1 model=0
+# window seg0.12 best 1.2744 item=TaoLegge prefix sum runes offset=21731 mult=1 model=0
+# window seg0.13 best 1.2583 item=TaoLegge prefix sum runes offset=18665 mult=28 model=1
+# window seg0.14 best 1.2466 item=BlakeMHH prefix sum primes offset=8010 mult=28 model=0
+# window seg0.15 best 1.2641 item=TaoLegge prefix sum runes offset=16498 mult=1 model=0
+kscreen: 21051456 decodes (20592399 aborted early) in 42 s; best IoC 1.2880; wrote /home/user/tapewiree/liber-primus/attacks/a01_texts/out/lp2_texts_advsep2.tsv
+== advsep=2
+# best 1.2880
+# window seg0.7 best 1.2880 item=LiberAL prefix sum runes offset=19359 mult=28 model=0
+# window seg0.8 best 1.2861 item=TaoLegge prefix sum runes offset=10273 mult=1 model=1
+# window seg0.9 best 1.2770 item=LiberAL runes reversed offset=5910 mult=28 model=1
+# window seg0.11 best 1.2693 item=LiberAL prefix sum primes offset=16553 mult=28 model=0
+# window seg0.12 best 1.2551 item=LiberAL runes offset=18143 mult=28 model=1
+# window seg0.13 best 1.2576 item=BlakeMHH runes reversed offset=9949 mult=28 model=0
+# window seg0.14 best 1.2673 item=TaoLegge runes offset=40631 mult=28 model=0
+# window seg0.15 best 1.2660 item=BlakeMHH runes reversed offset=9720 mult=28 model=0

@@ -27,6 +27,8 @@ The engine is pnotisdev's `kscreen`. It tests c = D(p) + m·k + b for any substi
 |---|---:|---:|---|
 | Text streams, all multipliers | 296,395,904 | 1.324 | 1.285 to 1.324 |
 | RAND streams, m = 1, 28 | 115,044,992 | 1.307 | 1.278 to 1.307 |
+| Text streams, one extra key value per word boundary (advsep = 1), m = 1, 28 | 21,071,168 | 1.274 | |
+| Text streams, also one per line or page break (advsep = 2), m = 1, 28 | 21,051,456 | 1.288 | |
 | **Null**, 40 random streams, all multipliers | 351,554,560 | **1.331** | 1.286 to 1.331 |
 
 The pass threshold is 1.40; English plaintext gives about 1.75. Both real screens stay at or below the null, and each section's best hit comes from a different stream and offset.
@@ -36,4 +38,4 @@ The pass threshold is 1.40; English plaintext gives about 1.75. Both real screen
 - Other transliterations of the texts (letter-by-letter instead of digraphs, other editions of Liber AL, the Rune Poem in modern English).
 - Other number transforms (decimation, products, hashing of these texts).
 - Keys from these texts combined with a second layer (keyword Vigenère, mixed outer alphabet).
-- The extra key advance at word and line breaks: see `out/followup_out.txt` (advsep = 1, 2).
+- Extra key advance at word boundaries of more than one value (advsep = 3 to 5), or with all 28 multipliers. The advsep runs used m = 1 and 28 only, with no planted control of their own; the engine's advsep code path has pnotisdev's controls (ADVSEP.md).
