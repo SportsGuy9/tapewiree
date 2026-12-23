@@ -1,0 +1,3 @@
+All complete word pairs of six or more runes 2489 repeated shapes 1
+[(6, 6, 'ᛞᛄᚢ', 'ᛒᛖᛁ', 15), (8, 734, 'ᛞᛄᚢ', 'ᛒᛖᛁ', 15)]
+One cross-section pair with compatible labels. Exact conditional probability 0.03571428571428571

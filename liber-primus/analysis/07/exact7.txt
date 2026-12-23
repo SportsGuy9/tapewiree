@@ -1,0 +1,14 @@
+Lengths, three-rune counts, 3+3 slots [(158, 36, 9), (255, 68, 24), (385, 96, 25), (435, 104, 32), (224, 53, 12), (326, 83, 25), (378, 96, 18), (735, 184, 38)]
+Labeled paired events 10
+ᛒᛗᛝ ᛚᛏᛁ sections 3 8
+ᛚᛏᛁ ᛒᛗᛝ sections 3 8
+ᚢᛝᚩ ᛁᚫᛟ sections 4 7
+ᛁᚫᛟ ᚢᛝᚩ sections 4 7
+ᛞᛄᚢ ᛒᛖᛁ sections 6 8
+ᛒᛖᛁ ᛞᛄᚢ sections 6 8
+ᚩᛟᚩ ᚣᛚᚩ sections 8 8
+ᚩᛟᚩ ᚣᛚᚩ sections 8 8
+ᚣᛚᚩ ᚩᛟᚩ sections 8 8
+ᚣᛚᚩ ᚩᛟᚩ sections 8 8
+Fixed length slots False fraction 593857247139781/16971302621390599125 probability 3.499184832113502e-05 one in 28578
+Fixed length slots True fraction 38644812255460712050349/1234798659405041187737629440 probability 3.1296448178912676e-05 one in 31953

@@ -1,0 +1,36 @@
+Rune order ᚠᚢᚦᚩᚱᚳᚷᚹᚻᚾᛁᛄᛇᛈᛉᛋᛏᛒᛖᛗᛚᛝᛟᛞᚪᚫᚣᛡᛠ
+Five-back matches by section
+[[1 0 0 0 0 1 1 0 0 0 0 0 0 0 0 1 0 1 0 0 0 0 0 0 0 0 0 1 1]
+ [0 1 1 0 0 0 0 0 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [1 1 2 0 1 0 0 1 0 1 0 0 0 3 1 1 0 1 1 0 1 1 0 0 1 0 0 1 0]
+ [0 0 0 0 0 0 2 0 0 1 1 2 0 0 1 1 0 0 0 1 0 2 2 0 1 1 0 0 3]
+ [0 1 1 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 1 0 0 1 0 0 0 1 1 0]
+ [0 0 0 0 0 1 0 0 1 1 1 0 0 0 0 0 0 1 0 0 1 0 1 1 1 0 0 0 0]
+ [0 0 0 0 1 0 0 0 0 1 1 0 0 2 0 2 0 0 0 0 0 2 0 0 2 1 0 1 0]
+ [1 0 1 2 0 0 0 0 0 1 0 1 1 1 0 5 0 1 3 0 0 2 0 2 2 0 1 1 1]]
+Five-back opportunities by section
+[[ 9  2  3  3  4  7  3  4  4  6  5  4  2  7  4  6  3  5  8  4  5  6  5  6
+   5  5  1  3  6]
+ [ 5  4  4  3  6  8  9  7  8  8  6  4  9  8  6  8  9  5  6  4  6  5  6  7
+   5  8 10  5  4]
+ [10  8 12 10  6 13 10 12 11 13  8  6  8 10 11 14  6 15  9  9 11  8 11  6
+  16  8  6 11 13]
+ [10  9 14 14  7 11 12  5  7  7  6 10  7 12 13  7 12 10 18  6  3 15 16 17
+  10 11  6 11  9]
+ [ 8  7  4  5  1  4  7  4  6  6  8  7  4  6  3  7  4  9  7  2  5  6  5  5
+   8  5  6 11  8]
+ [ 3  6  4 12 12  7  7 14 12  9 10  6  3  5  6  4  6 13 10 10  5  9 13  8
+   7 11  3  6  6]
+ [ 4 10  8 11 11 11  9  4 13  9 11  8  6  7  8  9  7  9  7  7  6 16 15  9
+   9 13 11  8  8]
+ [24 20 19 25 18 16 11 12 13 16 18 16 13 13 20 19 18 20 29 23 19 20 23 16
+  27 19 16 24 15]]
+S by section [1 1 1 1 0 0 2 5] [ 6  8 14  7  7  4  9 19]
+S all 11 74 other 93 2031
+Highest match fractions [('ᛈ', 6, 55), ('ᛋ', 6, 55), ('ᚾ', 5, 58), ('ᚪ', 5, 60)]
+Highest match fractions [('ᛋ', 5, 19), ('ᛞ', 2, 16), ('ᛖ', 3, 29), ('ᛝ', 2, 20)]
+Highest match fractions [('ᛋ', 11, 74), ('ᛈ', 7, 68), ('ᛝ', 7, 85), ('ᚾ', 6, 74)]
+Sections 8 observed max hits and fraction 11 0.14864864864864866 one particular nonfixed rune probability of at least this many hits 0.0022040641491245746
+Relabelings 200000 max count / max rate / max count after dropping strongest section for each label [12312 10652 67980] [0.06156 0.05326 0.3399 ] observed robust count 6
+Sections 7 observed max hits and fraction 6 0.10909090909090909 one particular nonfixed rune probability of at least this many hits 0.05278998101609448
+Relabelings 200000 max count / max rate / max count after dropping strongest section for each label [167946 144194 162679] [0.83973  0.72097  0.813395] observed robust count 4

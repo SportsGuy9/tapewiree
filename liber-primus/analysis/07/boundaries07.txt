@@ -1,0 +1,12 @@
+Condition on section breaks
+Word counts 326 735 prefix 28
+3+3 probability 0.0009095220442344974 one in 1099
+two words probability 0.0012682596128710767 one in 788
+two or more words probability 0.0012726869918865415 one in 786
+one or more words probability 0.0026050619776050708 one in 384
+Condition also on the transcribed full stops
+Word counts 31 64 prefix 9
+3+3 probability 0.0006965329561423987 one in 1436
+two words probability 0.0014326069437458635 one in 698
+two or more words probability 0.0014411682789975352 one in 694
+one or more words probability 0.0014411682789975352 one in 694

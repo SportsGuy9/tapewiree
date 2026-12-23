@@ -1,0 +1,16 @@
+base fit [0.81158 0.25059] bits vs base 0.0 by section [0. 0. 0. 0. 0. 0. 0. 0.]
+shared fit [0.816   0.24961 0.34998] bits vs base 5.308 by section [ 0.26 -0.84  2.27  1.45  0.39 -1.27  0.71  2.34]
+shared-run fit [0.81519 0.24978 0.32544 0.33691] bits vs base 9.315 by section [-0.18 -1.09  2.63  0.13  1.02 -0.53  2.27  5.07]
+separate fit [0.81271 0.25033 0.01469] bits vs base 7.695 by section [ 0.72 -1.58  2.79  2.42  0.26 -0.31  0.61  2.79]
+separate-run fit [0.81227 0.25043 0.01273 0.27448] bits vs base 10.998 by section [ 0.2  -1.67  3.14  0.87  0.81  0.39  2.19  5.05]
+Repeated pairs, positions as section/rune/word
+['ᛞᛄᚢ', 'ᛒᛖᛁ'] [(6, 29, 6), (8, 3311, 734)]
+Upper bound base 6 only 7.278009311030472e-05 6 or more 7.545957919540038e-05
+Upper bound shared 6 only 7.289693896718863e-05 6 or more 7.55871327860939e-05
+Upper bound shared-run 6 only 7.287528840058329e-05 6 or more 7.557012874225764e-05
+Upper bound separate 6 only 7.280994184300088e-05 6 or more 7.549873410573023e-05
+Upper bound separate-run 6 only 7.279830371228539e-05 6 or more 7.549058263699573e-05
+Comparison counts [(6, 21602), (7, 17266), (8, 11057), (9, 10718), (10, 6634), (11, 4253), (12, 2171), (13, 908), (14, 449), (15, 159), (16, 138), (17, 47), (18, 20), (19, 3), (20, 1), (21, 1), (22, 0), (24, 0)] total 75427 3+3 starts 183
+Distinct repeated words by length Counter({2: 83, 1: 22, 3: 15})
+Reorder existing words within sections, out of 50000, repeated adjacent pair / pair totaling 6+ 592 1
+DJU and BEI by section [(0, 0, 158), (0, 0, 255), (0, 0, 385), (0, 0, 435), (0, 0, 224), (1, 1, 326), (0, 0, 378), (1, 1, 735)]

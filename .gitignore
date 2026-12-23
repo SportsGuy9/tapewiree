@@ -3,3 +3,6 @@ data/
 .env
 tapewire.config.json
 *.log
+
+liber-primus/repos/
+liber-primus/.venv/
