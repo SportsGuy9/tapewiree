@@ -79,8 +79,44 @@ def anneal_(R, seed, iters, restarts):
     return best_s, best
 
 
+@njit(cache=True)
+def polish(R, init, seed, iters, restarts, T0, kick):
+    """Low-temperature annealing from init; each restart first applies `kick` random swaps (0 on the first)."""
+    np.random.seed(seed)
+    best_s, best = score(init, R), init.copy()
+    for r in range(restarts):
+        pi = init.copy()
+        for _ in range(kick if r > 0 else 0):
+            a, b = np.random.randint(N), np.random.randint(N)
+            pi[a], pi[b] = pi[b], pi[a]
+        s = score(pi, R)
+        for t in range(iters):
+            T = T0 * (1 - t / iters) + 0.02
+            a, b = np.random.randint(N), np.random.randint(N)
+            pi[a], pi[b] = pi[b], pi[a]
+            s2 = score(pi, R)
+            if s2 >= s or np.random.random() < np.exp((s2 - s) / T):
+                s = s2
+                if s > best_s:
+                    best_s, best = s, pi.copy()
+            else:
+                pi[a], pi[b] = pi[b], pi[a]
+    return best_s, best
+
+
+SEEDED = os.environ.get('WALK_SEEDED', '0') == '1'
+
+
 def anneal(R, seed):
-    return anneal_(R, seed, ITERS, RESTARTS)
+    """Best permutation found. WALK_SEEDED=1 adds starts from the lag-1 assignment (Hungarian on R[0])."""
+    best = anneal_(R, seed, ITERS, RESTARTS)
+    if SEEDED:
+        from scipy.optimize import linear_sum_assignment
+        _, col = linear_sum_assignment(-R[0])
+        cand = polish(R, col.astype(np.int64), seed + 1, ITERS, RESTARTS, 1.0, 4)
+        if cand[0] > best[0]:
+            best = cand
+    return best
 
 
 def encipher(layout, eng, rng, pi=None, frac=1.0):
