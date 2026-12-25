@@ -1,0 +1,30 @@
+== controls
+  [10 s] layer2: 16320000 decodes (16099586 aborted early) in 10 s; best 8.2133; wrote <out>/plant0.tsv
+PASS  plant 'LiberAL prefix sum primes' kw=DIVINITY litf=1 atb=0 mult=1 model=0 plant_0: best +7.457 at 5000 (truth 5000) [kw=DIVINITY isign=1 phase=3 litf=1 atb=0]
+PASS  plant 'LiberAL prefix sum primes' kw=DIVINITY litf=1 atb=0 mult=1 model=0 plant_1: best +8.213 at 5997 (truth 5997) [kw=DIVINITY isign=1 phase=3 litf=1 atb=0]
+PASS  plant 'LiberAL prefix sum primes' kw=DIVINITY litf=1 atb=0 mult=1 model=0 plant_2: best +7.160 at 6994 (truth 6994) [kw=DIVINITY isign=1 phase=3 litf=1 atb=0]
+  [9 s] layer2: 16320000 decodes (16112168 aborted early) in 9 s; best 8.2133; wrote <out>/plant1.tsv
+PASS  plant 'TaoLegge runes' kw=FIRFUMFERENFE litf=0 atb=1 mult=28 model=1 plant_0: best +7.430 at 20000 (truth 20000) [kw=FIRFUMFERENFE isign=28 phase=0 litf=0 atb=1]
+PASS  plant 'TaoLegge runes' kw=FIRFUMFERENFE litf=0 atb=1 mult=28 model=1 plant_1: best +8.213 at 20997 (truth 20997) [kw=FIRFUMFERENFE isign=28 phase=0 litf=0 atb=1]
+PASS  plant 'TaoLegge runes' kw=FIRFUMFERENFE litf=0 atb=1 mult=28 model=1 plant_2: best +7.160 at 21994 (truth 21994) [kw=FIRFUMFERENFE isign=28 phase=0 litf=0 atb=1]
+  [8 s] layer2: 13934016 decodes (13748875 aborted early) in 8 s; best 8.2133; wrote <out>/plant2.tsv
+PASS  plant 'BlakeMHH word sum primes' kw=CIRCUMFERENCE litf=0 atb=0 mult=1 model=1 plant_0: best +7.430 at 1000 (truth 1000) [kw=CIRCUMFERENCE isign=1 phase=5 litf=0 atb=0]
+PASS  plant 'BlakeMHH word sum primes' kw=CIRCUMFERENCE litf=0 atb=0 mult=1 model=1 plant_1: best +8.213 at 1997 (truth 1997) [kw=CIRCUMFERENCE isign=1 phase=5 litf=0 atb=0]
+PASS  plant 'BlakeMHH word sum primes' kw=CIRCUMFERENCE litf=0 atb=0 mult=1 model=1 plant_2: best +7.160 at 2 (truth 2) [kw=CIRCUMFERENCE isign=1 phase=5 litf=0 atb=0]
+  [1 s] layer2: 335556 decodes (280041 aborted early) in 1 s; best 18.1262; wrote <out>/plant_periodic.tsv
+PASS  periodic plant (disguised WISDOM -> FISFOM, m=6) plant_0: best z 11.48 at 400 (truth 400) [m=6 litf=0]; keyword estimate + re-decode: candidate
+PASS  periodic plant (disguised WISDOM -> FISFOM, m=6) plant_1: best z 18.13 at 527 (truth 527) [m=6 litf=0]; keyword estimate + re-decode: candidate
+PASS  periodic plant (disguised WISDOM -> FISFOM, m=6) plant_2: best z 11.54 at 646 (truth 646) [m=6 litf=0]; keyword estimate + re-decode: candidate
+controls PASSED
+== LP2 screens (texts.ksb items 0-43) and matched nulls (rand:34)
+  [3420 s] layer2: 5758548992 decodes (5680970548 aborted early) in 3420 s; best -3.9067; wrote <out>/lp2_bigram_solved.tsv
+lp2_bigram_solved.tsv: best -3.9067
+  verify: 0 of 15 re-decoded hits pass (none: noise)
+  [963 s] layer2: 275224768 decodes (229220935 aborted early) in 963 s; best 10.0559; wrote <out>/lp2_periodic.tsv
+lp2_periodic.tsv: best 10.0559
+  verify: 0 of 100 re-decoded hits pass (none: noise)
+  [3424 s] layer2: 5805672448 decodes (5727455451 aborted early) in 3424 s; best -4.1533; wrote <out>/null_bigram_solved.tsv
+null_bigram_solved.tsv: best -4.1533
+  [829 s] layer2: 277476992 decodes (230138528 aborted early) in 829 s; best 11.1953; wrote <out>/null_periodic.tsv
+null_periodic.tsv: best 11.1953
+done

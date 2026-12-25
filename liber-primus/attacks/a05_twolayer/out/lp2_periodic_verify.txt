@@ -1,0 +1,103 @@
+# verify lp2_periodic.tsv (mode=periodic): top 100 hits re-decoded over the whole window, 10 matched-null offsets each; pass = score >= 2.0 and >= null max + 5.0
+noise      seg0.14 'BlakeMHH runes' offset=2590 mult=28 model=1 m=2 litf=0: screen 10.056; whole window -9.996/rune (IoC 1.013), matched null max -9.765; keyword [17, 15] atb=0
+noise      seg0.13 'TaoLegge totient primes mod 29' offset=36006 mult=1 model=0 m=2 litf=0: screen 9.909; whole window -10.093/rune (IoC 1.019), matched null max -10.055; keyword [12, 25] atb=1
+noise      seg0.7 'LiberAL word sum runes' offset=2370 mult=1 model=0 m=2 litf=0: screen 9.873; whole window -9.830/rune (IoC 1.006), matched null max -9.243; keyword [22, 27] atb=1
+noise      seg0.15 'BlakeMHH prefix word sum primes' offset=4191 mult=28 model=0 m=2 litf=0: screen 9.653; whole window -9.056/rune (IoC 1.170), matched null max -9.761; keyword [15, 23] atb=1
+noise      seg0.8 'BlakeMHH prefix sum runes' offset=4440 mult=1 model=1 m=14 litf=0: screen 9.628; whole window -8.928/rune (IoC 1.036), matched null max -9.840; keyword [13, 5, 15, 8, 16, 17, 11, 16, 25, 24, 22, 12, 27, 8] atb=1
+noise      seg0.12 'LiberAL prefix word sum primes' offset=4125 mult=28 model=0 m=3 litf=0: screen 9.531; whole window -9.831/rune (IoC 1.035), matched null max -9.793; keyword [13, 17, 8] atb=0
+noise      seg0.11 'BlakeMHH prefix sum runes' offset=15218 mult=28 model=0 m=2 litf=0: screen 9.469; whole window -10.032/rune (IoC 1.023), matched null max -10.165; keyword [5, 4] atb=1
+noise      seg0.9 'TaoLegge prefix sum runes' offset=3692 mult=28 model=1 m=11 litf=0: screen 9.433; whole window -9.065/rune (IoC 1.037), matched null max -10.126; keyword [20, 7, 28, 17, 22, 12, 27, 17, 15, 24, 9] atb=0
+noise      seg0.14 'BlakeMHH runes atbash' offset=2590 mult=1 model=1 m=2 litf=0: screen 10.056; whole window -9.996/rune (IoC 1.013), matched null max -9.765; keyword [18, 16] atb=0
+noise      seg0.13 'TaoLegge primes mod 29' offset=36006 mult=1 model=0 m=2 litf=0: screen 9.909; whole window -10.093/rune (IoC 1.019), matched null max -10.055; keyword [11, 24] atb=1
+noise      seg0.8 'LiberAL runes atbash' offset=3338 mult=28 model=1 m=3 litf=0: screen 9.576; whole window -9.877/rune (IoC 1.024), matched null max -9.684; keyword [23, 26, 14] atb=0
+noise      seg0.8 'LiberAL runes' offset=3338 mult=1 model=1 m=3 litf=0: screen 9.576; whole window -9.877/rune (IoC 1.024), matched null max -9.684; keyword [24, 27, 15] atb=0
+noise      seg0.15 'TaoLegge runes' offset=2630 mult=1 model=0 m=6 litf=0: screen 9.496; whole window -10.152/rune (IoC 1.017), matched null max -9.766; keyword [10, 21, 5, 3, 9, 10] atb=1
+noise      seg0.15 'TaoLegge runes atbash' offset=2630 mult=28 model=0 m=6 litf=0: screen 9.496; whole window -10.152/rune (IoC 1.017), matched null max -9.766; keyword [9, 20, 4, 2, 8, 9] atb=1
+noise      seg0.11 'LiberAL runes' offset=3251 mult=28 model=0 m=2 litf=0: screen 9.469; whole window -10.304/rune (IoC 1.008), matched null max -10.209; keyword [21, 11] atb=0
+noise      seg0.11 'LiberAL runes atbash' offset=3251 mult=1 model=0 m=2 litf=0: screen 9.469; whole window -10.304/rune (IoC 1.008), matched null max -10.209; keyword [22, 12] atb=0
+noise      seg0.14 'BlakeMHH runes' offset=8529 mult=1 model=1 m=3 litf=0: screen 9.441; whole window -10.021/rune (IoC 1.020), matched null max -9.805; keyword [17, 16, 20] atb=1
+noise      seg0.14 'BlakeMHH runes atbash' offset=8529 mult=28 model=1 m=3 litf=0: screen 9.441; whole window -10.021/rune (IoC 1.020), matched null max -9.805; keyword [16, 15, 19] atb=1
+noise      seg0.9 'TaoLegge prefix sum runes' offset=3694 mult=28 model=1 m=11 litf=0: screen 9.433; whole window -9.065/rune (IoC 1.037), matched null max -9.956; keyword [20, 7, 28, 17, 22, 12, 27, 17, 15, 24, 9] atb=0
+noise      seg0.7 'BlakeMHH prefix sum runes' offset=1670 mult=1 model=1 m=2 litf=0: screen 9.433; whole window -9.182/rune (IoC 1.077), matched null max -10.060; keyword [24, 12] atb=1
+noise      seg0.12 'BlakeMHH runes atbash' offset=13191 mult=1 model=1 m=5 litf=0: screen 9.428; whole window -9.558/rune (IoC 1.024), matched null max -10.102; keyword [17, 23, 24, 9, 13] atb=0
+noise      seg0.12 'BlakeMHH runes' offset=13191 mult=28 model=1 m=5 litf=0: screen 9.428; whole window -9.558/rune (IoC 1.024), matched null max -10.102; keyword [16, 22, 23, 8, 12] atb=0
+noise      seg0.11 'TaoLegge word sum primes' offset=1986 mult=28 model=1 m=5 litf=0: screen 9.369; whole window -9.683/rune (IoC 1.018), matched null max -10.019; keyword [14, 26, 3, 24, 3] atb=1
+noise      seg0.13 'LiberAL word sum runes' offset=5401 mult=1 model=0 m=2 litf=0: screen 9.359; whole window -9.480/rune (IoC 1.107), matched null max -9.020; keyword [2, 14] atb=1
+noise      seg0.7 'BlakeMHH prefix sum primes' offset=9028 mult=28 model=0 m=2 litf=0: screen 9.323; whole window -9.311/rune (IoC 1.022), matched null max -9.996; keyword [3, 3] atb=0
+noise      seg0.14 'BlakeMHH prefix sum primes' offset=14588 mult=28 model=0 m=2 litf=0: screen 9.323; whole window -9.851/rune (IoC 1.022), matched null max -10.008; keyword [2, 22] atb=1
+noise      seg0.7 'LiberAL word sum runes' offset=2371 mult=1 model=0 m=2 litf=0: screen 9.323; whole window -9.844/rune (IoC 1.011), matched null max -10.152; keyword [22, 27] atb=1
+noise      seg0.14 'TaoLegge prefix word sum primes' offset=2787 mult=1 model=0 m=3 litf=0: screen 9.306; whole window -9.635/rune (IoC 1.021), matched null max -10.138; keyword [23, 0, 20] atb=0
+noise      seg0.14 'TaoLegge runes' offset=36485 mult=1 model=0 m=3 litf=0: screen 9.306; whole window -9.717/rune (IoC 1.019), matched null max -10.107; keyword [20, 14, 23] atb=0
+noise      seg0.14 'TaoLegge runes atbash' offset=36485 mult=28 model=0 m=3 litf=0: screen 9.306; whole window -9.717/rune (IoC 1.019), matched null max -10.107; keyword [19, 13, 22] atb=0
+noise      seg0.8 'LiberAL runes atbash' offset=3336 mult=28 model=1 m=3 litf=0: screen 9.261; whole window -9.948/rune (IoC 1.023), matched null max -9.770; keyword [23, 26, 14] atb=0
+noise      seg0.8 'LiberAL runes' offset=3336 mult=1 model=1 m=3 litf=0: screen 9.261; whole window -9.948/rune (IoC 1.023), matched null max -9.770; keyword [24, 27, 15] atb=0
+noise      seg0.9 'TaoLegge primes mod 29' offset=34801 mult=1 model=0 m=2 litf=0: screen 9.249; whole window -9.903/rune (IoC 1.026), matched null max -9.982; keyword [9, 8] atb=1
+noise      seg0.9 'TaoLegge totient primes mod 29' offset=34801 mult=1 model=0 m=2 litf=0: screen 9.249; whole window -9.903/rune (IoC 1.026), matched null max -9.982; keyword [10, 9] atb=1
+noise      seg0.13 'TaoLegge runes reversed' offset=19294 mult=28 model=1 m=3 litf=0: screen 9.216; whole window -9.980/rune (IoC 1.018), matched null max -9.869; keyword [25, 19, 27] atb=0
+noise      seg0.15 'LiberAL word sum runes' offset=3858 mult=1 model=0 m=2 litf=0: screen 9.213; whole window -10.192/rune (IoC 1.025), matched null max -10.134; keyword [16, 20] atb=0
+noise      seg0.12 'LiberAL primes mod 29' offset=13406 mult=1 model=0 m=2 litf=0: screen 9.213; whole window -10.150/rune (IoC 1.034), matched null max -9.872; keyword [26, 19] atb=0
+noise      seg0.12 'LiberAL totient primes mod 29' offset=13406 mult=1 model=0 m=2 litf=0: screen 9.213; whole window -10.150/rune (IoC 1.034), matched null max -9.872; keyword [27, 20] atb=0
+noise      seg0.15 'BlakeMHH totient primes mod 29' offset=10492 mult=28 model=0 m=9 litf=0: screen 9.185; whole window -9.703/rune (IoC 1.026), matched null max -9.944; keyword [11, 12, 0, 20, 3, 4, 17, 21, 16] atb=0
+noise      seg0.15 'BlakeMHH primes mod 29' offset=10492 mult=28 model=0 m=9 litf=0: screen 9.185; whole window -9.703/rune (IoC 1.026), matched null max -9.944; keyword [12, 13, 1, 21, 4, 5, 18, 22, 17] atb=0
+noise      seg0.12 'TaoLegge runes' offset=36650 mult=1 model=0 m=3 litf=0: screen 9.171; whole window -9.818/rune (IoC 1.031), matched null max -10.303; keyword [22, 0, 16] atb=0
+noise      seg0.8 'TaoLegge runes reversed' offset=1267 mult=1 model=0 m=3 litf=0: screen 9.171; whole window -9.621/rune (IoC 1.032), matched null max -10.227; keyword [15, 19, 23] atb=0
+noise      seg0.12 'TaoLegge runes atbash' offset=36650 mult=28 model=0 m=3 litf=0: screen 9.171; whole window -9.818/rune (IoC 1.031), matched null max -10.303; keyword [21, 28, 15] atb=0
+noise      seg0.7 'TaoLegge prefix sum primes' offset=39412 mult=28 model=0 m=2 litf=0: screen 9.139; whole window -9.151/rune (IoC 1.020), matched null max -10.154; keyword [12, 21] atb=1
+noise      seg0.7 'TaoLegge prefix sum primes' offset=8827 mult=28 model=0 m=2 litf=0: screen 9.139; whole window -9.809/rune (IoC 1.061), matched null max -9.753; keyword [0, 3] atb=0
+noise      seg0.7 'BlakeMHH runes atbash' offset=6868 mult=28 model=0 m=4 litf=0: screen 9.116; whole window -8.935/rune (IoC 1.053), matched null max -9.893; keyword [15, 22, 28, 14] atb=1
+noise      seg0.7 'BlakeMHH runes' offset=6868 mult=1 model=0 m=4 litf=0: screen 9.116; whole window -8.935/rune (IoC 1.053), matched null max -9.893; keyword [16, 23, 0, 15] atb=1
+noise      seg0.15 'TaoLegge runes' offset=2631 mult=1 model=0 m=6 litf=0: screen 9.113; whole window -10.167/rune (IoC 1.017), matched null max -10.093; keyword [10, 21, 5, 3, 9, 10] atb=1
+noise      seg0.15 'TaoLegge runes atbash' offset=2631 mult=28 model=0 m=6 litf=0: screen 9.113; whole window -10.167/rune (IoC 1.017), matched null max -10.093; keyword [9, 20, 4, 2, 8, 9] atb=1
+noise      seg0.15 'BlakeMHH totient primes mod 29' offset=10490 mult=28 model=0 m=9 litf=0: screen 9.106; whole window -9.964/rune (IoC 1.019), matched null max -9.970; keyword [16, 17, 6, 2, 8, 16, 28, 18, 1] atb=1
+noise      seg0.15 'BlakeMHH primes mod 29' offset=10490 mult=28 model=0 m=9 litf=0: screen 9.106; whole window -9.964/rune (IoC 1.019), matched null max -9.970; keyword [17, 18, 7, 3, 9, 17, 0, 19, 2] atb=1
+noise      seg0.9 'LiberAL primes mod 29' offset=15428 mult=28 model=0 m=2 litf=0: screen 9.103; whole window -9.392/rune (IoC 1.039), matched null max -9.899; keyword [28, 28] atb=0
+noise      seg0.9 'LiberAL totient primes mod 29' offset=15428 mult=28 model=0 m=2 litf=0: screen 9.103; whole window -9.392/rune (IoC 1.039), matched null max -9.899; keyword [27, 27] atb=0
+noise      seg0.7 'BlakeMHH prefix sum primes' offset=16530 mult=1 model=1 m=2 litf=0: screen 9.103; whole window -9.569/rune (IoC 1.040), matched null max -9.919; keyword [20, 2] atb=0
+noise      seg0.14 'TaoLegge prefix word sum primes' offset=2788 mult=1 model=0 m=3 litf=0: screen 9.082; whole window -9.677/rune (IoC 1.020), matched null max -9.914; keyword [23, 0, 20] atb=0
+noise      seg0.13 'TaoLegge totient primes mod 29' offset=6572 mult=1 model=0 m=3 litf=0: screen 9.082; whole window -10.117/rune (IoC 1.010), matched null max -9.690; keyword [11, 17, 8] atb=1
+noise      seg0.13 'TaoLegge primes mod 29' offset=6572 mult=1 model=0 m=3 litf=0: screen 9.082; whole window -10.117/rune (IoC 1.010), matched null max -9.690; keyword [10, 16, 7] atb=1
+noise      seg0.9 'TaoLegge primes mod 29' offset=34803 mult=1 model=0 m=2 litf=0: screen 9.066; whole window -9.861/rune (IoC 1.029), matched null max -9.896; keyword [9, 21] atb=1
+noise      seg0.9 'TaoLegge totient primes mod 29' offset=34803 mult=1 model=0 m=2 litf=0: screen 9.066; whole window -9.861/rune (IoC 1.029), matched null max -9.896; keyword [10, 22] atb=1
+noise      seg0.13 'BlakeMHH prefix sum primes' offset=11054 mult=28 model=0 m=2 litf=0: screen 9.066; whole window -9.766/rune (IoC 1.034), matched null max -10.091; keyword [6, 0] atb=1
+noise      seg0.12 'TaoLegge word sum runes' offset=8318 mult=1 model=1 m=8 litf=0: screen 9.048; whole window -9.297/rune (IoC 1.026), matched null max -9.855; keyword [15, 8, 17, 16, 7, 14, 23, 20] atb=1
+noise      seg0.8 'LiberAL runes atbash' offset=3340 mult=28 model=1 m=3 litf=0: screen 9.037; whole window -10.077/rune (IoC 1.026), matched null max -9.698; keyword [24, 26, 14] atb=0
+noise      seg0.8 'LiberAL runes' offset=3340 mult=1 model=1 m=3 litf=0: screen 9.037; whole window -10.077/rune (IoC 1.026), matched null max -9.698; keyword [25, 27, 15] atb=0
+noise      seg0.12 'LiberAL runes reversed' offset=3997 mult=28 model=0 m=3 litf=0: screen 9.037; whole window -9.580/rune (IoC 1.026), matched null max -9.865; keyword [8, 15, 23] atb=1
+noise      seg0.15 'LiberAL prefix sum runes' offset=12548 mult=28 model=1 m=2 litf=0: screen 9.030; whole window -10.011/rune (IoC 1.017), matched null max -10.037; keyword [16, 1] atb=1
+noise      seg0.15 'LiberAL totient primes mod 29' offset=6338 mult=1 model=0 m=2 litf=0: screen 9.030; whole window -10.227/rune (IoC 1.010), matched null max -10.171; keyword [2, 6] atb=1
+noise      seg0.15 'LiberAL primes mod 29' offset=6338 mult=1 model=0 m=2 litf=0: screen 9.030; whole window -10.227/rune (IoC 1.010), matched null max -10.171; keyword [1, 5] atb=1
+noise      seg0.8 'LiberAL prefix sum primes' offset=21250 mult=28 model=0 m=2 litf=0: screen 9.030; whole window -8.500/rune (IoC 1.161), matched null max -8.402; keyword [15, 14] atb=0
+noise      seg0.8 'BlakeMHH runes' offset=4297 mult=1 model=1 m=2 litf=0: screen 9.030; whole window -10.436/rune (IoC 1.022), matched null max -9.692; keyword [15, 9] atb=0
+noise      seg0.8 'BlakeMHH runes atbash' offset=4297 mult=28 model=1 m=2 litf=0: screen 9.030; whole window -10.436/rune (IoC 1.022), matched null max -9.692; keyword [14, 8] atb=0
+noise      seg0.15 'LiberAL totient primes mod 29' offset=12497 mult=1 model=0 m=2 litf=0: screen 9.030; whole window -10.127/rune (IoC 1.018), matched null max -10.233; keyword [16, 13] atb=1
+noise      seg0.15 'TaoLegge prefix word sum primes' offset=3316 mult=1 model=1 m=2 litf=0: screen 9.030; whole window -9.994/rune (IoC 1.025), matched null max -9.948; keyword [16, 8] atb=1
+noise      seg0.15 'LiberAL primes mod 29' offset=12497 mult=1 model=0 m=2 litf=0: screen 9.030; whole window -10.127/rune (IoC 1.018), matched null max -10.233; keyword [15, 12] atb=1
+noise      seg0.8 'LiberAL prefix sum runes' offset=14663 mult=28 model=0 m=2 litf=0: screen 9.030; whole window -9.749/rune (IoC 1.048), matched null max -10.044; keyword [8, 21] atb=0
+noise      seg0.11 'LiberAL runes reversed' offset=6021 mult=28 model=1 m=4 litf=0: screen 9.012; whole window -9.617/rune (IoC 1.029), matched null max -10.032; keyword [14, 19, 13, 3] atb=0
+noise      seg0.15 'BlakeMHH runes reversed' offset=11096 mult=1 model=0 m=4 litf=0: screen 9.012; whole window -10.106/rune (IoC 1.012), matched null max -10.050; keyword [15, 21, 1, 24] atb=1
+noise      seg0.11 'LiberAL runes' offset=21038 mult=28 model=0 m=2 litf=0: screen 8.993; whole window -9.375/rune (IoC 1.044), matched null max -9.809; keyword [27, 0] atb=1
+noise      seg0.11 'LiberAL runes atbash' offset=21038 mult=1 model=0 m=2 litf=0: screen 8.993; whole window -9.375/rune (IoC 1.044), matched null max -9.809; keyword [28, 1] atb=1
+noise      seg0.11 'LiberAL runes atbash' offset=3252 mult=1 model=0 m=2 litf=0: screen 8.993; whole window -9.786/rune (IoC 1.035), matched null max -9.832; keyword [7, 7] atb=1
+noise      seg0.11 'LiberAL runes' offset=3252 mult=28 model=0 m=2 litf=0: screen 8.993; whole window -9.786/rune (IoC 1.035), matched null max -9.832; keyword [6, 6] atb=1
+noise      seg0.14 'BlakeMHH runes' offset=8527 mult=1 model=1 m=3 litf=0: screen 8.992; whole window -9.982/rune (IoC 1.020), matched null max -10.050; keyword [17, 16, 20] atb=1
+noise      seg0.14 'TaoLegge prefix word sum primes' offset=2789 mult=1 model=0 m=3 litf=0: screen 8.992; whole window -9.629/rune (IoC 1.020), matched null max -10.040; keyword [23, 0, 20] atb=0
+noise      seg0.14 'BlakeMHH runes atbash' offset=8527 mult=28 model=1 m=3 litf=0: screen 8.992; whole window -9.982/rune (IoC 1.020), matched null max -10.050; keyword [16, 15, 19] atb=1
+noise      seg0.9 'TaoLegge prefix sum runes' offset=19110 mult=28 model=1 m=4 litf=0: screen 8.960; whole window -10.037/rune (IoC 1.029), matched null max -10.113; keyword [9, 8, 24, 18] atb=0
+noise      seg0.13 'BlakeMHH primes mod 29' offset=985 mult=28 model=0 m=2 litf=0: screen 8.956; whole window -10.303/rune (IoC 1.026), matched null max -10.233; keyword [5, 2] atb=0
+noise      seg0.13 'BlakeMHH totient primes mod 29' offset=985 mult=28 model=0 m=2 litf=0: screen 8.956; whole window -10.303/rune (IoC 1.026), matched null max -10.233; keyword [4, 1] atb=0
+noise      seg0.8 'TaoLegge prefix sum primes' offset=8593 mult=28 model=0 m=3 litf=0: screen 8.947; whole window -9.858/rune (IoC 1.038), matched null max -9.623; keyword [28, 22, 6] atb=1
+noise      seg0.9 'TaoLegge runes' offset=3257 mult=1 model=0 m=6 litf=0: screen 8.921; whole window -9.209/rune (IoC 1.040), matched null max -10.060; keyword [10, 7, 22, 24, 25, 23] atb=0
+noise      seg0.13 'TaoLegge prefix sum primes' offset=34576 mult=1 model=0 m=6 litf=0: screen 8.921; whole window -9.745/rune (IoC 1.032), matched null max -9.953; keyword [27, 10, 9, 11, 25, 17] atb=1
+noise      seg0.9 'BlakeMHH prefix sum primes' offset=14670 mult=1 model=1 m=6 litf=0: screen 8.921; whole window -9.727/rune (IoC 1.016), matched null max -10.131; keyword [17, 4, 13, 9, 15, 19] atb=1
+noise      seg0.9 'TaoLegge runes atbash' offset=3257 mult=28 model=0 m=6 litf=0: screen 8.921; whole window -9.209/rune (IoC 1.040), matched null max -10.060; keyword [9, 6, 21, 23, 24, 22] atb=0
+noise      seg0.7 'TaoLegge prefix word sum primes' offset=5404 mult=28 model=0 m=2 litf=0: screen 8.919; whole window -9.307/rune (IoC 1.046), matched null max -9.742; keyword [0, 14] atb=0
+noise      seg0.15 'TaoLegge primes mod 29' offset=35252 mult=1 model=1 m=2 litf=0: screen 8.919; whole window -10.096/rune (IoC 1.017), matched null max -10.175; keyword [9, 19] atb=0
+noise      seg0.7 'BlakeMHH word sum runes' offset=285 mult=1 model=0 m=2 litf=0: screen 8.919; whole window -9.508/rune (IoC 1.026), matched null max -10.248; keyword [15, 2] atb=0
+noise      seg0.15 'TaoLegge totient primes mod 29' offset=35252 mult=1 model=1 m=2 litf=0: screen 8.919; whole window -10.096/rune (IoC 1.017), matched null max -10.175; keyword [10, 20] atb=0
+noise      seg0.8 'TaoLegge totient primes mod 29' offset=26415 mult=1 model=1 m=5 litf=0: screen 8.903; whole window -9.054/rune (IoC 1.041), matched null max -9.768; keyword [8, 23, 0, 3, 2] atb=0
+noise      seg0.8 'TaoLegge primes mod 29' offset=26415 mult=1 model=1 m=5 litf=0: screen 8.903; whole window -9.054/rune (IoC 1.041), matched null max -9.768; keyword [7, 22, 28, 2, 1] atb=0
+noise      seg0.12 'TaoLegge word sum runes' offset=8316 mult=1 model=1 m=8 litf=0: screen 8.900; whole window -9.327/rune (IoC 1.026), matched null max -9.734; keyword [15, 8, 17, 16, 7, 14, 23, 20] atb=1
+noise      seg0.15 'BlakeMHH prefix sum primes' offset=4451 mult=1 model=0 m=2 litf=0: screen 8.883; whole window -9.783/rune (IoC 1.019), matched null max -9.832; keyword [12, 1] atb=1
+noise      seg0.14 'LiberAL primes mod 29' offset=4821 mult=28 model=0 m=2 litf=0: screen 8.883; whole window -9.909/rune (IoC 1.013), matched null max -9.882; keyword [21, 15] atb=0
+0 of 100 re-decoded hits pass (none: noise)
+
